@@ -2,21 +2,22 @@
 #set page(
   paper: "a4",
   columns: 1,
-  margin: auto,
+  margin: (left: 4cm, top: 3cm, right: 3cm, bottom: 3cm)
 )
 
 #set text(
   font: "Times New Roman",
   size: 12pt,
-)
-
-#set par(
-  justify: true,
-  leading: 1.15em
+  lang: "id",
 )
 
 #set figure(
   numbering: "1."
+)
+
+// List (o & u)
+#set enum(
+  spacing: 1.6em,
 )
 
 #set grid(
@@ -101,6 +102,12 @@
 
 #set document(title: filename, author: laporan_data.nama)
 
+#set par(
+  justify: true,
+  spacing: 1.5em,
+  leading: 1.2em
+)
+
 //---------- Cover
 #page()[
   #set align(center + horizon)
@@ -153,19 +160,22 @@
     [Waktu Pelaksanaan],[:],[#laporan_data.mulai_magang - #laporan_data.selesai_magang],
   ),
 
-  text("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan Politeknik Negeri Semarang."),
+  par("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan Politeknik Negeri Semarang."),
 
   grid(
-    columns: (1fr, 5%, 1fr),
-    rows: (auto, 10%, auto, 8%, auto, 10%, auto),
+    columns: (1fr, 1fr),
+    row-gutter: 0.8em,
+    column-gutter: 3em,
+    rows: (auto, 10%, auto, 8%, auto, auto, 10%, auto),
 
-    [],[],[Semarang, Januari 2027 \ Penyusun],
-    [],[],[],
-    [],[],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
-    [],[],[],
-    [Mengetahui, \ Koordinator Program Studi \ #laporan_data.prodi],[],[Menyetujui, \ Dosen Pembimbing],
-    [],[],[],
-    [#underline(text(laporan_data.koor_prodi.nama, weight: "bold")) \ NIP. #laporan_data.koor_prodi.nip],[],[#underline(text(laporan_data.dosen_pembimbing.nama, weight: "bold")) \ NIP. #laporan_data.dosen_pembimbing.nip]
+    [],[Semarang, Januari 2027 \ Penyusun],
+    [],[],
+    [],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
+    [],[],
+    [Mengetahui, \ Koordinator Program Studi],[Menyetujui, \ Dosen Pembimbing],
+    [#laporan_data.prodi],[],
+    [],[],
+    [#underline(text(laporan_data.koor_prodi.nama, weight: "bold")) \ NIP. #laporan_data.koor_prodi.nip],[#underline(text(laporan_data.dosen_pembimbing.nama, weight: "bold")) \ NIP. #laporan_data.dosen_pembimbing.nip]
   )
 )
 
@@ -188,19 +198,21 @@
     [Waktu Pelaksanaan],[:],[#laporan_data.mulai_magang - #laporan_data.selesai_magang],
   ),
 
-  text("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan Politeknik Negeri Semarang."),
+  par("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan Politeknik Negeri Semarang."),
 
   grid(
-    columns: (1fr, 5%, 1fr),
+    columns: (1fr, 1fr),
+    row-gutter: 0.8em,
+    column-gutter: 3em,
     rows: (auto, 10%, auto, 8%, auto, 10%, auto),
 
-    [],[],[Semarang, Januari 2027 \ Penyusun],
-    [],[],[],
-    [],[],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
-    [],[],[],
-    [Mengetahui, \ #laporan_data.pimpinan_perusahaan.jabatan #laporan_data.tempat_magang],[],[Menyetujui, \ Pembimbing Industri],
-    [],[],[],
-    [#underline(text(laporan_data.pimpinan_perusahaan.nama, weight: "bold"))],[],[#underline(text(laporan_data.pembimbing_magang, weight: "bold"))]
+    [],[Semarang, Januari 2027 \ Penyusun],
+    [],[],
+    [],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
+    [],[],
+    [Mengetahui, \ #laporan_data.pimpinan_perusahaan.jabatan #laporan_data.tempat_magang],[Menyetujui, \ Pembimbing Industri],
+    [],[],
+    [#underline(text(laporan_data.pimpinan_perusahaan.nama, weight: "bold"))],[#underline(text(laporan_data.pembimbing_magang, weight: "bold"))]
   )
 )
 
@@ -218,39 +230,31 @@
   stack(
     spacing: 2em,
 
-    text[Puji syukur kehadirat Tuhan Yang Maha Esa atas segala rahmat dan karunia-Nya sehingga penulis dapat menyelesaikan laporan magang di #laporan_data.tempat_magang dengan judul “ON THE WAY MASIH BINGUNG NYARI JUDUL #laporan_data.tempat_magang”. Laporan magang ini disusun berdasarkan hasil kegiatan magang di #laporan_data.tempat_magang yang dilaksanakan pada tanggal #laporan_data.mulai_magang hingga #laporan_data.selesai_magang. ......],
+    par[Puji syukur penulis panjatkan kepada Tuhan Yang Maha Esa atas segala rahmat dan karunia-Nya, sehingga penulis dapat menyelesaikan pelaksanaan kerja praktik dan penyusunan laporan magang yang berjudul [JUDUL LAPORAN MAGANG] dengan baik. Laporan ini disusun sebagai salah satu syarat kelulusan pada Program Studi Teknologi Rekayasa Komputer, Program Diploma IV, Politeknik Negeri Semarang. Kegiatan magang dilaksanakan di CV Nore Inovasi dengan posisi sebagai Backend Developer. Melalui kegiatan ini, penulis memperoleh pengalaman di bidang pengembangan perangkat lunak serta pemeliharaan (maintenance) perangkat lunak.],
 
-    text[Dalam proses pelaksanaan magang dan penyusunan laporan ini, penulis mendapat
-    banyak bantuan, dukungan, dan bimbingan dari berbagai pihak. Pada kesempatan
-    ini, penulis menyampaikan ucapan terima kasih kepada:],
+    par[Dalam pelaksanaan magang dan penyusunan laporan ini, penulis mendapat banyak bantuan, bimbingan, dan dukungan dari berbagai pihak. Oleh karena itu, penulis mengucapkan terima kasih kepada:],
 
     pad(left: 1em)[
-      + efefe
-      + efef
-      + efe
-      + f
-      + ef
-      + ef
-      + ef
-      + ef
-      + ef
-      + ef
-      + e
-      + fe
-      + fgf
-      + fgf
-      + gf
-      + gf
+      + Tuhan Yang Maha Esa atas kesehatan, kekuatan, dan kelancaran selama kegiatan magang berlangsung.
+      + Kedua orang tua yang selalu memberikan doa, dukungan, dan semangat. Bapak Dr. Garup Lambang Goro, S.T., M.T., selaku Direktur Politeknik Negeri Semarang.
+      + Bapak Yusnan Badruzzaman, S.T., M.Eng., selaku Ketua Jurusan Teknik Elektro Politeknik Negeri Semarang.
+      + Bapak Kuwat Santoso, S.Kom., M.Kom., selaku Ketua Program Studi Teknologi Rekayasa Komputer Politeknik Negeri Semarang, yang telah membantu menjawab berbagai pertanyaan penulis serta memberikan arahan dan bimbingan akademis terkait pelaksanaan magang.
+      + Bapak Dr. Sukamto, S.Kom., M.T., selaku dosen pembimbing magang, yang telah memberikan informasi, arahan, dan bimbingan akademis selama kegiatan magang dan penyusunan laporan ini.
+      + Bapak Noer Tjahja Moekthi Prajitno, S.T., M.Sc., selaku CEO CV Nore Inovasi, yang telah memberikan kesempatan kepada penulis untuk melaksanakan dan berpartisipasi dalam kegiatan magang di perusahaan.
+      + Bapak Erditya Lintang Alifansyah, selaku pendamping magang di bagian backend CV Nore Inovasi, yang telah memberikan arahan serta menjadi mentor yang sangat membimbing selama penulis menjalani magang.
+      + Teman-teman seangkatan Program Studi Teknologi Rekayasa Komputer atas kebersamaan dan dukungannya.
+      + Semua pihak lain yang tidak dapat penulis sebutkan satu per satu.
     ],
+  ),
 
-    grid(
-      columns: (1fr, 1fr, auto),
-      rows: (auto, 10%, auto),
+  grid(
+    columns: (1fr, 1fr, auto),
+    row-gutter: 0.8em,
+    rows: (auto, 10%, auto),
 
-      [],[],[Semarang, Januari 2027 \ Penulis],
-      [],[],[],
-      [],[],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
-    )
+    [],[],[Semarang, Januari 2027 \ Penulis],
+    [],[],[],
+    [],[],[#underline(text(laporan_data.nama, weight: "bold")) \ NIM #laporan_data.nim],
   )
 )
 
@@ -287,6 +291,10 @@
 )
 
 //---------- Inti
+#set par(
+  first-line-indent: (amount: 0.5in, all: true),
+)
+
 #set page(numbering: "1")
 #counter(page).update(1)
 
@@ -312,24 +320,55 @@
 
   heading(upper("pendahuluan")),
 
-  [
-    == #capitalize[latar belakang]
-    == #capitalize[ruang linkgup]
-    == #capitalize[tujuan]
+  stack(
+    spacing: 2.4em,
 
-    == #capitalize[manfaat]
-    === #capitalize[bagi mahasiswa]
-    === #capitalize("bagi " + laporan_data.tempat_magang)
-    === #capitalize("bagi " + laporan_data.kampus)
-
-    == #capitalize[tempat dan waktu pelaksanaan]
-
-    == #capitalize[metodologi]
-    === #capitalize[metode interview]
-    === #capitalize[metode literatur]
-
-    == #capitalize[sistematika]
-  ]
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[latar belakang]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[ruang lingkup]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[tujuan]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[manfaat]],
+      par[#lorem(30)],
+      [=== #capitalize[bagi mahasiswa]],
+      par[#lorem(30)],
+      [=== #capitalize("bagi " + laporan_data.tempat_magang)],
+      par[#lorem(30)],
+      [=== #capitalize("bagi " + laporan_data.kampus)],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[tempat dan waktu pelaksanaan]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[metodologi]],
+      par[#lorem(30)],
+      [=== #capitalize[metode interview]],
+      par[#lorem(30)],
+      [=== #capitalize[metode literatur]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[sistematika]],
+      par[#lorem(30)],
+    ),
+  )
 )
 
 #pagebreak()
@@ -341,16 +380,39 @@
 
   heading(upper("gambaran umum perusahaan")),
 
-  [
-    == #capitalize[deskripsi singkat perusahaan]
+  stack(
+    spacing: 2.4em,
 
-    == #capitalize[visi dan misi]
-    === #capitalize[visi]
-    === #capitalize[misi]
-
-    == #capitalize[struktur organisasi]
-    == #capitalize[lokasi perusahaan]
-  ]
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[deskripsi pelaksanaan magang]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[deskripsi singkat perusahaan]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[visi dan misi]],
+      par[#lorem(30)],
+      [=== #capitalize[visi]],
+      par[#lorem(30)],
+      [=== #capitalize[misi]],
+      par[#lorem(30)],
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[struktur organisasi]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[lokasi perusahaan]],
+      par[#lorem(30)]
+    ),
+  )
 )
 
 #pagebreak()
@@ -362,12 +424,30 @@
 
   heading(upper("pelaksanaan magang")),
 
-  [
-    == #capitalize[deskripsi pelaksanaan magang]
-    == #capitalize[dasar teori]
-    == #capitalize[analisis masalah]
-    == #capitalize[implementasi]
-  ]
+  stack(
+    spacing: 2.4em,
+
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[deskripsi pelaksanaan magang]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[dasar teori]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[analisis masalah]],
+      par[#lorem(30)]
+    ),
+    stack(
+      spacing: 1.6em,
+      [== #capitalize[implementasi]],
+      par[#lorem(30)]
+    ),
+  )
 )
 
 #pagebreak()
@@ -385,34 +465,34 @@
     stack(
       spacing: 1.6em,
       [== #capitalize[kesimpulan]],
-      [#lorem(30)]
+      par[#lorem(30)]
     ),
     stack(
       spacing: 1.6em,
       [== #capitalize[saran]],
-      [#lorem(30)],
+      par[#lorem(30)],
     ),
     stack(
       spacing: 1.6em,
       [=== #capitalize("bagi mahasiswa (adik tingkat)")],
-      [#lorem(30)],
+      par[#lorem(30)],
     ),
     stack(
       spacing: 1.6em,
       [=== #capitalize("bagi program studi (" + laporan_data.kampus + ")")],
-      [#lorem(30)],
+      par[#lorem(30)],
     ),
     stack(
       spacing: 1.6em,
       [=== #capitalize("bagi mahasiswa (" + laporan_data.tempat_magang + ")")],
-      [#lorem(30)],
+      par[#lorem(30)],
     )
   )
 )
 
 #pagebreak()
 
-//---------- Bab 5 Daftar Pustaka
+//---------- Daftar Pustaka
 #set heading(numbering: none)
 
 #stack(
@@ -424,7 +504,7 @@
 
 #pagebreak()
 
-//---------- Bab 5 Daftar Pustaka
+//---------- Lampiran
 #stack(
   dir: ttb,
   spacing: 3.6em,
