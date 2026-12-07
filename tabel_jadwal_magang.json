@@ -1,0 +1,488 @@
+[
+  {
+    "tanggal": {
+      "mulai": "2026-08-03"
+    },
+    "proyek": [
+      {
+        "nama": "-",
+        "aktivitas": [
+          "_Onboarding_"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-08-04",
+      "selesai": "2026-08-07"
+    },
+    "proyek": [
+      {
+        "nama": "Sistem Toko",
+        "aktivitas": [
+          "Pengerjaan task awal membuat sistem toko online sederhana desain menggunakan Laravel 6 dan Docker"
+        ]
+      },
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Adaptasi codebase Laravel nya",
+          "Perbaikan bug master data uang"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-08-10",
+      "selesai": "2026-08-14"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Pembuatan API untuk dashboard PWA",
+          "Perbaikan bug perhitungan poin karyawan, statistik performa Developer, rekap presensi, mekanisme sorting pada halaman DEV Patchlist",
+          "Setup Virtual Host pada Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-08-17",
+      "selesai": "2026-08-21"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Perbaikan bug pada fitur Pengajuan Izin, Tambah Proyek (jumlah task negatif), Jadwal Meeting (bentrok), Statistik Penalty bug",
+          "Menambah fitur filter di menu data proyek dan kolom divisi & jabatan di tabel menu gaji karyawan"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-08-24",
+      "selesai": "2026-08-28"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Memperbaiki bug UI di halaman statistik marketing dan error supplier duplikat",
+          "Menambah fitur HPP pada cost projek"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Melakukan penyesuaian data master kategori dari Main Categories dan Sub Categories menjadi Main Categories, Sub Categories, dan Categories"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-08-31",
+      "selesai": "2026-09-04"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Memperbaiki bug UI pada halaman Patchlist dan Leads"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian Product List Best Seller Otomatis"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-09-07",
+      "selesai": "2026-09-11"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Memperbaiki bug UI pada halaman Gantt Chart",
+          "Redesign Grafik pada halaman Statistik Proyek",
+          "Memperbaiki bug logic pada halaman Supplier"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Memperbaiki bug UI halaman Edit Order"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-09-14",
+      "selesai": "2026-09-18"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Memperbaiki bug UI pada halaman Patchlist dan Sidebar",
+          "Implementasi perubahan alur fitur pengajuan cuti karyawan"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Memperbaiki bug pada penyesuaian Product List Best Seller Otomatis"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-09-21",
+      "selesai": "2026-09-25"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Implementasi perubahan alur fitur pengajuan cuti karyawan"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Implementasi API fitur Wishlist"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-09-28",
+      "selesai": "2026-10-02"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penyesuaian tabel kontak (menambah kolom informasi operasional yang menghubungi)",
+          "Penyesuaian search bar pada halaman last kontak (agar bisa search langsung tanpa klik filter)",
+          "Penyesuaian judul menu pada halaman keuangan bagian penerimaan",
+          "Menambah Pilihan Proyek Aktif pada Transaksi Kas & Bank",
+          "Perbaikan UI tombol Skip yang tidak merespon di halaman Antrean NDA"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-10-5",
+      "selesai": "2026-10-9"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penyesuaian behavior pada sidebar"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian API Delete Wishlist",
+          "Implementasi fitur scheduler (Cron Job) untuk menghapus data notifikasi lebih dari 3 bulan",
+          "Implementasi fitur CRM"
+        ]
+      },
+      {
+        "nama": "Marterclass RAG",
+        "aktivitas": [
+          "Masterclass (presentasi mandiri dengan topik bebas) dengan tema pembahasan RAG (Retrieval-Augmented Generation)"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-10-12",
+      "selesai": "2026-10-16"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penambahan Fitur Print Voucher Penerimaan pada modul Accounting"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian integrasi modul CRM di bagian reminder follow up",
+          "Implementasi fitur auto-compress file video dan foto di pengajuan klaim"
+        ]
+      },
+      {
+        "nama": "MMB",
+        "aktivitas": [
+          "Technical Meeting fitur kategori Other"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-10-19",
+      "selesai": "2026-10-23"
+    },
+    "proyek": [
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Perbaikan Bug simpan harga untuk JNT Cargo di Edit Order"
+        ]
+      },
+      {
+        "nama": "MMB",
+        "aktivitas": [
+          "Penyesuaian Support Kategori Other di PO Customer & PO Supplier",
+          "Penambahan Kategori Other pada Master Data Item Types"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-10-26",
+      "selesai": "2026-10-30"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penyesuaian fitur Presensi untuk karyawan WFH"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Perbaikan Bug Tombol Update Tidak Berfungsi di Edit Order",
+          "Implementasi Report statistik grafik"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-11-2",
+      "selesai": "2026-11-6"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penambahan Menu Kategori Layanan Client Aktif",
+          "Penambahan konfirmasi modal di fitur duplikat card/task"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian grafik revenue",
+          "Optimisasi fitur upload gambar compress dengan background/queue",
+          "Research scheduler queue di Windows OS"
+        ]
+      },
+      {
+        "nama": "MMB",
+        "aktivitas": [
+          "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-11-9",
+      "selesai": "2026-11-13"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penambahan fitur Grafik Leads"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Implementasi command Laravel untuk convert format video mov ke mp4",
+          "Penyesuaian fitur compress upload video klaim auto-convert semua video jadi mp4",
+          "Penyesuaian modul CRM",
+          "Optimisasi fitur upload gambar compress dengan background/queue",
+          "Research scheduler queue di Windows OS"
+        ]
+      },
+      {
+        "nama": "MMB",
+        "aktivitas": [
+          "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-11-16",
+      "selesai": "2026-11-20"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Implementasi fitur statistik proyek aktif per kategori layanan dari masing-masing unit bisnis"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-11-23",
+      "selesai": "2026-11-27"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penambahan Pop-up Detail Proyek Aktif dan Filter Status Proyek di halaman Statistik Kategori Layanan",
+          "Penyesuaian Perhitungan Poin di halaman Project Statistics (Operasional dan NDA) Berdasarkan Status Karyawan",
+          "Penambahan Jenis Tagihan Langganan dan Reimburse"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian modul CRM di bagian follow up dan perbaikan bug statistik lunas dan total belanja",
+          "Penyesuaian grafik New Register Customer di Dashboard"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-11-30",
+      "selesai": "2026-12-4"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+          "Penyesuaian perhitungan Target Ideal s/d Hari & Status Hari Ini di Dashboard Web & PWA"
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+          "Penyesuaian filtering data customer pada CRM berdasarkan Marketing",
+          "Penyesuaian data grafik New Register Customer"
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-12-7",
+      "selesai": "2026-12-11"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-12-14",
+      "selesai": "2026-12-18"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-12-21",
+      "selesai": "2026-12-25"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-12-28",
+      "selesai": "2026-12-30"
+    },
+    "proyek": [
+      {
+        "nama": "OP Ticketing",
+        "aktivitas": [
+        ]
+      },
+      {
+        "nama": "Yuapp",
+        "aktivitas": [
+        ]
+      }
+    ]
+  },
+  {
+    "tanggal": {
+      "mulai": "2026-12-31"
+    },
+    "proyek": [
+      {
+        "nama": "-",
+        "aktivitas": [
+          "_Offboarding_"
+        ]
+      }
+    ]
+  }
+]

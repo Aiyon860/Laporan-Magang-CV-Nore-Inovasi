@@ -12,12 +12,24 @@
 )
 
 #set figure(
-  numbering: "1."
+  numbering: "1.1",
+  gap: 1.2em,
 )
+#show figure.where(kind: table): set block(breakable: true)
+
+#set table(
+  inset: 7pt,
+  align: (x, y) => {
+    if y == 0 { horizon }
+    else if x == 0 { left }
+    else { horizon + center }
+  },
+)
+#show table.cell: set par(justify: false)
 
 // List (o & u)
 #set enum(
-  spacing: 1.6em,
+  spacing: 1.8em,
 )
 
 #set grid(
@@ -62,6 +74,47 @@
 
 #let filename = "Laporan Magang_Daniel Adi Pratama_TI-4A"
 
+// Dates Helper
+#let bulan = ("Januari", "Februari", "Maret", "April", "Mei", "Juni",
+  "Juli", "Agustus", "September", "Oktober", "November", "Desember")
+
+#let tanggal(a) = {
+  let nama(d) = bulan.at(d.month() - 1)
+  [#a.day() #nama(a) #a.year()]
+}
+
+#let rentang(a, b) = {
+  let nama(d) = bulan.at(d.month() - 1)
+  if a.year() != b.year() {
+    [#a.day() #nama(a) #a.year() --\ #b.day() #nama(b) #b.year()]
+  } else if a.month() != b.month() {
+    [#a.day() #nama(a) --\ #b.day() #nama(b) #b.year()]
+  } else {
+    [#a.day() -- #b.day() #nama(a) #b.year()]
+  }
+}
+
+#let tgl(s) = {
+  let (y, m, d) = s.split("-").map(int)
+  datetime(year: y, month: m, day: d)
+}
+
+// Sel tabel jadwal: satu baris per proyek, tanggal di-rowspan per minggu
+#let jadwal_magang_cells(data) = {
+  let cells = ()
+  for minggu in data {
+    let t = minggu.tanggal
+    let tanggal_teks = if "selesai" in t { rentang(tgl(t.mulai), tgl(t.selesai)) } else { tanggal(tgl(t.mulai)) }
+    let n = minggu.proyek.len()
+    for (i, p) in minggu.proyek.enumerate() {
+      cells.push(table.cell(list(..p.aktivitas.map(a => eval(a, mode: "markup")))))
+      cells.push(table.cell(p.nama))
+      if i == 0 { cells.push(table.cell(rowspan: n, breakable: false, tanggal_teks)) }
+    }
+  }
+  cells
+}
+
 //---------- Global Variables
 // fs = font_size
 #let title_fs = 14pt;
@@ -97,7 +150,7 @@
     "nama": "Noer Tjahja Moekthi Prajitno, S.T., M.Sc.",
     "jabatan": "CEO"
   ),
-  pembimbing_magang: "Erditya Lintang Alifansyah"
+  pembimbing_magang: "Erditya Lintang Alifansyah",
 )
 
 #set document(title: filename, author: laporan_data.nama)
@@ -105,7 +158,7 @@
 #set par(
   justify: true,
   spacing: 1.5em,
-  leading: 1.2em
+  leading: 1.1em
 )
 
 //---------- Cover
@@ -430,7 +483,16 @@
     stack(
       spacing: 1.6em,
       [== #capitalize[deskripsi pelaksanaan magang]],
-      par[#lorem(30)]
+      par[#lorem(30)],
+      figure(
+        table(
+          columns: (1fr, 0.75fr, 0.75fr),
+          table.header[*Aktivitas / Task*][*Proyek*][*Rentang Tanggal Pengerjaan*],
+          ..jadwal_magang_cells(json("tabel_jadwal_magang.json")),
+        ),
+        kind: table,
+        caption: "Tabel Jadwal Magang",
+      )
     ),
     stack(
       spacing: 1.6em,
