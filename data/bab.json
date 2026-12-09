@@ -1,0 +1,434 @@
+[
+  {
+    "judul": "Pendahuluan",
+    "bagian": [
+      { "judul": "Latar Belakang" },
+      { "judul": "Ruang Lingkup" },
+      { "judul": "Tujuan" },
+      {
+        "judul": "Manfaat",
+        "subbab": [
+          { "judul": "Bagi Mahasiswa" },
+          { "judul": "Bagi {tempat_magang}" },
+          { "judul": "Bagi {kampus}" }
+        ]
+      },
+      { "judul": "Tempat dan Waktu Pelaksanaan" },
+      {
+        "judul": "Metodologi",
+        "subbab": [
+          { "judul": "Metode Interview" },
+          { "judul": "Metode Literatur" }
+        ]
+      },
+      { "judul": "Sistematika" }
+    ]
+  },
+  {
+    "judul": "Gambaran Umum Perusahaan",
+    "bagian": [
+      {
+        "judul": "Deskripsi Singkat Perusahaan",
+        "isi": ["[isi deskripsi]"]
+      },
+      {
+        "judul": "Visi dan Misi",
+        "isi": ["[pengantar sebelum visi dan misi]"],
+        "subbab": [
+          {
+            "judul": "Visi",
+            "isi": ["[isi visi]"]
+          },
+          {
+            "judul": "Misi",
+            "isi": ["[isi misi]"]
+          }
+        ]
+      },
+      {
+        "judul": "Layanan Perusahaan",
+        "isi": [
+          "[pengantar sebelum poin penjabaran masing masing layanan perusahaan]"
+        ],
+        "subbab": [
+          {
+            "judul": "Website",
+            "isi": ["[isi penjelasan layanan website]"]
+          },
+          {
+            "judul": "Digital Marketing",
+            "isi": ["[isi penjelasan layanan digital marketing]"]
+          },
+          {
+            "judul": "Sistem Informasi dan Mobile App",
+            "isi": ["[isi penjelasan layanan sistem informasi dan mobile app]"]
+          }
+        ]
+      },
+      { "judul": "Struktur Organisasi" },
+      {
+        "judul": "Portofolio",
+        "subbab": [
+          {
+            "judul": "Portofolio Website"
+          },
+          {
+            "judul": "Portofolio Digital Marketing"
+          },
+          {
+            "judul": "Portfolio Sistem Informasi dan Mobile App"
+          }
+        ]
+      },
+      { "judul": "Lokasi Perusahaan" }
+    ]
+  },
+  {
+    "judul": "Pelaksanaan Magang",
+    "bagian": [
+      {
+        "judul": "Deskripsi Pelaksanaan Magang",
+        "isi": [
+          "[pengantar sebelum tabel jadwal magang]",
+          {
+            "tabel": {
+              "caption": "Tabel Jadwal Magang",
+              "kolom": [
+                "Aktivitas / Task",
+                "Proyek",
+                "Rentang Tanggal Pengerjaan"
+              ],
+              "lebar": [1, 0.75, 0.75],
+              "baris": [
+                [
+                  ["_Onboarding_"],
+                  "\\-",
+                  { "isi": "3 Agustus 2026", "rowspan": 1 }
+                ],
+                [
+                  [
+                    "Pengerjaan task awal membuat sistem toko online sederhana desain menggunakan Laravel 6 dan Docker"
+                  ],
+                  "Sistem Toko",
+                  { "isi": "4 -- 7 Agustus 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Adaptasi codebase Laravel nya",
+                    "Perbaikan bug master data uang"
+                  ],
+                  "OP Ticketing"
+                ],
+                [
+                  [
+                    "Pembuatan API untuk dashboard PWA",
+                    "Perbaikan bug perhitungan poin karyawan, statistik performa Developer, rekap presensi, mekanisme sorting pada halaman DEV Patchlist",
+                    "Setup Virtual Host pada Docker"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "10 -- 14 Agustus 2026", "rowspan": 1 }
+                ],
+                [
+                  [
+                    "Perbaikan bug pada fitur Pengajuan Izin, Tambah Proyek (jumlah task negatif), Jadwal Meeting (bentrok), Statistik Penalty bug",
+                    "Menambah fitur filter di menu data proyek dan kolom divisi & jabatan di tabel menu gaji karyawan"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "17 -- 21 Agustus 2026", "rowspan": 1 }
+                ],
+                [
+                  [
+                    "Memperbaiki bug UI di halaman statistik marketing dan error supplier duplikat",
+                    "Menambah fitur HPP pada cost projek"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "24 -- 28 Agustus 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Melakukan penyesuaian data master kategori dari Main Categories dan Sub Categories menjadi Main Categories, Sub Categories, dan Categories"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  ["Memperbaiki bug UI pada halaman Patchlist dan Leads"],
+                  "OP Ticketing",
+                  { "isi": "31 Agustus --\\ 4 September 2026", "rowspan": 2 }
+                ],
+                [["Penyesuaian Product List Best Seller Otomatis"], "Yuapp"],
+                [
+                  [
+                    "Memperbaiki bug UI pada halaman Gantt Chart",
+                    "Redesign Grafik pada halaman Statistik Proyek",
+                    "Memperbaiki bug logic pada halaman Supplier"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "7 -- 11 September 2026", "rowspan": 2 }
+                ],
+                [["Memperbaiki bug UI halaman Edit Order"], "Yuapp"],
+                [
+                  [
+                    "Memperbaiki bug UI pada halaman Patchlist dan Sidebar",
+                    "Implementasi perubahan alur fitur pengajuan cuti karyawan"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "14 -- 18 September 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Memperbaiki bug pada penyesuaian Product List Best Seller Otomatis"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  ["Implementasi perubahan alur fitur pengajuan cuti karyawan"],
+                  "OP Ticketing",
+                  { "isi": "21 -- 25 September 2026", "rowspan": 2 }
+                ],
+                [["Implementasi API fitur Wishlist"], "Yuapp"],
+                [
+                  [
+                    "Penyesuaian tabel kontak (menambah kolom informasi operasional yang menghubungi)",
+                    "Penyesuaian search bar pada halaman last kontak (agar bisa search langsung tanpa klik filter)",
+                    "Penyesuaian judul menu pada halaman keuangan bagian penerimaan",
+                    "Menambah Pilihan Proyek Aktif pada Transaksi Kas & Bank",
+                    "Perbaikan UI tombol Skip yang tidak merespon di halaman Antrean NDA"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "28 September --\\ 2 Oktober 2026", "rowspan": 1 }
+                ],
+                [
+                  ["Penyesuaian behavior pada sidebar"],
+                  "OP Ticketing",
+                  { "isi": "5 -- 9 Oktober 2026", "rowspan": 3 }
+                ],
+                [
+                  [
+                    "Penyesuaian API Delete Wishlist",
+                    "Implementasi fitur scheduler (Cron Job) untuk menghapus data notifikasi lebih dari 3 bulan",
+                    "Implementasi fitur CRM"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [
+                    "Masterclass (presentasi mandiri dengan topik bebas) dengan tema pembahasan RAG (Retrieval-Augmented Generation)"
+                  ],
+                  "Marterclass RAG"
+                ],
+                [
+                  [
+                    "Penambahan Fitur Print Voucher Penerimaan pada modul Accounting"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "12 -- 16 Oktober 2026", "rowspan": 3 }
+                ],
+                [
+                  [
+                    "Penyesuaian integrasi modul CRM di bagian reminder follow up",
+                    "Implementasi fitur auto-compress file video dan foto di pengajuan klaim"
+                  ],
+                  "Yuapp"
+                ],
+                [["Technical Meeting fitur kategori Other"], "MMB"],
+                [
+                  ["Perbaikan Bug simpan harga untuk JNT Cargo di Edit Order"],
+                  "Yuapp",
+                  { "isi": "19 -- 23 Oktober 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Penyesuaian Support Kategori Other di PO Customer & PO Supplier",
+                    "Penambahan Kategori Other pada Master Data Item Types"
+                  ],
+                  "MMB"
+                ],
+                [
+                  ["Penyesuaian fitur Presensi untuk karyawan WFH"],
+                  "OP Ticketing",
+                  { "isi": "26 -- 30 Oktober 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Perbaikan Bug Tombol Update Tidak Berfungsi di Edit Order",
+                    "Implementasi Report statistik grafik"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [
+                    "Penambahan Menu Kategori Layanan Client Aktif",
+                    "Penambahan konfirmasi modal di fitur duplikat card/task"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "2 -- 6 November 2026", "rowspan": 3 }
+                ],
+                [
+                  [
+                    "Penyesuaian grafik revenue",
+                    "Optimisasi fitur upload gambar compress dengan background/queue",
+                    "Research scheduler queue di Windows OS"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [
+                    "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
+                  ],
+                  "MMB"
+                ],
+                [
+                  ["Penambahan fitur Grafik Leads"],
+                  "OP Ticketing",
+                  { "isi": "9 -- 13 November 2026", "rowspan": 3 }
+                ],
+                [
+                  [
+                    "Implementasi command Laravel untuk convert format video mov ke mp4",
+                    "Penyesuaian fitur compress upload video klaim auto-convert semua video jadi mp4",
+                    "Penyesuaian modul CRM",
+                    "Optimisasi fitur upload gambar compress dengan background/queue",
+                    "Research scheduler queue di Windows OS"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [
+                    "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
+                  ],
+                  "MMB"
+                ],
+                [
+                  [
+                    "Implementasi fitur statistik proyek aktif per kategori layanan dari masing-masing unit bisnis"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "16 -- 20 November 2026", "rowspan": 1 }
+                ],
+                [
+                  [
+                    "Penambahan Pop-up Detail Proyek Aktif dan Filter Status Proyek di halaman Statistik Kategori Layanan",
+                    "Penyesuaian Perhitungan Poin di halaman Project Statistics (Operasional dan NDA) Berdasarkan Status Karyawan",
+                    "Penambahan Jenis Tagihan Langganan dan Reimburse"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "23 -- 27 November 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Penyesuaian modul CRM di bagian follow up dan perbaikan bug statistik lunas dan total belanja",
+                    "Penyesuaian grafik New Register Customer di Dashboard"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [
+                    "Penyesuaian perhitungan Target Ideal s/d Hari & Status Hari Ini di Dashboard Web & PWA"
+                  ],
+                  "OP Ticketing",
+                  { "isi": "30 November --\\ 4 Desember 2026", "rowspan": 2 }
+                ],
+                [
+                  [
+                    "Penyesuaian filtering data customer pada CRM berdasarkan Marketing",
+                    "Penyesuaian data grafik New Register Customer"
+                  ],
+                  "Yuapp"
+                ],
+                [
+                  [],
+                  "OP Ticketing",
+                  { "isi": "7 -- 11 Desember 2026", "rowspan": 2 }
+                ],
+                [[], "Yuapp"],
+                [
+                  [],
+                  "OP Ticketing",
+                  { "isi": "14 -- 18 Desember 2026", "rowspan": 2 }
+                ],
+                [[], "Yuapp"],
+                [
+                  [],
+                  "OP Ticketing",
+                  { "isi": "21 -- 25 Desember 2026", "rowspan": 2 }
+                ],
+                [[], "Yuapp"],
+                [
+                  [],
+                  "OP Ticketing",
+                  { "isi": "28 -- 30 Desember 2026", "rowspan": 2 }
+                ],
+                [[], "Yuapp"],
+                [
+                  ["_Offboarding_"],
+                  "\\-",
+                  { "isi": "31 Desember 2026", "rowspan": 1 }
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "judul": "Dasar Teori",
+        "subbab": [
+          { "judul": "PHP" },
+          { "judul": "Laravel" },
+          { "judul": "MVC" },
+          { "judul": "Composer" },
+          { "judul": "MySQL" },
+          { "judul": "REST API" },
+          { "judul": "HTML" },
+          { "judul": "CSS" },
+          { "judul": "JS" },
+          { "judul": "Bootstrap" },
+          { "judul": "jQuery" },
+          { "judul": "AJAX" },
+          { "judul": "Nginx" },
+          { "judul": "Lerd" },
+          { "judul": "GitHub" },
+          { "judul": "Postman" },
+          { "judul": "Zed" },
+          { "judul": "Zen Browser" }
+        ]
+      },
+      {
+        "judul": "Analisis Masalah",
+        "subbab": [
+          { "judul": "Gambaran Umum Tugas Magang" },
+          {
+            "judul": "Perangkat Keras yang Digunakan",
+            "daftar": ["Laptop HP Victus 15", "Mouse", "Keyboard"]
+          },
+          {
+            "judul": "Perangkat Lunak yang Digunakan",
+            "daftar": [
+              "Zed",
+              "Lerd / Nginx",
+              "Zen Browser",
+              "Laravel",
+              "MySQL",
+              "GitHub",
+              "Postman"
+            ]
+          }
+        ]
+      },
+      { "judul": "Pembuatan dan Hasil Tugas Magang" }
+    ]
+  },
+  {
+    "judul": "Penutup",
+    "bagian": [
+      { "judul": "Kesimpulan" },
+      {
+        "judul": "Saran",
+        "subbab": [
+          { "judul": "Bagi Mahasiswa (Adik Tingkat)" },
+          { "judul": "Bagi Program Studi ({kampus})" },
+          { "judul": "Bagi Mahasiswa ({tempat_magang})" }
+        ]
+      }
+    ]
+  }
+]

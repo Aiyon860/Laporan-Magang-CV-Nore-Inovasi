@@ -1,1 +1,126 @@
 # Laporan-Magang-CV-Nore-Inovasi
+
+Laporan magang ditulis dengan [Typst](https://typst.app). Semua isi laporan ada di folder `data/` (JSON); file `.typ` hanya mengatur tampilan. Untuk mengisi laporan, cukup edit JSON.
+
+## Struktur
+
+```
+Laporan Magang_Daniel Adi Pratama_TI-4A.typ   setup halaman + urutan isi
+komponen.typ                                  komponen/helper (jarang perlu diubah)
+data/
+  metadata.json           identitas, kampus, dosen, pimpinan, tanggal
+  kata_pengantar.json     paragraf dan daftar ucapan terima kasih
+  bab.json                isi Bab 1-4
+  lampiran.json           daftar lampiran (nama file + caption)
+gambar/                   semua gambar dan file lampiran
+```
+
+## Kompilasi
+
+```sh
+typst compile "Laporan Magang_Daniel Adi Pratama_TI-4A.typ"
+# atau pantau perubahan:
+typst watch "Laporan Magang_Daniel Adi Pratama_TI-4A.typ"
+```
+
+## Aturan teks (berlaku di semua JSON)
+
+- Teks ditulis dalam markup Typst: `_miring_`, `*tebal*`, `` `kode` ``. Tanda `#` dan `$` punya arti khusus di Typst; awali dengan `\` (di JSON: `\\#`) jika ingin menampilkannya.
+- Di JSON, `"` ditulis `\"` dan baris baru ditulis `\n`. Tidak boleh ada koma di elemen terakhir.
+- **Variabel**: `{kunci}` otomatis diganti dari `data/metadata.json`. Contoh: `{kampus}`, `{tempat_magang}`, `{koor_prodi.nama}`, `{pimpinan_perusahaan.jabatan}`. Pakai ini daripada mengetik ulang nama yang sama.
+
+## `data/metadata.json`
+
+Identitas yang tampil di sampul, halaman pengesahan, dan kata pengantar: `judul`, `topik`, `nama`, `nim`, `prodi`, `jurusan`, `kampus`, `tahun`, `tempat_magang`, `posisi`, `mulai_magang`, `selesai_magang`, `kota`, `tanggal_pengesahan`, serta `koor_prodi`, `dosen_pembimbing`, `pimpinan_perusahaan`, `pembimbing_industri` (masing-masing `nama`, kadang `nip`/`jabatan`). `nip` ditulis sebagai string.
+
+`judul` dipakai di sampul (diawali tulisan "LAPORAN MAGANG" yang sudah tetap di `.typ`, jadi jangan diulang di sini), `topik` di halaman pengesahan.
+
+## `data/bab.json`
+
+Array bab. Urutan array = urutan bab (BAB I, II, ...).
+
+```json
+{
+  "judul": "Pelaksanaan Magang",
+  "bagian": [
+    { "judul": "Deskripsi Pelaksanaan Magang", "isi": ["Paragraf pengantar.", { "tabel": { "...": "lihat bagian tabel" } }] },
+    {
+      "judul": "Dasar Teori",
+      "isi": ["Paragraf pengantar subbab 3.2."],
+      "subbab": [
+        { "judul": "PHP", "isi": ["Paragraf pertama.", "Paragraf kedua dengan _miring_."] },
+        { "judul": "Laravel" }
+      ]
+    }
+  ]
+}
+```
+
+| Level | Field | Keterangan |
+|---|---|---|
+| Bab | `judul`, `bagian` | `judul` otomatis huruf kapital. `bagian` = subbab level 2 (1.1, 1.2, ...) |
+| Bagian (2) | `judul` | wajib; ditulis dengan huruf besar-kecil final (`"Visi dan Misi"`) |
+| | `isi` | array elemen: string = paragraf, objek = gambar/tabel/lampiran (lihat di bawah). Tanpa `isi` -> placeholder `lorem ipsum` |
+| | `daftar` | array item daftar bernomor, tampil setelah isi |
+| | `subbab` | array subbab level 3 (1.1.1, ...) dengan field `judul`, `isi`, `daftar` yang sama |
+
+Cara umum:
+
+- **Menambah subbab**: tambahkan objek `{ "judul": "..." }` di `subbab`/`bagian`. Penomoran otomatis.
+- **Menghapus/mengurutkan**: hapus atau pindahkan objeknya.
+- **Mengisi teks**: ganti placeholder dengan `"isi": ["paragraf 1", "paragraf 2"]`. Satu string = satu paragraf.
+- **Menambah bab**: tambahkan objek `{ "judul": ..., "bagian": [...] }` di array paling luar.
+- Tiap judul dan isinya otomatis tidak terpotong antar halaman.
+
+## `data/kata_pengantar.json`
+
+- `paragraf`: array paragraf pembuka.
+- `ucapan`: daftar bernomor ucapan terima kasih. Nama dosen/pimpinan sebaiknya memakai variabel (`{dosen_pembimbing.nama}`) agar sinkron dengan data lain.
+
+## Snippet gambar, tabel, dan lampiran
+
+Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara paragraf) pada `bab.json`. Gambar dan lampiran cukup merujuk **nama file** di folder `gambar/`.
+
+**Gambar** (masuk Daftar Gambar):
+
+```json
+{ "gambar": "arsitektur.png", "caption": "Arsitektur sistem", "lebar": 80 }
+```
+
+`lebar` = persen lebar halaman, opsional (default 80).
+
+**Tabel** (masuk Daftar Tabel):
+
+```json
+{
+  "tabel": {
+    "caption": "Daftar Endpoint",
+    "kolom": ["Endpoint", "Fungsi"],
+    "lebar": [1, 2],
+    "baris": [
+      ["GET /lists", "Menampilkan daftar"],
+      [["Poin satu", "Poin dua"], { "isi": "Sel gabungan 2 baris", "rowspan": 2 }],
+      [["Poin tiga"]]
+    ]
+  }
+}
+```
+
+- `lebar`: perbandingan lebar kolom, opsional (default sama rata).
+- Sel = string, **array string** (jadi poin-poin), atau objek `{ "isi": ..., "rowspan": n, "colspan": n }` untuk sel gabungan.
+- Sel yang hanya berisi `-` ditulis `"\\-"`, karena `-` di awal teks dibaca Typst sebagai poin daftar.
+- Tabel boleh pecah antar halaman. Teks setelah tabel tetap mengalir normal.
+
+**Lampiran** (masuk Daftar Lampiran):
+
+```json
+{ "lampiran": "surat-keterangan.png", "caption": "Surat keterangan magang" }
+```
+
+Lampiran ditaruh di `data/lampiran.json` (array berisi objek di atas); otomatis tampil di bagian LAMPIRAN di akhir laporan. Objek yang sama juga bisa ditaruh di `isi` bab mana pun.
+
+`caption` memakai aturan teks yang sama (markup dan variabel).
+
+## Yang masih diisi langsung di `.typ`
+
+Daftar Pustaka (di bagian akhir file `.typ`).

@@ -1,0 +1,157 @@
+// Komponen dan helper laporan. Konten (teks, daftar, jadwal) ada di folder data/.
+
+#let laporan = json("data/metadata.json")
+
+// ---------- Template teks
+// Data bersarang diratakan: (koor_prodi: (nama: "X")) -> ("koor_prodi.nama": "X")
+#let ratakan(d, awalan: "") = {
+  let hasil = (:)
+  for (k, v) in d {
+    if type(v) == dictionary {
+      hasil += ratakan(v, awalan: awalan + k + ".")
+    } else {
+      hasil.insert(awalan + k, str(v))
+    }
+  }
+  hasil
+}
+#let variabel = ratakan(laporan)
+
+// Ganti {kunci} dengan nilainya dari data/metadata.json
+#let isi(s) = variabel.pairs().fold(s, (acc, (k, v)) => acc.replace("{" + k + "}", v))
+
+// Teks JSON jadi konten Typst (boleh pakai markup seperti _miring_)
+#let teks(s) = eval(isi(s), mode: "markup")
+
+// ---------- Figure (gambar, tabel, lampiran)
+// Gambar: file di folder gambar/. g: {gambar: "nama.png", caption, lebar?: persen}
+#let figure_gambar(g) = figure(
+  image("gambar/" + g.gambar, width: g.at("lebar", default: 80) * 1%),
+  caption: teks(g.caption),
+)
+
+// Lampiran: file di folder gambar/. l: {lampiran: "nama.png", caption}
+// Daftar lampiran membaca kind: "lampiran"
+#let figure_lampiran(l) = figure(
+  image("gambar/" + l.lampiran, width: 100%),
+  kind: "lampiran",
+  supplement: [Lampiran],
+  caption: teks(l.caption),
+)
+
+// Sel tabel: "teks" | ["poin", "poin"] (jadi daftar poin) | {isi, rowspan?, colspan?}
+#let isi_sel(c) = if type(c) == array { list(..c.map(teks)) } else { teks(c) }
+#let sel(c) = if type(c) == dictionary {
+  table.cell(
+    rowspan: c.at("rowspan", default: 1),
+    colspan: c.at("colspan", default: 1),
+    breakable: false,
+    isi_sel(c.isi),
+  )
+} else { isi_sel(c) }
+
+// t: {caption, kolom: [..], lebar?: [..], baris: [[sel, ..], ..]}
+#let figure_tabel(t) = figure(
+  table(
+    columns: t.at("lebar", default: t.kolom.map(_ => 1)).map(w => w * 1fr),
+    table.header(..t.kolom.map(k => strong(teks(k)))),
+    ..t.baris.map(r => r.map(sel)).flatten(),
+  ),
+  kind: table,
+  caption: teks(t.caption),
+)
+
+// Satu elemen isi: string = paragraf, objek = gambar / tabel / lampiran
+#let blok(x) = {
+  if type(x) == str { par(teks(x)) }
+  else if "tabel" in x { figure_tabel(x.tabel) }
+  else if "gambar" in x { figure_gambar(x) }
+  else if "lampiran" in x { figure_lampiran(x) }
+  else { panic("elemen isi tidak dikenal: " + repr(x)) }
+}
+
+// ---------- Isi bab
+// Satu kelompok (judul + isinya) yang tidak boleh terpotong antar halaman
+#let grup(..isi) = block(breakable: false, stack(spacing: 1.6em, ..isi))
+
+// Daftar bernomor dari array string
+#let daftar_nomor(items, indent: 1.5em) = pad(left: indent, enum(..items.map(teks)))
+
+// Isi satu bagian: paragraf, gambar, tabel, dan lampiran dari JSON, lalu daftar opsional.
+// Judul + isi sampai tabel pertama jadi satu grup; sisanya mengalir (tabel boleh pecah halaman).
+// b: {judul, isi?: (string | {gambar} | {tabel} | {lampiran}), daftar?}
+#let kelompok(level, b) = {
+  let konten = b.at("isi", default: (none,))
+  let item = konten.map(x => if x == none { par(lorem(30)) } else { blok(x) })
+  if "daftar" in b { item.push(daftar_nomor(b.daftar)) }
+
+  let judul = heading(level: level, isi(b.judul))
+  let i_tabel = konten.position(x => type(x) == dictionary and "tabel" in x)
+  if i_tabel == none {
+    grup(judul, ..item)
+  } else {
+    stack(spacing: 1.6em, grup(judul, ..item.slice(0, i_tabel)), ..item.slice(i_tabel))
+  }
+}
+
+// Subbab level 2 beserta subbab level 3-nya. b: {judul, isi?, daftar?, subbab?}
+#let bagian(b) = stack(
+  spacing: 1.6em,
+  kelompok(2, b),
+  ..b.at("subbab", default: ()).map(s => kelompok(3, s)),
+)
+
+#let bab(b) = stack(
+  dir: ttb,
+  spacing: 3.6em,
+
+  heading(upper(b.judul)),
+  stack(spacing: 2.4em, ..b.bagian.map(bagian)),
+)
+
+// ---------- Halaman depan
+#let penandatangan(nama, keterangan: none) = [
+  #underline(text(nama, weight: "bold"))#if keterangan != none [ \ #keterangan]
+]
+
+// Orang di blok tanda tangan; NIP hanya muncul kalau ada
+#let orang_ttd(o) = penandatangan(o.nama, keterangan: if "nip" in o { "NIP. " + o.nip })
+
+// mengetahui / menyetujui: (label: [..], orang: (nama:, nip?:))
+#let halaman_pengesahan(judul, mengetahui, menyetujui) = stack(
+  dir: ttb,
+  spacing: 3.6em,
+
+  heading(upper(judul)),
+
+  grid(
+    columns: (0.4fr, auto, 1fr),
+    column-gutter: 1em,
+    row-gutter: 1.4em,
+
+    [Tempat Magang],[:],[#laporan.tempat_magang],
+    [Topik/Objek Magang],[:],[#laporan.topik],
+    [Waktu Pelaksanaan],[:],[#laporan.mulai_magang - #laporan.selesai_magang],
+  ),
+
+  par("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan " + laporan.kampus + "."),
+
+  grid(
+    columns: (1fr, 1fr),
+    row-gutter: 0.8em,
+    column-gutter: 3em,
+    rows: (auto, 10%, auto, 8%, auto, 10%, auto),
+
+    [],[#laporan.kota, #laporan.tanggal_pengesahan \ Penyusun],
+    [],[],
+    [],[#penandatangan(laporan.nama, keterangan: "NIM " + laporan.nim)],
+    [],[],
+    mengetahui.label, menyetujui.label,
+    [],[],
+    orang_ttd(mengetahui.orang), orang_ttd(menyetujui.orang),
+  )
+)
+
+// Daftar isi / gambar / tabel / lampiran
+#let daftar(judul, ..args) = outline(title: [#upper(judul)], ..args)
+

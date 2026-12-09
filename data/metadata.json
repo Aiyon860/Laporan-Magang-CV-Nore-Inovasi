@@ -1,0 +1,33 @@
+{
+  "judul": "ON THE WAY MASIH BINGUNG NYARI JUDUL\nCV NORE INOVASI",
+  "topik": "ON THE WAY MASIH BINGUNG NYARI JUDUL CV NORE INOVASI",
+
+  "nama": "Daniel Adi Pratama",
+  "nim": "4.33.23.0.07",
+  "prodi": "Teknologi Rekayasa Komputer",
+  "jurusan": "Teknik Elektro",
+  "kampus": "Politeknik Negeri Semarang",
+  "tahun": 2027,
+
+  "tempat_magang": "CV Nore Inovasi",
+  "posisi": "Backend Developer",
+  "mulai_magang": "3 Agustus 2026",
+  "selesai_magang": "31 Desember 2026",
+
+  "kota": "Semarang",
+  "tanggal_pengesahan": "Januari 2027",
+
+  "koor_prodi": {
+    "nama": "Kuwat Santoso, S.Kom., M.Kom.",
+    "nip": "198407192019031008"
+  },
+  "dosen_pembimbing": {
+    "nama": "Dr. Sukamto, S.Kom., M.T.",
+    "nip": "197101172003121001"
+  },
+  "pimpinan_perusahaan": {
+    "nama": "Noer Tjahja Moekthi Prajitno, S.T., M.Sc.",
+    "jabatan": "CEO"
+  },
+  "pembimbing_industri": { "nama": "Erditya Lintang Alifansyah" }
+}

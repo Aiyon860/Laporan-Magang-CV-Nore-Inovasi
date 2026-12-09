@@ -1,0 +1,17 @@
+{
+  "paragraf": [
+    "Puji syukur penulis panjatkan kepada Tuhan Yang Maha Esa atas segala rahmat dan karunia-Nya, sehingga penulis dapat menyelesaikan pelaksanaan kerja praktik dan penyusunan laporan magang yang berjudul [JUDUL LAPORAN MAGANG] dengan baik. Laporan ini disusun sebagai salah satu syarat kelulusan pada Program Studi {prodi}, Program Diploma IV, {kampus}. Kegiatan magang dilaksanakan di {tempat_magang} dengan posisi sebagai {posisi}. Melalui kegiatan ini, penulis memperoleh pengalaman di bidang pengembangan perangkat lunak serta pemeliharaan (maintenance) perangkat lunak.",
+    "Dalam pelaksanaan magang dan penyusunan laporan ini, penulis mendapat banyak bantuan, bimbingan, dan dukungan dari berbagai pihak. Oleh karena itu, penulis mengucapkan terima kasih kepada:"
+  ],
+  "ucapan": [
+    "Tuhan Yang Maha Esa atas kesehatan, kekuatan, dan kelancaran selama kegiatan magang berlangsung.",
+    "Kedua orang tua yang selalu memberikan doa, dukungan, dan semangat. Bapak Dr. Garup Lambang Goro, S.T., M.T., selaku Direktur {kampus}.",
+    "Bapak Yusnan Badruzzaman, S.T., M.Eng., selaku Ketua Jurusan {jurusan} {kampus}.",
+    "Bapak {koor_prodi.nama}, selaku Ketua Program Studi {prodi} {kampus}, yang telah membantu menjawab berbagai pertanyaan penulis serta memberikan arahan dan bimbingan akademis terkait pelaksanaan magang.",
+    "Bapak {dosen_pembimbing.nama}, selaku dosen pembimbing magang, yang telah memberikan informasi, arahan, dan bimbingan akademis selama kegiatan magang dan penyusunan laporan ini.",
+    "Bapak {pimpinan_perusahaan.nama}, selaku {pimpinan_perusahaan.jabatan} {tempat_magang}, yang telah memberikan kesempatan kepada penulis untuk melaksanakan dan berpartisipasi dalam kegiatan magang di perusahaan.",
+    "Bapak {pembimbing_industri.nama}, selaku pendamping magang di bagian backend {tempat_magang}, yang telah memberikan arahan serta menjadi mentor yang sangat membimbing selama penulis menjalani magang.",
+    "Teman-teman seangkatan Program Studi {prodi} atas kebersamaan dan dukungannya.",
+    "Semua pihak lain yang tidak dapat penulis sebutkan satu per satu."
+  ]
+}
