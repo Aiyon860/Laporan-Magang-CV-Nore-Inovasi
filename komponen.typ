@@ -23,12 +23,16 @@
 // Teks JSON jadi konten Typst (boleh pakai markup seperti _miring_)
 #let teks(s) = eval(isi(s), mode: "markup")
 
+// Nomor figure "<bab>.<urutan di bab>", mis. 2.3; dipakai di caption dan daftar gambar/tabel/lampiran
+#let nomor_figure(n) = numbering("1.1", counter(heading).get().first(), n)
+
 // ---------- Figure (gambar, tabel, lampiran)
 // Gambar: file di folder gambar/. g: {gambar: "nama.png", caption, lebar?: persen}
-#let figure_gambar(g) = figure(
+// label?: nama label agar bisa dirujuk dengan @nama di teks
+#let figure_gambar(g) = [#figure(
   image("gambar/" + g.gambar, width: g.at("lebar", default: 80) * 1%),
   caption: teks(g.caption),
-)
+)#if "label" in g { label(g.label) }]
 
 // Lampiran: file di folder gambar/. l: {lampiran: "nama.png", caption}
 // Daftar lampiran membaca kind: "lampiran"
@@ -85,7 +89,7 @@
   let item = konten.map(x => if x == none { par(lorem(30)) } else { blok(x) })
   if "daftar" in b { item.push(daftar_nomor(b.daftar)) }
 
-  let judul = heading(level: level, isi(b.judul))
+  let judul = heading(level: level, teks(b.judul))
   let i_tabel = konten.position(x => type(x) == dictionary and "tabel" in x)
   if i_tabel == none {
     grup(judul, ..item)

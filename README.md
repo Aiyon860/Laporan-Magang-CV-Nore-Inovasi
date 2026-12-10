@@ -87,7 +87,7 @@ Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara para
 { "gambar": "arsitektur.png", "caption": "Arsitektur sistem", "lebar": 80 }
 ```
 
-`lebar` = persen lebar halaman, opsional (default 80).
+`lebar` = persen lebar halaman, opsional (default 80). `label` = nama untuk dirujuk di teks dengan `@nama` (mis. `"label": "gbr-logo"` lalu `@gbr-logo` jadi "Gambar 2.1"), opsional.
 
 **Tabel** (masuk Daftar Tabel):
 
@@ -120,6 +120,8 @@ Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara para
 Lampiran ditaruh di `data/lampiran.json` (array berisi objek di atas); otomatis tampil di bagian LAMPIRAN di akhir laporan. Objek yang sama juga bisa ditaruh di `isi` bab mana pun.
 
 `caption` memakai aturan teks yang sama (markup dan variabel).
+
+Penomoran gambar, tabel, dan lampiran otomatis per bab (`Gambar 2.3` = gambar ke-3 di Bab II). Lampiran yang ada di `data/lampiran.json` (bagian LAMPIRAN) bernomor urut biasa: `Lampiran 1`, `Lampiran 2`, ...
 
 ## Yang masih diisi langsung di `.typ`
 

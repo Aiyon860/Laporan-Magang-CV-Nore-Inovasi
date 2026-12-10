@@ -13,9 +13,11 @@
 )
 
 #set figure(
-  numbering: "1.1",
+  numbering: nomor_figure,
   gap: 1.2em,
 )
+#show figure: set align(center)
+#show figure: set block(width: 100%)
 #show figure.where(kind: table): set block(breakable: true)
 
 #set table(
@@ -36,6 +38,7 @@
 }
 
 #show heading.where(level: 1): set align(center)
+
 #show heading: set text(size: 12pt)
 
 #let filename = "Laporan Magang_Daniel Adi Pratama_TI-4A"
@@ -169,13 +172,17 @@
 } else {
   numbering("1.1", ..n)
 })
-#show heading.where(level: 1): it => context {
-  if it.numbering == none {
-    return align(center)[#upper(it.body)]
-  }
+// Judul bab: nomor gambar/tabel/lampiran diulang dari 1 di tiap bab
+#show heading.where(level: 1): it => {
+  for k in (image, table, "lampiran") { counter(figure.where(kind: k)).update(0) }
+  context {
+    if it.numbering == none {
+      return align(center)[#upper(it.body)]
+    }
 
-  let n = counter(heading).at(it.location()).first()
-  align(center)[#numbering(it.numbering, n) \ #upper(it.body)]
+    let n = counter(heading).at(it.location()).first()
+    align(center)[#numbering(it.numbering, n) \ #upper(it.body)]
+  }
 }
 
 //---------- Bab 1-4 (isi di data/bab.json)
@@ -191,6 +198,7 @@
 
 #pagebreak()
 
-//---------- Lampiran
+//---------- Lampiran (di luar bab: nomor urut biasa)
+#set figure(numbering: "1")
 #heading(upper("lampiran"))
 #for l in json("data/lampiran.json") { blok(l) }

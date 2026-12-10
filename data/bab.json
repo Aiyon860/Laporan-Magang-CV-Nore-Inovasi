@@ -2,26 +2,46 @@
   {
     "judul": "Pendahuluan",
     "bagian": [
-      { "judul": "Latar Belakang" },
-      { "judul": "Ruang Lingkup" },
-      { "judul": "Tujuan" },
+      {
+        "judul": "Latar Belakang"
+      },
+      {
+        "judul": "Ruang Lingkup"
+      },
+      {
+        "judul": "Tujuan"
+      },
       {
         "judul": "Manfaat",
         "subbab": [
-          { "judul": "Bagi Mahasiswa" },
-          { "judul": "Bagi {tempat_magang}" },
-          { "judul": "Bagi {kampus}" }
+          {
+            "judul": "Bagi Mahasiswa"
+          },
+          {
+            "judul": "Bagi {tempat_magang}"
+          },
+          {
+            "judul": "Bagi {kampus}"
+          }
         ]
       },
-      { "judul": "Tempat dan Waktu Pelaksanaan" },
+      {
+        "judul": "Tempat dan Waktu Pelaksanaan"
+      },
       {
         "judul": "Metodologi",
         "subbab": [
-          { "judul": "Metode Interview" },
-          { "judul": "Metode Literatur" }
+          {
+            "judul": "Metode Interview"
+          },
+          {
+            "judul": "Metode Literatur"
+          }
         ]
       },
-      { "judul": "Sistematika" }
+      {
+        "judul": "Sistematika"
+      }
     ]
   },
   {
@@ -29,58 +49,125 @@
     "bagian": [
       {
         "judul": "Deskripsi Singkat Perusahaan",
-        "isi": ["[isi deskripsi]"]
-      },
-      {
-        "judul": "Visi dan Misi",
-        "isi": ["[pengantar sebelum visi dan misi]"],
-        "subbab": [
+        "isi": [
+          "CV Nore Inovasi adalah perusahaan yang bergerak di bidang pengembangan teknologi informasi. Perusahaan ini dirintis pada Oktober 2019 oleh Noer Prajitno, S.T., M.Sc. sebagai pendiri (_founder_) bersama Daniel Ismanto, S.T. sebagai pendiri bersama (_co-founder_). Pada awalnya, Nore hanya menyediakan jasa pembuatan _website_. Seiring berjalannya waktu, layanan perusahaan berkembang ke pembuatan aplikasi _mobile_, sistem informasi, dan _digital marketing_.",
+          "Nama \"Nore\" merupakan akronim dari \"no repot\". Nama ini menggambarkan komitmen perusahaan untuk menghadirkan solusi teknologi informasi yang praktis, mudah, dan terjangkau bagi berbagai kalangan, yang tercermin dalam motto _\"No Repot, No Rempong\"_ dan _\"Simply Better Future\"_. Identitas visual yang merepresentasikan semangat kemudahan layanan tersebut tertuang dalam logo perusahaan, yang ditunjukkan pada @gbr-logo. Pada tahun 2023, perusahaan memisahkan unit usahanya menjadi Nore Digital Agency (NDA) untuk layanan _website_ dan pemasaran digital, serta Nore Innovation (NI) untuk pengembangan sistem informasi dan aplikasi _mobile_.",
           {
-            "judul": "Visi",
-            "isi": ["[isi visi]"]
-          },
-          {
-            "judul": "Misi",
-            "isi": ["[isi misi]"]
+            "gambar": "Logo_Nore.png",
+            "caption": "Logo CV Nore Inovasi",
+            "lebar": 60,
+            "label": "gbr-logo"
           }
         ]
       },
       {
         "judul": "Layanan Perusahaan",
         "isi": [
-          "[pengantar sebelum poin penjabaran masing masing layanan perusahaan]"
+          "CV Nore Inovasi menyediakan layanan teknologi yang dirancang untuk mendukung kebutuhan digital bisnis dan perusahaan. Layanan tersebut dikelompokkan sebagai berikut."
         ],
         "subbab": [
           {
-            "judul": "Website",
-            "isi": ["[isi penjelasan layanan website]"]
+            "judul": "_Website_",
+            "isi": [
+              "Layanan ini mencakup pembuatan _website company profile_, katalog, hingga _e-commerce_, lengkap dengan _domain_, _hosting_, tampilan yang responsif di perangkat _mobile_, optimasi _SEO_, serta pengoperasian dan pemeliharaan _website_. Layanan ini ditangani oleh Nore Digital Agency."
+            ]
           },
           {
-            "judul": "Digital Marketing",
-            "isi": ["[isi penjelasan layanan digital marketing]"]
+            "judul": "_Digital Marketing_",
+            "isi": [
+              "Layanan ini membantu klien meningkatkan visibilitas dan efektivitas pemasaran secara _online_, melalui pembuatan konten media sosial serta pengelolaan iklan berbayar seperti _Meta Ads_ dan _Google Ads_, dengan dukungan strategi _SEO_."
+            ]
           },
           {
-            "judul": "Sistem Informasi dan Mobile App",
-            "isi": ["[isi penjelasan layanan sistem informasi dan mobile app]"]
+            "judul": "Sistem Informasi dan _Mobile App_",
+            "isi": [
+              "Layanan ini mencakup pengembangan sistem informasi berbasis _web_ dan aplikasi _mobile Android_ dan _iOS_ yang dirancang sesuai dengan proses bisnis klien, seperti pelacakan logistik, _CRM_, layanan purna jual, dan sistem keuangan. Layanan ini ditangani oleh Nore Innovation, termasuk konsultasi dan pemeliharaan sistem setelah peluncuran."
+            ]
           }
         ]
       },
-      { "judul": "Struktur Organisasi" },
+      {
+        "judul": "Struktur Organisasi",
+        "isi": [
+          "Struktur organisasi yang jelas membantu setiap anggota memahami peran, tanggung jawab, dan alur koordinasi, sehingga pekerjaan berjalan lebih efektif dan tidak tumpang tindih. Struktur CV Nore Inovasi ditunjukkan pada @gbr-struktur.",
+          {
+            "gambar": "Struktur_Organisasi_Nore.png",
+            "caption": "Struktur Organisasi CV Nore Inovasi",
+            "lebar": 100,
+            "label": "gbr-struktur"
+          },
+          "Pada @gbr-struktur, CEO (Noer) berada di puncak struktur dan membawahi COO (Daniel), divisi _Marketing_, serta Herman sebagai penasihat (_adviser_) yang membawahi divisi _Finance_. Di bawah COO terdapat CTO (Agyan) yang memimpin dua tim pengembang, yaitu NDA Dev (CMS dan _Content_) dan NI Dev (_Frontend_ dan _Backend_), serta divisi _Operation_ yang berisi _QA/Tester_, _IT Consultant_, dan _Dev Ops_. Divisi _Marketing_ terdiri dari _Communication_ dan _Business Development_, sedangkan divisi _Finance_ terdiri dari _Administration_ dan HRD. Setiap tim dipimpin oleh anggota senior yang bertanggung jawab atas timnya. Selain itu, struktur produk menunjukkan tiga lini produk, yaitu Nore Digital Agency, UKM Lokal (ULo), dan Hotely. Selama magang, penulis ditempatkan di tim _Backend_ di bawah NI Dev."
+        ]
+      },
       {
         "judul": "Portofolio",
         "subbab": [
           {
-            "judul": "Portofolio Website"
+            "judul": "Portofolio _Website_",
+            "isi": [
+              "Nore Digital Agency telah mengembangkan _website_ untuk berbagai bidang usaha. Contohnya ditunjukkan pada @gbr-web.",
+              {
+                "gambar": "NDA_Website_Nore.png",
+                "caption": "Contoh Proyek _Website_",
+                "lebar": 100,
+                "label": "gbr-web"
+              },
+              "Pada @gbr-web, proyek _website_ mencakup Oh My Goodnest, Kota Satu Property (properti), Antara Logistik (logistik), Elka Jaya Mandiri (konstruksi), Kain Kuno (_e-commerce_), dan PT Mitra Inti Bangkit Undagi (MIBU). Setiap _website_ dirancang dengan tampilan dan fitur yang disesuaikan dengan identitas dan kebutuhan klien."
+            ]
           },
           {
-            "judul": "Portofolio Digital Marketing"
+            "judul": "Portofolio _Digital Marketing_",
+            "isi": [
+              "Di bidang _digital marketing_, Nore Digital Agency mengerjakan pembuatan konten media sosial dan pengelolaan iklan berbayar. Contoh konten ditunjukkan pada @gbr-konten, dan contoh iklan pada @gbr-ads.",
+              {
+                "gambar": "NDA_Digital Marketing_Nore.png",
+                "caption": "Contoh Proyek _Digital Marketing_ (_Content_)",
+                "lebar": 100,
+                "label": "gbr-konten"
+              },
+              "Pada @gbr-konten, konten media sosial dibuat untuk klien seperti Delaval, Dapra, Gammaactive, Alsensindoneisa, Eropa Motor, dan Greennuri Residence.",
+              {
+                "gambar": "NDA_Digital Marketing 2_Nore.png",
+                "caption": "Contoh Proyek _Digital Marketing_ (_Meta Ads_ dan _Google Ads_)",
+                "lebar": 100,
+                "label": "gbr-ads"
+              },
+              "Pada @gbr-ads, pengelolaan _Meta Ads_ dilakukan untuk Hello Stay, Allstay Hospitality, dan Rifran, sedangkan _Google Ads_ untuk Dapra, PT Mitra Inti Bangkit Undagi, dan Hayed Consulting."
+            ]
           },
           {
-            "judul": "Portfolio Sistem Informasi dan Mobile App"
+            "judul": "Portofolio Sistem Informasi dan _Mobile App_",
+            "isi": [
+              "Nore Innovation mengembangkan sistem informasi dan aplikasi _mobile_ untuk kebutuhan operasional bisnis. Contohnya ditunjukkan pada @gbr-ni.",
+              {
+                "gambar": "NI_Sistem Informasi_Mobile_App_Nore.png",
+                "caption": "Contoh Proyek Sistem Informasi dan _Mobile App_",
+                "lebar": 100,
+                "label": "gbr-ni"
+              },
+              "Pada @gbr-ni, proyek yang dikerjakan antara lain _Logistic Tracking_ untuk pelacakan pengiriman, _CRM_ untuk mengelola pelanggan dan memantau kinerja tim pemasaran, _After Sales_ untuk layanan purna jual sepeda listrik, _Fintech_ untuk transfer dan konversi mata uang lintas negara, _Merchant Payment Solution_ untuk pengembangan antarmuka sistem pembayaran, _Village Welfare Monitoring_ untuk pemantauan kesejahteraan desa, serta _Smart Bird Nest Control and Monitoring_ berbasis _IoT_ untuk memantau kelembapan dan suhu rumah walet."
+            ]
           }
         ]
       },
-      { "judul": "Lokasi Perusahaan" }
+      {
+        "judul": "Lokasi Perusahaan",
+        "isi": [
+          "CV Nore Inovasi berkantor di Jl. Wologito Tengah I No. 1, RT 07/RW 06, Kembangarum, Kecamatan Semarang Barat, Kota Semarang, Jawa Tengah 50183. Jam kerja kantor adalah Senin sampai Jumat, pukul 09.00 hingga 17.00 WIB. Lokasi kantor ditunjukkan pada @gbr-peta dan tampak depan kantor pada @gbr-fasad.",
+          {
+            "gambar": "Lokasi_Gmaps_Nore.png",
+            "caption": "Peta Lokasi Kantor CV Nore Inovasi",
+            "lebar": 100,
+            "label": "gbr-peta"
+          },
+          {
+            "gambar": "Fasad_Nore.jpeg",
+            "caption": "Fasad Kantor CV Nore Inovasi",
+            "lebar": 100,
+            "label": "gbr-fasad"
+          }
+        ]
+      }
     ]
   },
   {
@@ -103,14 +190,20 @@
                 [
                   ["_Onboarding_"],
                   "\\-",
-                  { "isi": "3 Agustus 2026", "rowspan": 1 }
+                  {
+                    "isi": "3 Agustus 2026",
+                    "rowspan": 1
+                  }
                 ],
                 [
                   [
                     "Pengerjaan task awal membuat sistem toko online sederhana desain menggunakan Laravel 6 dan Docker"
                   ],
                   "Sistem Toko",
-                  { "isi": "4 -- 7 Agustus 2026", "rowspan": 2 }
+                  {
+                    "isi": "4 -- 7 Agustus 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -126,7 +219,10 @@
                     "Setup Virtual Host pada Docker"
                   ],
                   "OP Ticketing",
-                  { "isi": "10 -- 14 Agustus 2026", "rowspan": 1 }
+                  {
+                    "isi": "10 -- 14 Agustus 2026",
+                    "rowspan": 1
+                  }
                 ],
                 [
                   [
@@ -134,7 +230,10 @@
                     "Menambah fitur filter di menu data proyek dan kolom divisi & jabatan di tabel menu gaji karyawan"
                   ],
                   "OP Ticketing",
-                  { "isi": "17 -- 21 Agustus 2026", "rowspan": 1 }
+                  {
+                    "isi": "17 -- 21 Agustus 2026",
+                    "rowspan": 1
+                  }
                 ],
                 [
                   [
@@ -142,7 +241,10 @@
                     "Menambah fitur HPP pada cost projek"
                   ],
                   "OP Ticketing",
-                  { "isi": "24 -- 28 Agustus 2026", "rowspan": 2 }
+                  {
+                    "isi": "24 -- 28 Agustus 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -153,7 +255,10 @@
                 [
                   ["Memperbaiki bug UI pada halaman Patchlist dan Leads"],
                   "OP Ticketing",
-                  { "isi": "31 Agustus --\\ 4 September 2026", "rowspan": 2 }
+                  {
+                    "isi": "31 Agustus --\\ 4 September 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [["Penyesuaian Product List Best Seller Otomatis"], "Yuapp"],
                 [
@@ -163,7 +268,10 @@
                     "Memperbaiki bug logic pada halaman Supplier"
                   ],
                   "OP Ticketing",
-                  { "isi": "7 -- 11 September 2026", "rowspan": 2 }
+                  {
+                    "isi": "7 -- 11 September 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [["Memperbaiki bug UI halaman Edit Order"], "Yuapp"],
                 [
@@ -172,7 +280,10 @@
                     "Implementasi perubahan alur fitur pengajuan cuti karyawan"
                   ],
                   "OP Ticketing",
-                  { "isi": "14 -- 18 September 2026", "rowspan": 2 }
+                  {
+                    "isi": "14 -- 18 September 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -183,7 +294,10 @@
                 [
                   ["Implementasi perubahan alur fitur pengajuan cuti karyawan"],
                   "OP Ticketing",
-                  { "isi": "21 -- 25 September 2026", "rowspan": 2 }
+                  {
+                    "isi": "21 -- 25 September 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [["Implementasi API fitur Wishlist"], "Yuapp"],
                 [
@@ -195,12 +309,18 @@
                     "Perbaikan UI tombol Skip yang tidak merespon di halaman Antrean NDA"
                   ],
                   "OP Ticketing",
-                  { "isi": "28 September --\\ 2 Oktober 2026", "rowspan": 1 }
+                  {
+                    "isi": "28 September --\\ 2 Oktober 2026",
+                    "rowspan": 1
+                  }
                 ],
                 [
                   ["Penyesuaian behavior pada sidebar"],
                   "OP Ticketing",
-                  { "isi": "5 -- 9 Oktober 2026", "rowspan": 3 }
+                  {
+                    "isi": "5 -- 9 Oktober 2026",
+                    "rowspan": 3
+                  }
                 ],
                 [
                   [
@@ -221,7 +341,10 @@
                     "Penambahan Fitur Print Voucher Penerimaan pada modul Accounting"
                   ],
                   "OP Ticketing",
-                  { "isi": "12 -- 16 Oktober 2026", "rowspan": 3 }
+                  {
+                    "isi": "12 -- 16 Oktober 2026",
+                    "rowspan": 3
+                  }
                 ],
                 [
                   [
@@ -234,7 +357,10 @@
                 [
                   ["Perbaikan Bug simpan harga untuk JNT Cargo di Edit Order"],
                   "Yuapp",
-                  { "isi": "19 -- 23 Oktober 2026", "rowspan": 2 }
+                  {
+                    "isi": "19 -- 23 Oktober 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -246,7 +372,10 @@
                 [
                   ["Penyesuaian fitur Presensi untuk karyawan WFH"],
                   "OP Ticketing",
-                  { "isi": "26 -- 30 Oktober 2026", "rowspan": 2 }
+                  {
+                    "isi": "26 -- 30 Oktober 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -261,7 +390,10 @@
                     "Penambahan konfirmasi modal di fitur duplikat card/task"
                   ],
                   "OP Ticketing",
-                  { "isi": "2 -- 6 November 2026", "rowspan": 3 }
+                  {
+                    "isi": "2 -- 6 November 2026",
+                    "rowspan": 3
+                  }
                 ],
                 [
                   [
@@ -280,7 +412,10 @@
                 [
                   ["Penambahan fitur Grafik Leads"],
                   "OP Ticketing",
-                  { "isi": "9 -- 13 November 2026", "rowspan": 3 }
+                  {
+                    "isi": "9 -- 13 November 2026",
+                    "rowspan": 3
+                  }
                 ],
                 [
                   [
@@ -303,7 +438,10 @@
                     "Implementasi fitur statistik proyek aktif per kategori layanan dari masing-masing unit bisnis"
                   ],
                   "OP Ticketing",
-                  { "isi": "16 -- 20 November 2026", "rowspan": 1 }
+                  {
+                    "isi": "16 -- 20 November 2026",
+                    "rowspan": 1
+                  }
                 ],
                 [
                   [
@@ -312,7 +450,10 @@
                     "Penambahan Jenis Tagihan Langganan dan Reimburse"
                   ],
                   "OP Ticketing",
-                  { "isi": "23 -- 27 November 2026", "rowspan": 2 }
+                  {
+                    "isi": "23 -- 27 November 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -326,7 +467,10 @@
                     "Penyesuaian perhitungan Target Ideal s/d Hari & Status Hari Ini di Dashboard Web & PWA"
                   ],
                   "OP Ticketing",
-                  { "isi": "30 November --\\ 4 Desember 2026", "rowspan": 2 }
+                  {
+                    "isi": "30 November --\\ 4 Desember 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [
                   [
@@ -338,31 +482,46 @@
                 [
                   [],
                   "OP Ticketing",
-                  { "isi": "7 -- 11 Desember 2026", "rowspan": 2 }
+                  {
+                    "isi": "7 -- 11 Desember 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [[], "Yuapp"],
                 [
                   [],
                   "OP Ticketing",
-                  { "isi": "14 -- 18 Desember 2026", "rowspan": 2 }
+                  {
+                    "isi": "14 -- 18 Desember 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [[], "Yuapp"],
                 [
                   [],
                   "OP Ticketing",
-                  { "isi": "21 -- 25 Desember 2026", "rowspan": 2 }
+                  {
+                    "isi": "21 -- 25 Desember 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [[], "Yuapp"],
                 [
                   [],
                   "OP Ticketing",
-                  { "isi": "28 -- 30 Desember 2026", "rowspan": 2 }
+                  {
+                    "isi": "28 -- 30 Desember 2026",
+                    "rowspan": 2
+                  }
                 ],
                 [[], "Yuapp"],
                 [
                   ["_Offboarding_"],
                   "\\-",
-                  { "isi": "31 Desember 2026", "rowspan": 1 }
+                  {
+                    "isi": "31 Desember 2026",
+                    "rowspan": 1
+                  }
                 ]
               ]
             }
@@ -372,30 +531,68 @@
       {
         "judul": "Dasar Teori",
         "subbab": [
-          { "judul": "PHP" },
-          { "judul": "Laravel" },
-          { "judul": "MVC" },
-          { "judul": "Composer" },
-          { "judul": "MySQL" },
-          { "judul": "REST API" },
-          { "judul": "HTML" },
-          { "judul": "CSS" },
-          { "judul": "JS" },
-          { "judul": "Bootstrap" },
-          { "judul": "jQuery" },
-          { "judul": "AJAX" },
-          { "judul": "Nginx" },
-          { "judul": "Lerd" },
-          { "judul": "GitHub" },
-          { "judul": "Postman" },
-          { "judul": "Zed" },
-          { "judul": "Zen Browser" }
+          {
+            "judul": "PHP"
+          },
+          {
+            "judul": "Laravel"
+          },
+          {
+            "judul": "MVC"
+          },
+          {
+            "judul": "Composer"
+          },
+          {
+            "judul": "MySQL"
+          },
+          {
+            "judul": "REST API"
+          },
+          {
+            "judul": "HTML"
+          },
+          {
+            "judul": "CSS"
+          },
+          {
+            "judul": "JS"
+          },
+          {
+            "judul": "Bootstrap"
+          },
+          {
+            "judul": "jQuery"
+          },
+          {
+            "judul": "AJAX"
+          },
+          {
+            "judul": "Nginx"
+          },
+          {
+            "judul": "Lerd"
+          },
+          {
+            "judul": "GitHub"
+          },
+          {
+            "judul": "Postman"
+          },
+          {
+            "judul": "Zed"
+          },
+          {
+            "judul": "Zen Browser"
+          }
         ]
       },
       {
         "judul": "Analisis Masalah",
         "subbab": [
-          { "judul": "Gambaran Umum Tugas Magang" },
+          {
+            "judul": "Gambaran Umum Tugas Magang"
+          },
           {
             "judul": "Perangkat Keras yang Digunakan",
             "daftar": ["Laptop HP Victus 15", "Mouse", "Keyboard"]
@@ -414,19 +611,29 @@
           }
         ]
       },
-      { "judul": "Pembuatan dan Hasil Tugas Magang" }
+      {
+        "judul": "Pembuatan dan Hasil Tugas Magang"
+      }
     ]
   },
   {
     "judul": "Penutup",
     "bagian": [
-      { "judul": "Kesimpulan" },
+      {
+        "judul": "Kesimpulan"
+      },
       {
         "judul": "Saran",
         "subbab": [
-          { "judul": "Bagi Mahasiswa (Adik Tingkat)" },
-          { "judul": "Bagi Program Studi ({kampus})" },
-          { "judul": "Bagi Mahasiswa ({tempat_magang})" }
+          {
+            "judul": "Bagi Mahasiswa (Adik Tingkat)"
+          },
+          {
+            "judul": "Bagi Program Studi ({kampus})"
+          },
+          {
+            "judul": "Bagi Mahasiswa ({tempat_magang})"
+          }
         ]
       }
     ]
