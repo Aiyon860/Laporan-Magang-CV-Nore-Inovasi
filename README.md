@@ -123,6 +123,6 @@ Lampiran ditaruh di `data/lampiran.json` (array berisi objek di atas); otomatis 
 
 Penomoran gambar, tabel, dan lampiran otomatis per bab (`Gambar 2.3` = gambar ke-3 di Bab II). Lampiran yang ada di `data/lampiran.json` (bagian LAMPIRAN) bernomor urut biasa: `Lampiran 1`, `Lampiran 2`, ...
 
-## Yang masih diisi langsung di `.typ`
+## Sitasi dan Daftar Pustaka
 
-Daftar Pustaka (di bagian akhir file `.typ`).
+Referensi disimpan di `Laporan_Magang.bib` (ekspor dari Zotero). Di teks JSON mana pun, kutip dengan `@kunci` (mis. `@thestandishgroupCHAOSReport20152015a`) atau `@kunci[hlm. 5]` untuk menyebut halaman. Daftar Pustaka dibuat otomatis (gaya APA) hanya dari entri yang dikutip.

@@ -17,3 +17,4 @@ Laporan magang ditulis dengan Typst. Panduan lengkap mengisi laporan ada di `REA
   - Di Zed: `ctrl+shift+i`.
   - Dari terminal: `npx --yes prettier --write "data/**/*.json"` (formatter yang sama dengan Zed).
 - Setelah mengubah `.typ` atau JSON, pastikan kompilasi lolos: `typst compile "Laporan Magang_Daniel Adi Pratama_TI-4A.typ"`.
+- **Jangan langsung `git add`/stage, commit, maupun push setiap selesai mengubah sesuatu.** Lakukan hanya jika user memintanya secara eksplisit; tanpa permintaan itu, biarkan perubahan di working tree.

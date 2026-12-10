@@ -35,7 +35,10 @@
             "judul": "Metode Interview"
           },
           {
-            "judul": "Metode Literatur"
+            "judul": "Metode Literatur",
+            "isi": [
+              "Metode literatur dilakukan dengan mengkaji sumber tertulis yang relevan sebagai dasar pelaksanaan magang, antara lain panduan manajemen proyek perangkat lunak @projectmanagementinstituteGuideProjectManagement2021 dan laporan kegagalan proyek teknologi informasi @thestandishgroupCHAOSReport20152015a."
+            ]
           }
         ]
       },
