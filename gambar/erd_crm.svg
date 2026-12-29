@@ -89,7 +89,7 @@
 <text x="422.0" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">1</text>
 <text x="260.8" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
 <text x="419.1741063543853" y="209.88360004281603" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">1</text>
-<text x="246.15922697894803" y="212.7407428999589" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
+<text x="236" y="238" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
 <polygon points="620,114.0 671.7,145 620,176.0 568.3,145" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <text x="620" y="141" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">menerima</text>
 <text x="620" y="157" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">follow-up</text>
@@ -99,7 +99,7 @@
 <text x="514.4517417078749" y="170.22417097872696" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">1</text>
 <text x="690.8815916254584" y="159.82417097872695" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
 <text x="520.198699419202" y="198.61930331685002" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">1</text>
-<text x="685.1346339141314" y="209.01930331685003" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
+<text x="688" y="231" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">N</text>
 <polygon points="470,274.0 521.7,305 470,336.0 418.3,305" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <text x="470" y="301" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">memiliki</text>
 <text x="470" y="317" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">keranjang</text>
