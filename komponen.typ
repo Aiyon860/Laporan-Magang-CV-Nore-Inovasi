@@ -1,5 +1,7 @@
 // Komponen dan helper laporan. Konten (teks, daftar, jadwal) ada di folder data/.
 
+#import "@preview/treet:0.1.1": tree-list
+
 #let laporan = json("data/metadata.json")
 
 // ---------- Template teks
@@ -34,6 +36,40 @@
   caption: teks(g.caption),
 )#if "label" in g { label(g.label) }]
 
+// Pohon direktori (paket treet). p: {pohon: {nama: {anak..}}, caption}; daun = null
+// treet butuh list.item langsung di dalam urutan konten, bukan list() bersarang
+#let simpul(d) = d.pairs().map(((k, v)) => list.item((raw(k), ..if type(v) == dictionary { ([ ], ..simpul(v)) }).join()))
+#let figure_pohon(p) = [#figure(
+  align(center, box(align(left, text(size: 0.9em, par(first-line-indent: 0pt, tree-list(marker-font: "JetBrains Mono NL", [#simpul(p.pohon).join([ ]) ])))))),
+  kind: image,
+  supplement: [Gambar],
+  caption: teks(p.caption),
+)#if "label" in p { label(p.label) }]
+
+// Potongan kode: file di folder kode/. k: {kode: "nama.json", bahasa?: (default: ekstensi file), caption, label?}
+// Masuk Daftar Gambar; boleh pecah antar halaman
+#let figure_kode(k) = [#show figure: set block(breakable: true)
+  #figure(
+    block(
+      width: 100%,
+      fill: luma(245),
+      stroke: 0.5pt + luma(200),
+      inset: 0.8em,
+      {
+        set par(first-line-indent: 0pt)
+        set text(size: 0.85em)
+        align(left, raw(
+          read("kode/" + k.kode),
+          lang: k.at("bahasa", default: k.kode.split(".").last()),
+          block: true,
+        ))
+      },
+    ),
+    kind: image,
+    supplement: [Gambar],
+    caption: teks(k.caption),
+  )#if "label" in k { label(k.label) }]
+
 // Lampiran: file di folder gambar/. l: {lampiran: "nama.png", caption}
 // Daftar lampiran membaca kind: "lampiran"
 #let figure_lampiran(l) = figure(
@@ -65,11 +101,18 @@
   caption: teks(t.caption),
 )
 
-// Satu elemen isi: string = paragraf, objek = gambar / tabel / lampiran
+// Daftar bernomor dari array string
+#let daftar_nomor(items, indent: 1.5em) = pad(left: indent, enum(..items.map(teks)))
+
+// Satu elemen isi: string = paragraf, objek = daftar / paragraf tanpa indentasi / gambar / tabel / lampiran
 #let blok(x) = {
   if type(x) == str { par(teks(x)) }
+  else if "daftar" in x { daftar_nomor(x.daftar) }
+  else if "tanpa_indent" in x { par(first-line-indent: 0pt, teks(x.tanpa_indent)) }
   else if "tabel" in x { figure_tabel(x.tabel) }
   else if "gambar" in x { figure_gambar(x) }
+  else if "pohon" in x { figure_pohon(x) }
+  else if "kode" in x { figure_kode(x) }
   else if "lampiran" in x { figure_lampiran(x) }
   else { panic("elemen isi tidak dikenal: " + repr(x)) }
 }
@@ -78,24 +121,19 @@
 // Satu kelompok (judul + isinya) yang tidak boleh terpotong antar halaman
 #let grup(..isi) = block(breakable: false, stack(spacing: 1.6em, ..isi))
 
-// Daftar bernomor dari array string
-#let daftar_nomor(items, indent: 1.5em) = pad(left: indent, enum(..items.map(teks)))
-
 // Isi satu bagian: paragraf, gambar, tabel, dan lampiran dari JSON, lalu daftar opsional.
-// Judul + isi sampai tabel pertama jadi satu grup; sisanya mengalir (tabel boleh pecah halaman).
+// Judul + elemen pertama (atau semua elemen sampai tabel/kode pertama) jadi satu grup; sisanya mengalir.
 // b: {judul, isi?: (string | {gambar} | {tabel} | {lampiran}), daftar?}
 #let kelompok(level, b) = {
-  let konten = b.at("isi", default: (none,))
+  let konten = b.at("isi", default: if "daftar" in b { () } else { (none,) })
   let item = konten.map(x => if x == none { par(lorem(30)) } else { blok(x) })
   if "daftar" in b { item.push(daftar_nomor(b.daftar)) }
 
   let judul = heading(level: level, teks(b.judul))
-  let i_tabel = konten.position(x => type(x) == dictionary and "tabel" in x)
-  if i_tabel == none {
-    grup(judul, ..item)
-  } else {
-    stack(spacing: 1.6em, grup(judul, ..item.slice(0, i_tabel)), ..item.slice(i_tabel))
-  }
+  let i_tabel = konten.position(x => type(x) == dictionary and ("tabel" in x or "kode" in x))
+  // Judul hanya ditahan bersama elemen pertama (atau semua elemen sebelum tabel/kode pertama); sisanya mengalir
+  let i_pisah = if i_tabel == none { calc.min(1, item.len()) } else { i_tabel }
+  stack(spacing: 1.6em, grup(judul, ..item.slice(0, i_pisah)), ..item.slice(i_pisah))
 }
 
 // Subbab level 2 beserta subbab level 3-nya. b: {judul, isi?, daftar?, subbab?}
@@ -107,7 +145,7 @@
 
 #let bab(b) = stack(
   dir: ttb,
-  spacing: 3.6em,
+  spacing: 2.4em,
 
   heading(upper(b.judul)),
   stack(spacing: 2.4em, ..b.bagian.map(bagian)),
@@ -124,7 +162,7 @@
 // mengetahui / menyetujui: (label: [..], orang: (nama:, nip?:))
 #let halaman_pengesahan(judul, mengetahui, menyetujui) = stack(
   dir: ttb,
-  spacing: 3.6em,
+  spacing: 2.4em,
 
   heading(upper(judul)),
 
@@ -140,11 +178,13 @@
 
   par("Telah menyelesaikan magang beserta laporannya dengan baik untuk melengkapi persyaratan menyelesaikan Tugas Akhir Program Sarjana Terapan " + laporan.kampus + "."),
 
+  6.5em,
+
   grid(
     columns: (1fr, 1fr),
     row-gutter: 0.8em,
     column-gutter: 3em,
-    rows: (auto, 10%, auto, 8%, auto, 10%, auto),
+    rows: (auto, 7%, auto, 6%, auto, 8%, auto),
 
     [],[#laporan.kota, #laporan.tanggal_pengesahan \ Penyusun],
     [],[],
@@ -158,4 +198,3 @@
 
 // Daftar isi / gambar / tabel / lampiran
 #let daftar(judul, ..args) = outline(title: [#upper(judul)], ..args)
-

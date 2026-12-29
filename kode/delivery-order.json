@@ -1,0 +1,28 @@
+{
+  "code": 200,
+  "message": "Get Success",
+  "data": {
+    "id": 12,
+    "no_delivery_order": "DO-0012",
+    "items": [
+      {
+        "id": 301,
+        "item_name": "Cabin Filter A",
+        "tipe_name": "Cabin Filter",
+        "category_name": "Other",
+        "qty": 20,
+        "impraboards": [
+          {
+            "id": 55,
+            "box_id": 9,
+            "impraboard_code": "IMP-001",
+            "max_req_qty": 20,
+            "qty": 20,
+            "box_status": 2,
+            "images": []
+          }
+        ]
+      }
+    ]
+  }
+}

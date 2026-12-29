@@ -89,6 +89,30 @@ Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara para
 
 `lebar` = persen lebar halaman, opsional (default 80). `label` = nama untuk dirujuk di teks dengan `@nama` (mis. `"label": "gbr-logo"` lalu `@gbr-logo` jadi "Gambar 2.1"), opsional.
 
+**Pohon direktori** (masuk Daftar Gambar, memakai paket `treet`):
+
+```json
+{
+  "pohon": {
+    "attachment/": {
+      "banners/": { "2026/12/22/": { "banner_1.jpg": null } },
+      "carton_image/": null
+    }
+  },
+  "caption": "Struktur direktori attachment"
+}
+```
+
+Kunci = nama file/folder, nilai = isi folder (objek bersarang); file atau folder kosong diberi `null`. `label` opsional seperti gambar.
+
+**Potongan kode** (masuk Daftar Gambar):
+
+```json
+{ "kode": "delivery-order.json", "caption": "Respons API detail delivery order" }
+```
+
+File ditaruh di folder `kode/` (isi apa adanya, tanpa escape). Bahasa untuk syntax highlight diambil dari ekstensi file; ganti dengan `"bahasa": "python"` jika perlu. `label` opsional seperti gambar.
+
 **Tabel** (masuk Daftar Tabel):
 
 ```json

@@ -3,47 +3,137 @@
     "judul": "Pendahuluan",
     "bagian": [
       {
-        "judul": "Latar Belakang"
+        "judul": "Latar Belakang",
+        "isi": [
+          "CV Nore Inovasi merupakan perusahaan yang bergerak di bidang pengembangan teknologi informasi dengan layanan berupa pengembangan website, sistem informasi, aplikasi mobile, dan digital marketing. Sejak didirikan pada 2019, hingga 2025 perusahaan telah menangani lebih dari 600 proyek, mulai dari pengembangan sistem dan website hingga layanan pemeliharaan (_maintenance_) yang berkelanjutan. Dalam pengembangan sistem berbasis web, perusahaan memanfaatkan _framework_ Laravel, yaitu kerangka kerja PHP untuk membangun aplikasi web modern @laravel-docs, bersama basis data relasional MySQL @mysql-refman dan layanan antarmuka pemrograman aplikasi (_Application Programming Interface_/API) untuk mewujudkan interoperabilitas antara aplikasi web, aplikasi mobile, dan sistem lain.",
+          "Pada lingkungan seperti ini, sebuah aplikasi tidak berhenti setelah selesai dibangun. Kebutuhan bisnis klien terus berubah sehingga fitur baru perlu ditambahkan, alur yang sudah berjalan perlu diperbaiki, berkas dan data yang terus bertambah perlu dikelola, dan celah keamanan perlu ditutup. Perawatan (_maintenance_) tersebut mencakup pengembangan fitur baru, penyesuaian fitur, perbaikan _bug_, pencadangan data, pengamanan (misalnya migrasi versi PHP), dan optimasi agar aplikasi tetap cepat walaupun data terus bertambah. Karena itu, pengembangan fitur baru dan pemeliharaan fitur yang sudah ada berjalan bersamaan dan sama-sama menuntut pemahaman terhadap arsitektur aplikasi yang sedang berjalan. Pekerjaan ini selaras dengan kompetensi mahasiswa program studi {prodi} {kampus} dalam bidang pengembangan perangkat lunak, khususnya pemrograman web berbasis _framework_, basis data, dan interoperabilitas.",
+          "Selama kegiatan magang di {tempat_magang}, penulis berperan sebagai _backend developer_ yang juga terlibat dalam pengembangan _frontend_ (_fullstack_) pada lima proyek, yaitu OP Ticketing, Yuapp, MMB, Olimpiadeku, dan Wenxin. Kelima proyek berbeda bidang, tetapi seluruhnya dibangun dengan Laravel. Gambaran singkat setiap proyek dan pekerjaan penulis sebagai berikut.",
+          {
+            "daftar": [
+              "*OP Ticketing* adalah sistem internal perusahaan untuk mengelola proyek, kepegawaian, keuangan, dan pemasaran dalam satu aplikasi web, dengan API untuk aplikasi PWA karyawan. Penulis membuat halaman statistik proyek aktif per kategori layanan, mengubah alur pengajuan cuti karyawan (cuti tambahan berbasis banyak master, kuota cuti tahun depan, dan reset kuota tahunan otomatis), serta membuat API ringkasan poin kinerja untuk PWA.",
+              "*Yuapp* adalah platform _e-commerce_ untuk membeli barang dari marketplace China dan mengirimkannya ke Indonesia, terdiri atas API aplikasi mobile pelanggan dan panel admin web. Penulis membangun modul _Customer Relationship Management_ (CRM) untuk mengelola calon pelanggan, kompresi otomatis foto dan video klaim melalui antrean (_queue_), serta API _wishlist_.",
+              "*MMB* adalah sistem manajemen gudang (_warehouse management_) dengan panel web dan API untuk aplikasi mobile petugas gudang. Penulis menambahkan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas, di samping kategori Compressor dan Fragrance yang sebelumnya dilacak per unit.",
+              "*Olimpiadeku* adalah platform penyelenggaraan olimpiade dan ujian daring, sedangkan *Wenxin* adalah sistem operasional jasa impor barang dari China ke Indonesia. Pada kedua proyek ini penulis menata penyimpanan berkas menjadi struktur `folder/Y/m/d` dan meningkatkan keamanan _endpoint_ API melalui autentikasi _bearer token_ dan kunci API antar-_service_."
+            ]
+          },
+          "Laporan magang ini disusun untuk mendokumentasikan pengembangan dan pemeliharaan fitur tersebut, mulai dari analisis kebutuhan, perancangan (alur, basis data, dan API), implementasi, hingga hasil yang dicapai, sehingga dapat menjadi bukti penerapan ilmu yang diperoleh selama perkuliahan di dunia kerja."
+        ]
       },
       {
-        "judul": "Ruang Lingkup"
+        "judul": "Ruang Lingkup",
+        "isi": [
+          "Ruang lingkup magang ini sesuai dengan ilmu yang diberikan program studi, yaitu pemrograman berbasis _framework_ pada sisi _backend_ dengan keterlibatan pada sisi _frontend_. _Backend_ berkaitan dengan server dan basis data serta logika agar fungsi pada aplikasi berjalan dengan baik. Batasan pekerjaan yang dibahas dalam laporan ini adalah sebagai berikut."
+        ],
+        "daftar": [
+          "Pekerjaan dibatasi pada lima proyek di {tempat_magang}: OP Ticketing, Yuapp, MMB, Olimpiadeku, dan Wenxin.",
+          "Fitur yang dibahas adalah fitur yang dikerjakan langsung oleh penulis, yaitu pada OP Ticketing (statistik proyek aktif, alur pengajuan cuti, dan API poin dashboard), Yuapp (CRM, kompresi foto dan video, dan API _wishlist_), MMB (kategori barang _Other_), serta Olimpiadeku dan Wenxin (penataan penyimpanan berkas dan keamanan API).",
+          "Teknologi yang digunakan adalah PHP dan Laravel, basis data MySQL, API berbasis REST, serta HTML, CSS, JavaScript, Bootstrap, jQuery, dan AJAX pada sisi klien.",
+          "Fitur pada aplikasi mobile atau PWA (sisi klien aplikasi) tidak dibahas; laporan hanya membahas API yang melayaninya."
+        ]
       },
       {
-        "judul": "Tujuan"
+        "judul": "Rumusan Masalah",
+        "isi": [
+          "Berdasarkan latar belakang yang telah diuraikan, rumusan masalah dalam penyusunan laporan magang ini adalah sebagai berikut."
+        ],
+        "daftar": [
+          "Bagaimana mengembangkan fitur pada sistem internal OP Ticketing, yaitu statistik proyek aktif per kategori layanan, alur pengajuan cuti dengan kuota cuti yang terpisah, dan API poin dashboard untuk PWA?",
+          "Bagaimana membangun modul CRM, kompresi otomatis foto dan video klaim melalui antrean, dan API _wishlist_ pada platform _e-commerce_ Yuapp?",
+          "Bagaimana menambahkan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas pada sistem manajemen gudang MMB tanpa mengubah alur kategori yang sudah ada?",
+          "Bagaimana menata penyimpanan berkas dan meningkatkan keamanan _endpoint_ API pada proyek Olimpiadeku dan Wenxin?"
+        ]
+      },
+      {
+        "judul": "Tujuan",
+        "isi": [
+          "Tujuan dilaksanakannya kegiatan magang adalah sebagai berikut."
+        ],
+        "daftar": [
+          "Menerapkan ilmu yang telah diperoleh di perkuliahan di dunia kerja, khususnya pemrograman web berbasis _framework_ (Laravel), basis data, dan interoperabilitas.",
+          "Mendapatkan pengalaman kerja nyata sebagai bekal sebelum memasuki dunia kerja.",
+          "Mengembangkan dan memelihara fitur pada lima proyek {tempat_magang}, yaitu OP Ticketing, Yuapp, MMB, Olimpiadeku, dan Wenxin, sebagaimana tercantum pada rumusan masalah.",
+          "Memahami bahwa membangun sistem tidak berhenti pada produk jadi (_Minimum Viable Product_/MVP), tetapi perlu dirawat melalui pengembangan dan penyesuaian fitur, perbaikan _bug_, pencadangan data, peningkatan keamanan, dan optimasi kinerja, serta memahami alur kerja nyata di industri.",
+          "Meningkatkan keterampilan teknis (_hard skill_) dalam pemrograman _backend_, perancangan basis data, pembuatan API, dan penggunaan perangkat kerja seperti Git dan Postman.",
+          "Mengasah keterampilan non-teknis (_soft skill_), seperti komunikasi dengan pengguna untuk memastikan fitur dan tampilan (UI/UX) sesuai kebutuhan, ketelitian, tanggung jawab atas kode yang dikembangkan, serta kedisiplinan terhadap prosedur kerja perusahaan.",
+          "Meningkatkan hubungan kemitraan antara lembaga pendidikan dan perusahaan.",
+          "Memenuhi syarat penyusunan Tugas Akhir (TA), yang mensyaratkan laporan magang."
+        ]
       },
       {
         "judul": "Manfaat",
         "subbab": [
           {
-            "judul": "Bagi Mahasiswa"
+            "judul": "Bagi Mahasiswa",
+            "daftar": [
+              "Menjadi tenaga kerja yang lebih siap dan kompeten untuk memasuki dunia kerja profesional.",
+              "Mendapatkan pengalaman nyata mengenai kerja tim, komunikasi dengan pengguna, dan alur pengembangan sistem informasi di industri, termasuk pengembangan fitur pada sistem yang sudah berjalan.",
+              "Belajar bahwa kode yang dihasilkan dengan bantuan _AI agent_ tetap harus diperiksa kembali dan dapat dipertanggungjawabkan.",
+              "Merasakan langsung budaya kerja dan standar operasional di {tempat_magang}."
+            ]
           },
           {
-            "judul": "Bagi {tempat_magang}"
+            "judul": "Bagi {tempat_magang}",
+            "daftar": [
+              "Terbantu dalam pengembangan dan pemeliharaan fitur pada sistem melalui kontribusi teknis mahasiswa magang.",
+              "Memperoleh referensi calon karyawan yang kemampuan teknis dan kredibilitasnya telah teruji selama masa magang.",
+              "Mempererat kerja sama yang saling menguntungkan dengan institusi pendidikan."
+            ]
           },
           {
-            "judul": "Bagi {kampus}"
+            "judul": "Bagi {kampus}",
+            "daftar": [
+              "Mempererat kerja sama dan sinergi dengan {tempat_magang} sebagai mitra industri.",
+              "Menjadi bahan masukan untuk mengevaluasi dan meningkatkan kualitas kurikulum agar tetap relevan dengan kebutuhan industri."
+            ]
           }
+        ],
+        "isi": [
+          "Manfaat penulisan laporan ini adalah menjelaskan pelaksanaan magang dan ruang lingkupnya di {tempat_magang}. Adapun manfaat pelaksanaan magang adalah sebagai berikut."
         ]
       },
       {
-        "judul": "Tempat dan Waktu Pelaksanaan"
+        "judul": "Tempat dan Waktu Pelaksanaan",
+        "isi": [
+          "Magang dilaksanakan di kantor {tempat_magang} yang beralamat di Jl. Wologito Tengah I No. 1, Kembangarum, Semarang Barat, Kota Semarang, Jawa Tengah 50183. Kegiatan berlangsung selama 5 bulan, mulai tanggal {mulai_magang} hingga {selesai_magang}. Mahasiswa magang hadir di lokasi kerja pada hari Senin hingga Jumat, pukul 09.00 hingga 17.00 WIB."
+        ]
       },
       {
         "judul": "Metodologi",
         "subbab": [
           {
-            "judul": "Metode Interview"
+            "judul": "Metode Wawancara",
+            "isi": [
+              "Penulis bertanya langsung kepada pembimbing lapangan dan anggota tim mengenai alur kerja sistem yang sudah ada serta kebutuhan fitur yang akan dikerjakan, sehingga pemahaman terhadap proses bisnis dan kode yang berjalan menjadi lebih mendalam."
+            ]
           },
           {
             "judul": "Metode Literatur",
             "isi": [
-              "Metode literatur dilakukan dengan mengkaji sumber tertulis yang relevan sebagai dasar pelaksanaan magang, antara lain panduan manajemen proyek perangkat lunak dan laporan kegagalan proyek teknologi informasi."
+              "Penulis mengumpulkan informasi dari dokumentasi resmi dan literatur untuk menunjang pemahaman teknis, meliputi pemrograman web, _framework_ Laravel, basis data MySQL, API REST, serta HTML, CSS, JavaScript, Bootstrap, jQuery, dan AJAX. Rujukan lengkap dibahas pada Dasar Teori dan dicantumkan dalam Daftar Pustaka."
             ]
           }
+        ],
+        "isi": [
+          "Metodologi yang digunakan dalam penyusunan laporan ini terdiri atas metode wawancara dan metode literatur."
         ]
       },
       {
-        "judul": "Sistematika"
+        "judul": "Sistematika",
+        "isi": [
+          "Sistematika penulisan laporan magang ini adalah sebagai berikut.",
+          {
+            "tanpa_indent": "*BAB 1 PENDAHULUAN* \\\nBab ini menjelaskan latar belakang pengambilan topik magang, ruang lingkup, rumusan masalah, tujuan dan manfaat pelaksanaan magang, tempat dan waktu pelaksanaan, metodologi, serta sistematika penulisan laporan."
+          },
+          {
+            "tanpa_indent": "*BAB 2 GAMBARAN UMUM PERUSAHAAN* \\\nBab ini menjelaskan awal mula perusahaan, motto, layanan, lokasi, struktur organisasi, dan portofolio {tempat_magang}."
+          },
+          {
+            "tanpa_indent": "*BAB 3 PELAKSANAAN MAGANG* \\\nBab ini menjelaskan dasar teori dan kegiatan yang dilakukan penulis selama magang di {tempat_magang}, yaitu pengembangan dan pemeliharaan fitur pada kelima proyek beserta hasilnya."
+          },
+          {
+            "tanpa_indent": "*BAB 4 PENUTUP* \\\nBab ini berisi kesimpulan dan saran yang diperoleh dari kegiatan magang dan penyusunan laporan."
+          }
+        ]
       }
     ]
   },
@@ -713,7 +803,37 @@
     "judul": "Penutup",
     "bagian": [
       {
-        "judul": "Kesimpulan"
+        "judul": "Kesimpulan",
+        "isi": [
+          {
+            "pohon": {
+              "attachment/": {
+                "banners/": {
+                  "2026/12/22/": {
+                    "banner_1.jpg": null
+                  }
+                },
+                "receipt_images/": {
+                  "2026/12/": {
+                    "22/": {
+                      "resi_001.jpg": null
+                    },
+                    "23/": {
+                      "resi_002.jpg": null
+                    }
+                  }
+                },
+                "carton_image/": null,
+                "...": null
+              }
+            },
+            "caption": "Struktur direktori attachment"
+          },
+          {
+            "kode": "delivery-order.json",
+            "caption": "Respons API detail delivery order"
+          }
+        ]
       },
       {
         "judul": "Saran",
