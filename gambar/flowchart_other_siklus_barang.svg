@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1038" viewBox="0 0 820 1038" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#000000"/></marker></defs>
+<rect x="0" y="0" width="820" height="1038" fill="#FFFFFF"/>
+<rect x="130.0" y="20" width="340" height="36" rx="18.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="42.2" font-size="12" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Mulai</text>
+<rect x="130.0" y="84" width="340" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="103.2" font-size="12" text-anchor="middle" fill="#000000">Receiving Other (ReceivingController): input total,</text>
+<text x="300" y="119.2" font-size="12" text-anchor="middle" fill="#000000">OK, NC, NG; Pending = total - (OK + NC + NG)</text>
+<text x="300" y="135.2" font-size="12" text-anchor="middle" fill="#000000">1 baris t_receiving_details per unit, tanpa box</text>
+<text x="300" y="151.2" font-size="12" text-anchor="middle" fill="#000000">(status_quality_id NULL = Pending), log RECEIVING</text>
+<rect x="130.0" y="190" width="340" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="209.2" font-size="12" text-anchor="middle" fill="#000000">Cek kualitas: Change Status Pending -&gt; OK/NG/NC</text>
+<text x="300" y="225.2" font-size="12" text-anchor="middle" fill="#000000">OtherStockStatusService: t_other_stock_statuses</text>
+<text x="300" y="241.2" font-size="12" text-anchor="middle" fill="#000000">+ log STATUS_CHANGE (dalam satu transaksi)</text>
+<polygon points="300,280 450.0,318.0 300,356 150.0,318.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="314.2" font-size="12" text-anchor="middle" fill="#000000">Hasil cek</text>
+<text x="300" y="330.2" font-size="12" text-anchor="middle" fill="#000000">kualitas = OK?</text>
+<polygon points="154.0,384 474.0,384 446.0,430 126.0,430" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="403.2" font-size="12" text-anchor="middle" fill="#000000">Stok OK tersedia (OtherInventoryStockService)</text>
+<text x="300" y="419.2" font-size="12" text-anchor="middle" fill="#000000">= unit OK - log pengiriman</text>
+<rect x="130.0" y="458" width="340" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="477.2" font-size="12" text-anchor="middle" fill="#000000">Buat Delivery Order: PO Customer, item Other,</text>
+<text x="300" y="493.2" font-size="12" text-anchor="middle" fill="#000000">qty, kemasan IMPRABOARD / CUSTOM_BOX</text>
+<polygon points="300,532 450.0,572.0 300,612 150.0,572.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="568.2" font-size="12" text-anchor="middle" fill="#000000">Qty &lt;= stok OK dan</text>
+<text x="300" y="584.2" font-size="12" text-anchor="middle" fill="#000000">sisa PO Customer?</text>
+<rect x="130.0" y="640" width="340" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="659.2" font-size="12" text-anchor="middle" fill="#000000">Simpan baris DO (t_delivery_po_dos) sebagai draft;</text>
+<text x="300" y="675.2" font-size="12" text-anchor="middle" fill="#000000">stok fisik belum berkurang</text>
+<rect x="130.0" y="714" width="340" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="733.2" font-size="12" text-anchor="middle" fill="#000000">Selesaikan DO Other (OtherDeliveryStockService::</text>
+<text x="300" y="749.2" font-size="12" text-anchor="middle" fill="#000000">complete): kunci header, item, dan baris DO</text>
+<polygon points="300,788 450.0,826.0 300,864 150.0,826.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="822.2" font-size="12" text-anchor="middle" fill="#000000">Stok OK terbaru</text>
+<text x="300" y="838.2" font-size="12" text-anchor="middle" fill="#000000">masih cukup?</text>
+<rect x="130.0" y="892" width="340" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="911.2" font-size="12" text-anchor="middle" fill="#000000">Tulis log DELIVERY_ORDER (OK -&gt; DELIVERED,</text>
+<text x="300" y="927.2" font-size="12" text-anchor="middle" fill="#000000">delivery_po_do_id unik), isi stock_processed_at,</text>
+<text x="300" y="943.2" font-size="12" text-anchor="middle" fill="#000000">ubah status DO = 3 (Done)</text>
+<rect x="130.0" y="982" width="340" height="36" rx="18.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="1004.2" font-size="12" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Selesai</text>
+<path d="M300,56.0 L300,84.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,162.0 L300,190.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,252.0 L300,280.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,356.0 L300,384.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="308" y="374.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Ya</text>
+<path d="M300,430.0 L300,458.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,504.0 L300,532.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,612.0 L300,640.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="308" y="630.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Ya</text>
+<path d="M300,686.0 L300,714.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,760.0 L300,788.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M300,864.0 L300,892.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="308" y="882.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Ya</text>
+<path d="M300,954.0 L300,982.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="560" y="287.0" width="240" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="680.0" y="306.2" font-size="12" text-anchor="middle" fill="#000000">Status NG / NC: tidak masuk</text>
+<text x="680.0" y="322.2" font-size="12" text-anchor="middle" fill="#000000">stok OK, tidak bisa dikirim</text>
+<text x="680.0" y="338.2" font-size="12" text-anchor="middle" fill="#000000">lewat DO</text>
+<path d="M450,318.0 L560,318.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="458" y="313.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Tidak</text>
+<path d="M680.0,349.0 L680.0,407.0 L460,407.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="688.0" y="375.0" font-size="11.5" text-anchor="start" fill="#000000">Pemulihan</text>
+<text x="688.0" y="389.0" font-size="11.5" text-anchor="start" fill="#000000">NG/NC -&gt; OK</text>
+<rect x="560" y="795.0" width="240" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="680.0" y="814.2" font-size="12" text-anchor="middle" fill="#000000">Tolak: ValidationException,</text>
+<text x="680.0" y="830.2" font-size="12" text-anchor="middle" fill="#000000">pesan kesalahan, transaksi</text>
+<text x="680.0" y="846.2" font-size="12" text-anchor="middle" fill="#000000">dibatalkan (rollback)</text>
+<path d="M450,826.0 L560,826.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="458" y="821.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Tidak</text>
+<path d="M450,572.0 L680.0,572.0 L680.0,795.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="458" y="567.2" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">Tidak</text>
+</svg>

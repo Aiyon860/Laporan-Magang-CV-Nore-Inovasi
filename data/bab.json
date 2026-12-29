@@ -795,7 +795,85 @@
         ]
       },
       {
-        "judul": "Pembuatan dan Hasil Tugas Magang"
+        "judul": "Pembuatan dan Hasil Tugas Magang",
+        "subbab": [
+          {
+            "judul": "Modul CRM pada Yuapp",
+            "isi": [
+              "Riwayat _follow-up_ calon pelanggan disimpan pada tabel `t_crm_lead_follow_ups` yang berelasi dengan `users`, `t_consumers`, dan `t_carts`, seperti pada @gbr-erd-crm. Halaman `/crm/leads` hanya dapat dibuka oleh role tertentu, dan data pelanggan untuk _Marketing_ difilter berdasarkan `marketing_id`.",
+              {
+                "gambar": "erd_crm.svg",
+                "caption": "ERD modul CRM pada Yuapp",
+                "label": "gbr-erd-crm",
+                "lebar": 90
+              },
+              "Daftar pengingat memuat pelanggan berstatus _lead warm_ yang belum dihubungi atau terakhir dihubungi 20 hari lalu atau lebih. Aksi _Hubungi WhatsApp_ atau _Abaikan_ menyimpan satu baris riwayat dengan jadwal pengingat berikutnya, sebagaimana @gbr-flow-crm.",
+              {
+                "gambar": "flowchart_crm_followup.svg",
+                "caption": "Flowchart alur _follow-up_ CRM",
+                "label": "gbr-flow-crm",
+                "lebar": 90
+              }
+            ]
+          },
+          {
+            "judul": "Kompresi Lampiran Klaim pada Yuapp",
+            "isi": [
+              "Endpoint `/api/claim-order` memvalidasi lampiran, memproses foto secara langsung, dan menyerahkan video ke antrean `database-video` agar aplikasi segera menerima respons. Urutan interaksinya ditunjukkan pada @gbr-seq-media.",
+              {
+                "gambar": "sequence_compress_media.svg",
+                "caption": "_Sequence diagram_ pengunggahan lampiran klaim dan kompresi video",
+                "label": "gbr-seq-media",
+                "lebar": 90
+              },
+              "Foto diubah ukurannya dan disimpan sebagai WebP, sedangkan video dikonversi dan dikompresi ke MP4 oleh _job_ `CompressClaimVideo`. Percabangan pemrosesannya terlihat pada @gbr-flow-media.",
+              {
+                "gambar": "flowchart_compress_media.svg",
+                "caption": "Flowchart pemrosesan lampiran klaim",
+                "label": "gbr-flow-media",
+                "lebar": 90
+              }
+            ]
+          },
+          {
+            "judul": "Penilaian Karyawan pada OP Ticketing",
+            "isi": [
+              "Nilai karyawan disimpan pada tabel `penilaian_karyawans` satu baris per karyawan, dan dikaitkan dengan data pengguna, kontrak, presensi, dan gaji seperti pada @gbr-erd-penilaian.",
+              {
+                "gambar": "erd_penilaian_karyawan.svg",
+                "caption": "ERD fitur Penilaian Karyawan",
+                "label": "gbr-erd-penilaian",
+                "lebar": 90
+              },
+              "HR membuka halaman penilaian, menyaring data berdasarkan periode, karyawan, divisi, atau jabatan, lalu menyimpan nilai atau mengekspor rekap ke Excel sesuai hak akses (@gbr-flow-penilaian).",
+              {
+                "gambar": "flowchart_penilaian_karyawan.svg",
+                "caption": "Flowchart pengelolaan Penilaian Karyawan",
+                "label": "gbr-flow-penilaian",
+                "lebar": 90
+              }
+            ]
+          },
+          {
+            "judul": "Kategori Other pada MMB Backend",
+            "isi": [
+              "Barang kategori `Other` dicatat berdasarkan kuantitas per status kualitas. Unit yang belum diperiksa berstatus _Pending_, lalu diubah menjadi OK, NC, atau NG, dan hanya stok OK yang dapat dikirim melalui _Delivery Order_ (@gbr-flow-other).",
+              {
+                "gambar": "flowchart_other_siklus_barang.svg",
+                "caption": "Flowchart siklus barang kategori Other",
+                "label": "gbr-flow-other",
+                "lebar": 80
+              },
+              "Struktur penyimpanan stok, log pergerakan, dan relasinya dengan _Delivery Order_ ditunjukkan pada @gbr-erd-other.",
+              {
+                "gambar": "erd_other_stok.svg",
+                "caption": "ERD stok kategori Other",
+                "label": "gbr-erd-other",
+                "lebar": 90
+              }
+            ]
+          }
+        ]
       }
     ]
   },

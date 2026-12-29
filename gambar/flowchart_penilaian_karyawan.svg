@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1000" width="820" height="1000">
+<rect width="820" height="1000" fill="#FFFFFF"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#000000"/></marker></defs>
+<rect x="240.0" y="15.0" width="340" height="40" rx="20.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="39" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mulai: HR membuka menu Penilaian Karyawan</text>
+<polyline points="410,55 410,95" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<polygon points="410,95.0 550.0,140 410,185.0 270.0,140" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Boleh melihat?</text>
+<text x="410" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(role 1, 2, atau 60)</text>
+<polyline points="550,140 645,140" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="560" y="132" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Tidak</text>
+<rect x="645.0" y="120.0" width="110" height="40" rx="20.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="700" y="144" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">403 Ditolak</text>
+<polyline points="410,185 410,219" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="418" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Ya</text>
+<rect x="250.0" y="219.0" width="320" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Tentukan periode (default bulan ini)</text>
+<text x="410" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">dan baca filter karyawan, divisi,</text>
+<text x="410" y="275" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">jabatan, per_page</text>
+<polyline points="410,291 410,329" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="245.0" y="329.0" width="330" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="353" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Ambil karyawan aktif (role 60 ke bawah,</text>
+<text x="410" y="369" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">bukan 1), terapkan filter, paginasi, lalu</text>
+<text x="410" y="385" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">gabung gaji, presensi, OP poin, penilaian</text>
+<polyline points="410,401 410,435" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<polygon points="276.0,435.0 560.0,435.0 544.0,485.0 260.0,485.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="456" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Tampilkan tabel penilaian</text>
+<text x="410" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(hrd.penilaian_karyawan.index)</text>
+<polyline points="410,485 410,515" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<polygon points="410,515.0 510.0,545 410,575.0 310.0,545" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="549" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Aksi HR?</text>
+<polyline points="310,545 170,545 170,605" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="180" y="537" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Simpan nilai</text>
+<polyline points="510,545 650,545 650,605" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="640" y="537" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="end">Ekspor Excel</text>
+<polygon points="170,605.0 300.0,650 170,695.0 40.0,650" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="170" y="646" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Boleh mengedit?</text>
+<text x="170" y="662" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(role 1 atau 60)</text>
+<polyline points="300,650 360,650" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="308" y="642" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Tidak</text>
+<polyline points="170,695 170,739" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="178" y="720" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Ya</text>
+<rect x="20.0" y="739.0" width="300" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="170" y="763" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Validasi 4 isian (skor_iq, interpretasi_iq,</text>
+<text x="170" y="779" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">skor_1on1, skor_non_self), trim teks,</text>
+<text x="170" y="795" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">isian kosong disimpan sebagai NULL</text>
+<polyline points="170,811 170,839" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20.0" y="839.0" width="300" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="170" y="863" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">firstOrNew(user_id) termasuk data soft</text>
+<text x="170" y="879" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">delete (restore), isi updated_by, simpan</text>
+<text x="170" y="895" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">ke tabel penilaian_karyawans</text>
+<polyline points="170,911 170,940" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20.0" y="940.0" width="300" height="50" rx="25.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="170" y="961" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Balasan JSON sukses,</text>
+<text x="170" y="977" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">baris tabel diperbarui</text>
+<rect x="360.0" y="630.0" width="100" height="40" rx="20.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="410" y="654" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">403 Ditolak</text>
+<polygon points="650,605.0 780.0,650 650,695.0 520.0,650" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="650" y="646" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Boleh ekspor?</text>
+<text x="650" y="662" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(role 1, 2, atau 60)</text>
+<polyline points="520,650 460,650" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="512" y="642" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="end">Tidak</text>
+<polyline points="650,695 650,739" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="658" y="720" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000" text-anchor="start">Ya</text>
+<rect x="500.0" y="739.0" width="300" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="650" y="763" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Susun seluruh baris sesuai filter</text>
+<text x="650" y="779" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(tanpa paginasi), buat file Excel</text>
+<text x="650" y="795" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Penilaian_Karyawan_awal_sd_akhir.xlsx</text>
+<polyline points="650,811 650,845" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="520.0" y="845.0" width="260" height="40" rx="20.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="650" y="869" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">File .xlsx terunduh</text>
+</svg>
