@@ -919,6 +919,7 @@
                     "label": "gbr-erd-cuti",
                     "lebar": 100
                   },
+                  "ERD ini terdiri atas empat entitas. Satu karyawan (`users`) dapat memiliki banyak pengajuan `cuti`, baik sebagai pemohon (`user_id`), verifikator 1 dan 2 (`verifikator_1_id`, `verifikator_2_id`), maupun pembuat pengajuan (`created_by`). Satu jenis cuti pada `m_cutis` dapat dipakai oleh banyak pengajuan lewat `master_cuti_id`, dan bernilai null untuk cuti tahunan. Selain itu, `users` dan `m_cutis` sama-sama terhubung ke `user_cuti_tambahan_entitlements`, sehingga satu karyawan dapat memiliki banyak jatah cuti tambahan, satu untuk setiap jenis cuti.",
                   "Rincian tabel pada modul cuti adalah sebagai berikut.",
                   "*Tabel `user_cuti_tambahan_entitlements`* (tabel baru) menyimpan jatah cuti tambahan setiap karyawan untuk setiap jenis cuti dan menggantikan kolom lama pada tabel `users`. Tabel ini memiliki _unique key_ `(user_id, master_cuti_id)` dan mendukung _soft delete_.",
                   {
@@ -1174,6 +1175,7 @@
                     "label": "gbr-erd-crm",
                     "lebar": 90
                   },
+                  "ERD ini memuat enam entitas. Setiap akun customer di `users` memiliki satu data `t_consumers` (`user_id`), sedangkan satu marketing di `users` dapat menjadi PIC (`marketing_id`) dan sumber pelanggan (`customer_source_marketing_id`) bagi banyak customer. Satu customer memiliki banyak riwayat `t_crm_lead_follow_ups` dan satu staf dapat mencatat banyak _follow-up_ (`created_by`). Satu customer juga memiliki banyak transaksi di `t_carts` (`consumer_id`), dan satu `t_carts` memiliki banyak invoice di `t_invoice_evas` (`cart_id`). Tabel `m_wa_templates` berdiri sendiri karena hanya menyimpan template pesan WhatsApp.",
                   "Rincian tabel pada modul CRM adalah sebagai berikut.",
                   "*Tabel `t_consumers`* (kolom yang terkait CRM):",
                   {
@@ -1356,6 +1358,7 @@
                     "label": "gbr-seq-media",
                     "lebar": 90
                   },
+                  "Diagram tersebut menunjukkan bahwa foto langsung dikompresi saat klaim dikirim, sedangkan video disimpan terlebih dahulu dan dikompresi oleh _worker_ melalui antrean. Dengan begitu, pelanggan dapat segera menerima respons tanpa menunggu kompresi video selesai.",
                   "Fitur ini tidak mengubah struktur tabel inti sehingga tidak disertai ERD. Tabel yang terlibat adalah `t_claims`, `t_gambar_claims` (kolom `url_gambar` diperbarui menjadi `.mp4`), `jobs`, dan `failed_jobs`."
                 ]
               },
@@ -1483,6 +1486,7 @@
                     "label": "gbr-erd-wishlist",
                     "lebar": 100
                   },
+                  "ERD ini memuat tiga entitas. Satu pelanggan (`t_consumers`) dapat memiliki banyak koleksi (`t_wishlist_collections`) dan menyimpan banyak item (`t_wishlist_items`). Satu koleksi dapat berisi banyak item, sedangkan satu item hanya berada pada satu koleksi atau tidak memiliki koleksi sama sekali (`collection_id` null).",
                   "_Catatan:_ relasi ke `t_consumers` bersifat logis pada level model (tanpa _foreign key_ di _database_), dan `product_id` merujuk ke produk 1688.",
                   "Rincian tabel pada API Wishlist adalah sebagai berikut.",
                   "*Tabel `t_wishlist_collections`* (koleksi, _soft delete_):",
@@ -1631,7 +1635,8 @@
                     "caption": "ERD kategori Other (MMB)",
                     "label": "gbr-erd-mmb",
                     "lebar": 90
-                  }
+                  },
+                  "ERD ini memuat sebelas entitas. Satu kategori (`m_categories`) memiliki banyak tipe (`m_tipe_items`) dan banyak item (`m_items`), dan satu tipe juga memiliki banyak item. Satu item dapat muncul pada banyak `t_receiving_details` dan banyak `t_other_stock_logs`, sedangkan satu penerimaan (`t_receivings`) berisi banyak `t_receiving_details`. Setiap detail penerimaan memiliki paling banyak satu status mutu terkini di `t_other_stock_statuses`, dan satu log stok dapat menjadi penyebab perubahan banyak status. Pada sisi pengiriman, satu `t_delivery_orders` memuat banyak `t_delivery_po_dos`; setiap baris item DO dapat tercatat pada paling banyak satu log stok dan dapat dibagi ke banyak `t_delivery_order_impraboards`. Setiap baris impraboard dikaitkan ke satu `t_boxes`, dan satu box dapat dipakai oleh banyak baris impraboard."
                 ]
               },
               {
