@@ -272,7 +272,44 @@
       {
         "judul": "Deskripsi Pelaksanaan Magang",
         "isi": [
-          "[pengantar sebelum tabel jadwal magang]",
+          "Selama magang di {tempat_magang}, penulis bertugas sebagai _backend developer_ yang turut mengerjakan sisi _frontend_ (_fullstack_) pada lima proyek. Kelima proyek tersebut bergerak di bidang yang berbeda, tetapi semuanya dibangun dengan _framework_ Laravel. Ringkasan proyek dan pekerjaan penulis pada tiap proyek disajikan pada @tbl-ringkasan-proyek.",
+          {
+            "tabel": {
+              "caption": "Ringkasan proyek dan pekerjaan penulis",
+              "kolom": ["Proyek", "Gambaran Sistem", "Pekerjaan Penulis"],
+              "lebar": [1, 2, 2.8],
+              "baris": [
+                [
+                  "OP Ticketing",
+                  "Sistem internal berbasis web untuk mengelola proyek, kepegawaian, dan pemasaran.",
+                  "Statistik proyek aktif per kategori layanan, perubahan alur pengajuan cuti, dan API poin dashboard untuk PWA."
+                ],
+                [
+                  "Yuapp",
+                  "Platform _e-commerce_ untuk membeli barang dari marketplace China dan mengirimkannya ke Indonesia.",
+                  "Modul _Customer Relationship Management_ (CRM), kompresi otomatis foto dan video, serta API _wishlist_."
+                ],
+                [
+                  "MMB",
+                  "Sistem manajemen gudang (_warehouse management_) dengan panel web dan API untuk aplikasi mobile petugas gudang.",
+                  "Penambahan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas."
+                ],
+                [
+                  "Olimpiadeku",
+                  "Platform penyelenggaraan olimpiade dan ujian daring, termasuk penjualan produk dan penerbitan sertifikat.",
+                  "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
+                ],
+                [
+                  "Wenxin",
+                  "Sistem operasional jasa impor barang dari China ke Indonesia (_freight forwarding_).",
+                  "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
+                ]
+              ],
+              "rata": "kiri",
+              "label": "tbl-ringkasan-proyek"
+            }
+          },
+          "Jadwal kegiatan magang selama lima bulan disajikan pada tabel berikut.",
           {
             "tabel": {
               "caption": "Tabel Jadwal Magang",
@@ -796,80 +833,1134 @@
       },
       {
         "judul": "Pembuatan dan Hasil Tugas Magang",
+        "isi": [
+          "Pada bagian ini, hasil pekerjaan penulis diuraikan per proyek. Setiap proyek diawali dengan gambaran sistem, kemudian dilanjutkan dengan rincian fitur yang dikerjakan, diagram perancangan, dan struktur _database_ atau API yang dihasilkan."
+        ],
         "subbab": [
           {
-            "judul": "Modul CRM pada Yuapp",
-            "isi": [
-              "Riwayat _follow-up_ calon pelanggan disimpan pada tabel `t_crm_lead_follow_ups` yang berelasi dengan `users`, `t_consumers`, dan `t_carts`, seperti pada @gbr-erd-crm. Halaman `/crm/leads` hanya dapat dibuka oleh role tertentu, dan data pelanggan untuk _Marketing_ difilter berdasarkan `marketing_id`.",
+            "judul": "OP Ticketing",
+            "subbab": [
               {
-                "gambar": "erd_crm.svg",
-                "caption": "ERD modul CRM pada Yuapp",
-                "label": "gbr-erd-crm",
-                "lebar": 90
+                "judul": "Gambaran Sistem",
+                "isi": [
+                  "OP Ticketing adalah sistem internal berbasis web (Laravel) yang digunakan untuk mengelola operasional perusahaan dalam satu aplikasi. Inti sistem ini adalah *Patchlist*, yaitu papan _kanban_ berisi kartu tugas proyek yang statusnya dapat dipindahkan. Karyawan yang terlibat pada suatu kartu mendapatkan poin kinerja, dan poin itu menjadi dasar bagi laporan kinerja karyawan serta statistik unit bisnis. Modul utama sistem dirangkum pada tabel berikut.",
+                  {
+                    "tabel": {
+                      "caption": "Modul utama OP Ticketing",
+                      "kolom": ["Modul", "Fungsi"],
+                      "lebar": [1, 3],
+                      "baris": [
+                        [
+                          "Patchlist / proyek",
+                          "Papan _kanban_ tugas proyek, anggota proyek, dan perhitungan poin kinerja."
+                        ],
+                        [
+                          "Klien dan Leads (CRM)",
+                          "Pencatatan klien, calon klien (_leads_), dan proyek."
+                        ],
+                        [
+                          "Keuangan",
+                          "Tagihan klien, pembayaran, pengeluaran, uang muka (DP), dan jurnal."
+                        ],
+                        [
+                          "SDM dan presensi",
+                          "Data karyawan, kontrak, pengajuan cuti, presensi, dan gaji."
+                        ],
+                        [
+                          "Penjadwalan",
+                          "Jadwal rapat dan pemesanan ruang rapat."
+                        ],
+                        [
+                          "Statistik dan laporan",
+                          "Statistik kinerja, pemasaran, dan keuangan."
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Sistem ini dipakai oleh banyak peran, di antaranya karyawan, HRD, direksi, dan _superadmin_, dengan hak akses menu yang berbeda-beda. Selain aplikasi web, sistem juga menyediakan API untuk aplikasi PWA karyawan.",
+                  "Pekerjaan penulis pada proyek ini adalah sebagai berikut.",
+                  {
+                    "daftar": [
+                      "*Statistik proyek aktif per kategori layanan.* Penulis membuat halaman statistik mingguan berupa grafik batang bertumpuk yang menampilkan jumlah proyek aktif pada setiap kategori layanan di tiap unit bisnis. Halaman ini dilengkapi filter unit bisnis dan status proyek, legenda interaktif yang menghitung ulang total secara otomatis, dan _pop-up_ detail proyek.",
+                      "*Perubahan alur pengajuan cuti karyawan.* Cuti tambahan yang sebelumnya hanya berupa satu isian pada tabel pengguna diubah sehingga jenisnya dapat dipilih dari beberapa jenis cuti pada master cuti, dan data jatah cuti tambahan yang lama tidak dipakai lagi (disimpan sebagai arsip). Penulis juga menambahkan perintah yang mengatur ulang jatah cuti secara otomatis setiap tahun, serta fitur cuti tahunan yang memakai jatah cuti tahun depan dan hanya dapat diajukan oleh peran HRD, _superadmin_, dan direksi.",
+                      "*API poin dashboard untuk PWA.* Penulis membuat _endpoint_ ringkasan poin yang memuat target, capaian, dan selisih (_gap_). Perhitungan target diselaraskan dengan pengaturan target global, dengan aturan yang berbeda bagi karyawan senior."
+                    ]
+                  }
+                ]
               },
-              "Daftar pengingat memuat pelanggan berstatus _lead warm_ yang belum dihubungi atau terakhir dihubungi 20 hari lalu atau lebih. Aksi _Hubungi WhatsApp_ atau _Abaikan_ menyimpan satu baris riwayat dengan jadwal pengingat berikutnya, sebagaimana @gbr-flow-crm.",
               {
-                "gambar": "flowchart_crm_followup.svg",
-                "caption": "Flowchart alur _follow-up_ CRM",
-                "label": "gbr-flow-crm",
-                "lebar": 90
+                "judul": "Statistik Proyek Aktif per Kategori Layanan",
+                "isi": [
+                  "_[Sisipkan tangkapan layar grafik, filter, legenda, dan pop-up detail proyek.]_"
+                ]
+              },
+              {
+                "judul": "Alur Pengajuan Cuti Karyawan",
+                "isi": [
+                  "Alur pengajuan cuti dimulai dari pengisian formulir, yang diikuti sinkronisasi hak cuti dari master cuti dan riwayat cuti, seperti pada @gbr-flow-cuti. Selanjutnya sistem memeriksa jenis cuti. Untuk cuti tahunan, sistem memeriksa sisa cuti, dan pengajuan cuti tahun depan hanya diterima bila sisa cuti masih ada atau pemohon berperan sebagai HRD, _superadmin_, atau direksi. Untuk cuti tambahan, sistem memeriksa kesesuaian gender pemohon dengan `target_gender` dan menolak pengajuan jenis cuti sekali seumur hidup yang sudah pernah diambil. Pengajuan yang lolos pemeriksaan divalidasi (tanggal, bentrok cuti, dan hari libur), kemudian jumlah hari kerjanya dihitung dan verifikator ditetapkan. Setelah semua verifikator menyetujui, sisa jatah cuti diperbarui sesuai jenis cuti dan poin cuti dibuat untuk setiap hari kerja.",
+                  {
+                    "gambar": "flowchart_cuti.svg",
+                    "caption": "_Flowchart_ pengajuan cuti karyawan (OP Ticketing)",
+                    "label": "gbr-flow-cuti",
+                    "lebar": 100
+                  },
+                  "Pada setiap tanggal 1 Januari, _scheduler_ menjalankan dua perintah yang bekerja pada jenis cuti yang berbeda, seperti pada @gbr-flow-reset-cuti. Perintah `cuti:reset-tahunan-entitlement` (`ResetCutiTambahanEntitlementTahunan.php`) mengatur ulang jatah cuti tambahan atau cuti khusus yang bersumber dari master cuti dan tersimpan pada tabel `user_cuti_tambahan_entitlements`. Perintah ini memproses semua baris yang `tahun_hak`-nya tidak null (jenis sekali seumur hidup dilewati), mengganti `tahun_hak` dengan tahun berjalan, mengosongkan `terpakai_hari`, dan menyamakan `sisa_hari` dengan `jatah_hari`. Bila ditemukan lebih dari satu baris untuk pasangan karyawan dan master cuti yang sama, hanya satu baris yang dipakai dan sisanya dihapus permanen (_forceDelete_). Sementara itu, perintah `cuti:reset-sisa-cuti` (`ResetSisaCutiTahunan.php`) mengatur ulang cuti tahunan reguler pada tabel `users` untuk karyawan aktif dengan `jatah_cuti` lebih dari 0, yaitu `sisa_cuti` dihitung ulang sebagai `jatah_cuti - cuti_tahun_depan` (minimal 0) dan `cuti_tahun_depan` dikembalikan ke 0.",
+                  {
+                    "gambar": "flowchart_reset_cuti.svg",
+                    "caption": "_Flowchart_ reset kuota cuti tahunan oleh _scheduler_ (OP Ticketing)",
+                    "label": "gbr-flow-reset-cuti",
+                    "lebar": 100
+                  },
+                  "Relasi antartabel pada modul cuti ditunjukkan pada @gbr-erd-cuti.",
+                  {
+                    "gambar": "erd_cuti.svg",
+                    "caption": "ERD modul cuti (OP Ticketing)",
+                    "label": "gbr-erd-cuti",
+                    "lebar": 100
+                  },
+                  "Rincian tabel pada modul cuti adalah sebagai berikut.",
+                  "*Tabel `user_cuti_tambahan_entitlements`* (tabel baru) menyimpan jatah cuti tambahan setiap karyawan untuk setiap jenis cuti dan menggantikan kolom lama pada tabel `users`. Tabel ini memiliki _unique key_ `(user_id, master_cuti_id)` dan mendukung _soft delete_.",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `user_cuti_tambahan_entitlements`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.5, 1.2, 3],
+                      "baris": [
+                        ["`id`", "bigint PK", ""],
+                        [
+                          "`user_id`",
+                          "unsigned bigint",
+                          "Karyawan pemilik hak cuti"
+                        ],
+                        [
+                          "`master_cuti_id`",
+                          "unsigned bigint",
+                          "Jenis cuti tambahan (`m_cutis.id`)"
+                        ],
+                        [
+                          "`tahun_hak`",
+                          "int, null",
+                          "Bernilai null untuk cuti sekali seumur hidup dan berisi tahun berjalan untuk cuti tahunan"
+                        ],
+                        [
+                          "`jatah_hari`",
+                          "double",
+                          "Jatah hari, disalin dari `m_cutis.jml_cuti`"
+                        ],
+                        [
+                          "`terpakai_hari`",
+                          "double",
+                          "Jumlah hari terpakai (cuti berstatus disetujui)"
+                        ],
+                        ["`sisa_hari`", "double", "Sisa jatah"],
+                        [
+                          "`status_hak`",
+                          "string(30)",
+                          "`aktif`, `habis`, `tidak_eligible`, `nonaktif`, atau `perlu_review`"
+                        ],
+                        [
+                          "`alasan_status`",
+                          "string, null",
+                          "Penjelasan status"
+                        ],
+                        [
+                          "`sumber_data`",
+                          "string(30)",
+                          "`generated`, `legacy`, atau `manual`"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `m_cutis`* (master cuti tambahan) mendapat dua kolom baru.",
+                  {
+                    "tabel": {
+                      "caption": "Kolom baru pada tabel `m_cutis`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.2, 1.6, 2.5],
+                      "baris": [
+                        [
+                          "`target_gender`",
+                          "tinyint, default 0",
+                          "0 untuk semua, 1 laki-laki, 2 perempuan"
+                        ],
+                        [
+                          "`periode_hak`",
+                          "string(30), default `tahunan`",
+                          "`tahunan` atau `sekali_seumur_hidup`"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `cuti`* mendapat satu kolom baru.",
+                  {
+                    "tabel": {
+                      "caption": "Kolom baru pada tabel `cuti`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1, 1.4, 3],
+                      "baris": [
+                        [
+                          "`created_by`",
+                          "unsigned bigint, null",
+                          "Pembuat pengajuan (HRD atau admin dapat mengajukan atas nama karyawan)"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `users`* memuat kolom terkait cuti sebagai berikut.",
+                  {
+                    "tabel": {
+                      "caption": "Kolom pada tabel `users` yang terkait cuti",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.8, 1.2, 3],
+                      "baris": [
+                        [
+                          "`jatah_cuti` / `sisa_cuti`",
+                          "double",
+                          "Jatah dan sisa cuti tahunan"
+                        ],
+                        [
+                          "`cuti_tahun_depan`",
+                          "double, default 0",
+                          "*Baru.* Kuota cuti tahunan tahun depan yang sudah terpakai, dipisahkan dari `sisa_cuti`"
+                        ],
+                        [
+                          "`cuti_tambahan`, `master_cuti_id`, `jatah_cuti_tambahan`, `sisa_cuti_tambahan`",
+                          "",
+                          "Kolom lama yang dibekukan (data _legacy_)"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  }
+                ]
+              },
+              {
+                "judul": "API Poin Dashboard untuk PWA",
+                "isi": [
+                  "_Endpoint_ `GET /me/dashboard-points` (`routes/pwa.php`, _middleware_ `auth:api`) memakai logika yang sama dengan dashboard web (`buildDashboardPointSummary`), sehingga angka di web dan PWA selalu konsisten.",
+                  {
+                    "tabel": {
+                      "caption": "Field respons API poin dashboard",
+                      "kolom": ["Field respons", "Keterangan"],
+                      "lebar": [1.8, 3],
+                      "baris": [
+                        [
+                          "`monthlyPoints`",
+                          "Total poin karyawan pada bulan berjalan"
+                        ],
+                        ["`idealToday`", "Target ideal hingga hari ini"],
+                        ["`todayPoints`", "Poin hari ini"],
+                        ["`minimalDailyPoint`", "Target poin harian minimal"],
+                        ["`remainingMonthTarget`", "Sisa target bulan ini"],
+                        [
+                          "`gap`",
+                          "Selisih `idealToday` dan `monthlyPoints`, dibulatkan 2 desimal dengan nilai minimum 0"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Contoh respons sukses (200), dengan angka ilustrasi, ditunjukkan pada @gbr-dash-sukses.",
+                  {
+                    "kode": "dashboard-points-sukses.json",
+                    "caption": "Contoh respons sukses API poin dashboard",
+                    "label": "gbr-dash-sukses"
+                  },
+                  "Contoh respons gagal ditunjukkan pada @gbr-dash-gagal.",
+                  {
+                    "kode": "dashboard-points-gagal.json",
+                    "caption": "Contoh respons gagal API poin dashboard",
+                    "label": "gbr-dash-gagal"
+                  }
+                ]
               }
             ]
           },
           {
-            "judul": "Kompresi Lampiran Klaim pada Yuapp",
-            "isi": [
-              "Endpoint `/api/claim-order` memvalidasi lampiran, memproses foto secara langsung, dan menyerahkan video ke antrean `database-video` agar aplikasi segera menerima respons. Urutan interaksinya ditunjukkan pada @gbr-seq-media.",
+            "judul": "Yuapp",
+            "subbab": [
               {
-                "gambar": "sequence_compress_media.svg",
-                "caption": "_Sequence diagram_ pengunggahan lampiran klaim dan kompresi video",
-                "label": "gbr-seq-media",
-                "lebar": 90
+                "judul": "Gambaran Sistem",
+                "isi": [
+                  "Yuapp adalah platform _e-commerce_ untuk membeli barang dari marketplace China (produknya berasal dari 1688) dan mengirimkannya ke Indonesia. Sistem ini terdiri atas *API* untuk aplikasi mobile pelanggan dan *panel admin web* (Laravel) untuk staf. Alur utamanya adalah pelanggan mencari produk, memasukkannya ke keranjang, melakukan _checkout_, membayar invoice, lalu barang dikirim melalui jalur laut (SEA) atau udara (AIR). Jika ada barang bermasalah, pelanggan dapat mengajukan klaim dengan melampirkan foto atau video sebagai bukti. Fitur utama sistem dirangkum pada tabel berikut.",
+                  {
+                    "tabel": {
+                      "caption": "Modul utama Yuapp",
+                      "kolom": ["Modul", "Fungsi"],
+                      "lebar": [1.2, 3],
+                      "baris": [
+                        [
+                          "Katalog produk",
+                          "Pencarian produk, kategori, produk terlaris, dan banner"
+                        ],
+                        [
+                          "Keranjang dan pesanan",
+                          "Keranjang, _checkout_, status pesanan, dan kalkulator estimasi biaya kirim"
+                        ],
+                        [
+                          "Pembayaran dan invoice",
+                          "Invoice, tagihan, dan pelunasan"
+                        ],
+                        [
+                          "Klaim",
+                          "Pengajuan klaim dengan lampiran foto dan video"
+                        ],
+                        [
+                          "Pelanggan",
+                          "Registrasi, alamat, kode _referral_, dan ulasan produk"
+                        ],
+                        [
+                          "Admin",
+                          "Manajemen pelanggan, laporan, dan grafik statistik"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Tugas yang berat, seperti pengiriman notifikasi dan kompresi video, dijalankan di latar belakang melalui antrean (_queue_) yang dikelola oleh _supervisor_. Pekerjaan penulis pada proyek ini adalah sebagai berikut.",
+                  {
+                    "daftar": [
+                      "*_Customer Relationship Management_ (CRM).* Modul untuk mengelola calon pelanggan (_lead_), mencakup pengelompokan lead, _follow-up_ melalui WhatsApp, pengingat, statistik pelanggan, dan pelacakan sumber pelanggan (UTM).",
+                      "*Kompresi otomatis foto dan video.* Kompresi memakai FFmpeg yang berjalan di latar belakang melalui antrean (_queue_), sehingga pengguna tidak perlu menunggu proses kompresi selesai.",
+                      "*API Wishlist.* API _wishlist_ yang mendukung koleksi dan terhubung dengan keranjang belanja."
+                    ]
+                  }
+                ]
               },
-              "Foto diubah ukurannya dan disimpan sebagai WebP, sedangkan video dikonversi dan dikompresi ke MP4 oleh _job_ `CompressClaimVideo`. Percabangan pemrosesannya terlihat pada @gbr-flow-media.",
               {
-                "gambar": "flowchart_compress_media.svg",
-                "caption": "Flowchart pemrosesan lampiran klaim",
-                "label": "gbr-flow-media",
-                "lebar": 90
+                "judul": "Customer Relationship Management (CRM)",
+                "isi": [
+                  "Fitur yang tersedia pada modul CRM adalah sebagai berikut.",
+                  {
+                    "poin": [
+                      "*Daftar lead* (_datatable server-side_) yang menampilkan jumlah transaksi, jenis lead, tanggal daftar, sumber UTM, dan tanggal _follow-up_ terakhir, dilengkapi filter status dan sumber, pencarian, serta ekspor ke Excel.",
+                      "*Jenis lead* ditentukan otomatis berdasarkan jumlah transaksi (0 = _new_, 1 = _warm_, lebih dari 1 = _hot_). Status _cold_ ditetapkan melalui penanda manual (`lead_manual`) yang menggantikan perhitungan otomatis.",
+                      "*_Follow-up_ WhatsApp* memakai template pesan yang dapat dikelola (tambah, ubah, hapus, serta aktif/nonaktif).",
+                      "*Pengingat _follow-up_* untuk lead _warm_, yaitu akun yang berumur kurang dari 2 bulan dan belum pernah dihubungi atau terakhir dihubungi 20 hari lalu atau lebih. Pengingat dapat ditandai \"sudah dihubungi\" atau ditutup, dan kedua tindakan itu menunda pengingat selama 20 hari.",
+                      "*Statistik pelanggan* meliputi profil, ringkasan invoice (lunas, diproses, batal), total belanja, jalur pengiriman SEA/AIR beserta volumenya (CBM), dan poin _referral_.",
+                      "*Sumber pelanggan dan UTM* disimpan saat registrasi (Meta Ads, TikTok, Google, AI, Referral, Marketing Yuapp, dan Lainnya).",
+                      "*Penugasan marketing* dilakukan secara otomatis (_round-robin_ berdasarkan `count_assign`) atau sesuai pilihan pelanggan. Pada halaman Customer, marketing hanya dapat melihat pelanggan miliknya.",
+                      "*Grafik statistik* menampilkan pelanggan baru, sumber pelanggan, dan pelanggan baru per marketing.",
+                      "*Pembersihan otomatis* menghapus riwayat _follow-up_ yang berumur lebih dari 3 bulan melalui _scheduler_ harian pukul 03.15."
+                    ]
+                  },
+                  "Alur umum _follow-up_ pada modul CRM ditunjukkan pada @gbr-flow-crm.",
+                  {
+                    "gambar": "flowchart_crm_followup.svg",
+                    "caption": "_Flowchart_ alur CRM (Yuapp)",
+                    "label": "gbr-flow-crm",
+                    "lebar": 90
+                  },
+                  "Proses _follow-up_ melalui WhatsApp digambarkan pada _sequence diagram_ di @gbr-seq-wa. Staf memilih template pesan pada modal, lalu pesan dikirim dengan membuka `wa.me`. Setelah itu, riwayat _follow-up_ dicatat bila belum ada kontak pada lead yang sama dalam 1 menit terakhir.",
+                  {
+                    "gambar": "sequence_whatsapp_crm.svg",
+                    "caption": "_Sequence diagram follow-up_ WhatsApp pada CRM (Yuapp)",
+                    "label": "gbr-seq-wa",
+                    "lebar": 100
+                  },
+                  "Relasi antartabel pada modul CRM ditunjukkan pada @gbr-erd-crm.",
+                  {
+                    "gambar": "erd_crm.svg",
+                    "caption": "ERD modul CRM (Yuapp)",
+                    "label": "gbr-erd-crm",
+                    "lebar": 90
+                  },
+                  "Rincian tabel pada modul CRM adalah sebagai berikut.",
+                  "*Tabel `t_consumers`* (kolom yang terkait CRM):",
+                  {
+                    "tabel": {
+                      "caption": "Kolom tabel `t_consumers` yang terkait CRM",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [2.4, 1.5, 2.2],
+                      "baris": [
+                        ["`id`", "bigint PK", ""],
+                        [
+                          "`user_id`",
+                          "unsigned bigint",
+                          "Akun customer (`users.id`, role 99)"
+                        ],
+                        [
+                          "`name`, `email`, `phone`",
+                          "string",
+                          "Profil customer"
+                        ],
+                        [
+                          "`marketing_id`",
+                          "bigint, null",
+                          "Marketing (role 20) yang bertanggung jawab"
+                        ],
+                        [
+                          "`my_kode_refer` / `other_kode_refer`",
+                          "string, null",
+                          "Kode _referral_ milik sendiri dan milik pengajak"
+                        ],
+                        [
+                          "`utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `utm_id`",
+                          "text, null",
+                          "Data UTM mentah saat registrasi"
+                        ],
+                        [
+                          "`customer_source`",
+                          "string(32), null",
+                          "`meta_ads`, `tiktok`, `google`, `ai`, `referral`, `marketing_yuapp`, atau `other`"
+                        ],
+                        [
+                          "`customer_source_marketing_id`",
+                          "unsigned bigint, null, FK `users.id`",
+                          "Marketing pilihan bila sumber bernilai `marketing_yuapp`"
+                        ],
+                        [
+                          "`customer_source_other`",
+                          "string, null",
+                          "Teks bebas bila sumber bernilai `other`"
+                        ],
+                        [
+                          "`lead_manual`",
+                          "string(10), null",
+                          "Penanda manual `hot`/`warm`/`cold`/`new`; NULL berarti dihitung otomatis dari jumlah transaksi"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `t_crm_lead_follow_ups`:*",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `t_crm_lead_follow_ups`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.6, 1.8, 2.6],
+                      "baris": [
+                        ["`id`", "bigint PK", ""],
+                        [
+                          "`user_id`",
+                          "unsigned bigint, index",
+                          "Customer yang di-_follow-up_"
+                        ],
+                        [
+                          "`created_by`",
+                          "unsigned bigint, null",
+                          "Staf yang mencatat"
+                        ],
+                        [
+                          "`action`",
+                          "string(20), default `contacted`",
+                          "`contacted` atau `dismissed`"
+                        ],
+                        [
+                          "`channel`",
+                          "string(20), null",
+                          "Saat ini `whatsapp`"
+                        ],
+                        ["`phone`", "string(30), null", "Nomor yang dihubungi"],
+                        ["`message`", "text, null", "Isi pesan yang dikirim"],
+                        [
+                          "`contacted_at`",
+                          "datetime, null",
+                          "Waktu kontak, dipakai sebagai _follow-up_ terakhir"
+                        ],
+                        [
+                          "`dismissed_at`",
+                          "datetime, null",
+                          "Waktu pengingat ditutup"
+                        ],
+                        [
+                          "`next_reminder_at`",
+                          "datetime, null",
+                          "Waktu pengingat muncul kembali (+20 hari)"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `m_wa_templates`:*",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `m_wa_templates`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.8, 1.4, 2],
+                      "baris": [
+                        ["`id`", "bigint PK", ""],
+                        ["`pesan`", "text", "Isi template"],
+                        [
+                          "`status`",
+                          "tinyint, default 1",
+                          "1 aktif, 0 nonaktif"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `users`* memuat kolom terkait berikut: `role_id` (99 customer, 20 marketing), `marketing_isautoassign` (menentukan keikutsertaan dalam penugasan otomatis), dan `count_assign` (jumlah customer yang sudah ditugaskan).",
+                  "*Tabel transaksi yang dibaca CRM* (tidak diubah) adalah `t_carts` (jumlah transaksi, status bayar, total belanja, dan jalur), `t_invoice_evas` (daftar invoice), `t_invoice_eva_jalurs` (volume CBM per jalur), serta tabel alamat customer."
+                ]
+              },
+              {
+                "judul": "Kompresi Otomatis Foto dan Video",
+                "isi": [
+                  "_Endpoint_ `POST /api/claim-order` (dan `/api/claim-order-v2`) menerima hingga 5 _file_ klaim. Foto dikompresi langsung saat permintaan diterima, sedangkan video dikirim ke antrean dan dikompresi oleh _worker_ FFmpeg setelah respons dikembalikan kepada pengguna.",
+                  {
+                    "tabel": {
+                      "caption": "Perbandingan kompresi foto dan video",
+                      "kolom": ["Aspek", "Foto", "Video"],
+                      "lebar": [1, 1.5, 1.5],
+                      "baris": [
+                        [
+                          "Pustaka",
+                          "Intervention Image (sinkron)",
+                          "FFmpeg melalui `Symfony\\Process` (asinkron, antrean)"
+                        ],
+                        ["Format keluaran", "WebP", "MP4 (H.264 + AAC)"],
+                        [
+                          "Kualitas",
+                          "_Quality_ 70",
+                          "`-crf 32 -preset medium`"
+                        ],
+                        ["Resolusi", "Maksimal 2000 px", "Tinggi 720p, 30 fps"],
+                        [
+                          "Batas",
+                          "Maksimal 1 MB setelah kompresi",
+                          "_Timeout_ 1800 detik, `tries = 1`"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Antrean memakai _driver_ `database` (tabel `jobs`) pada koneksi `database-video` dengan antrean `video`. _Command_ `claim:convert-mov-to-mp4` dibuat untuk mengonversi video lama berformat `.mov` menjadi `.mp4`, dengan opsi `--dry-run`, `--limit`, `--cart-id`, dan `--keep-original`. Urutan interaksinya ditunjukkan pada @gbr-seq-media.",
+                  {
+                    "gambar": "sequence_compress_media.svg",
+                    "caption": "_Sequence diagram_ kompresi foto dan video klaim (Yuapp)",
+                    "label": "gbr-seq-media",
+                    "lebar": 90
+                  },
+                  "Fitur ini tidak mengubah struktur tabel inti sehingga tidak disertai ERD. Tabel yang terlibat adalah `t_claims`, `t_gambar_claims` (kolom `url_gambar` diperbarui menjadi `.mp4`), `jobs`, dan `failed_jobs`."
+                ]
+              },
+              {
+                "judul": "API Wishlist",
+                "isi": [
+                  "Fitur yang tersedia adalah menambah dan menghapus item _wishlist_, mengelompokkannya ke dalam koleksi, memindahkan item antarkoleksi, serta memasukkan item ke keranjang. Harga dihitung langsung saat ditampilkan (kurs, _markup_, dan diskon _event_), sedangkan data produk disimpan sebagai _snapshot_ pada saat item ditambahkan. Item atau koleksi yang pernah dihapus akan dipulihkan (_restore_) ketika ditambahkan kembali agar tidak melanggar _unique constraint_. Item yang tidak memiliki koleksi ditampilkan pada koleksi virtual \"Semua Wishlist\".",
+                  {
+                    "tabel": {
+                      "caption": "Daftar _endpoint_ API Wishlist",
+                      "kolom": ["Method", "Path", "Fungsi"],
+                      "lebar": [0.9, 2.2, 3],
+                      "baris": [
+                        [
+                          "GET",
+                          "`/api/wishlists`",
+                          "Daftar item (paginasi, filter `collection_id`) beserta koleksinya"
+                        ],
+                        [
+                          "POST",
+                          "`/api/wishlist/add`",
+                          "Menambah atau memindahkan item"
+                        ],
+                        [
+                          "DELETE",
+                          "`/api/wishlist/{id}`",
+                          "Menghapus item, atau mengeluarkannya dari koleksi (`?remove_from=collection`)"
+                        ],
+                        [
+                          "POST",
+                          "`/api/wishlist/to-cart`",
+                          "Memasukkan item ke keranjang"
+                        ],
+                        [
+                          "GET",
+                          "`/api/wishlist-collections`",
+                          "Daftar koleksi"
+                        ],
+                        [
+                          "POST",
+                          "`/api/wishlist-collections`",
+                          "Membuat koleksi"
+                        ],
+                        [
+                          "PATCH",
+                          "`/api/wishlist-collections/{id}`",
+                          "Mengubah nama koleksi"
+                        ],
+                        [
+                          "DELETE",
+                          "`/api/wishlist-collections/{id}`",
+                          "Menghapus koleksi (item dipindahkan ke \"Semua\")"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Struktur respons.* Seluruh _endpoint_ berada dalam grup `auth:api` dan memakai format respons yang seragam, yaitu terdiri atas `code`, `message`, dan `result`. Contoh berikut bersumber dari dokumentasi API Wishlist.",
+                  "*Daftar koleksi:* `GET /api/wishlist-collections`",
+                  {
+                    "kode": "wishlist-collections.json",
+                    "caption": "Contoh respons daftar koleksi _wishlist_"
+                  },
+                  "*Tambah item:* `POST /api/wishlist/add`. Item yang sama dengan koleksi tujuan berbeda akan dipindahkan ke tujuan yang baru. Bila koleksi tujuan tidak diisi, item disimpan tanpa folder.",
+                  {
+                    "kode": "wishlist-add.json",
+                    "caption": "Contoh _request_ dan respons tambah item _wishlist_"
+                  },
+                  "*Daftar item:* `GET /api/wishlists?size=10&page=1` (tambahkan `collection_id` untuk memfilter satu koleksi)",
+                  {
+                    "kode": "wishlist-items.json",
+                    "caption": "Contoh respons daftar item _wishlist_"
+                  },
+                  "`price_before` adalah harga yang dihitung ulang pada setiap permintaan (dengan kurs dan _markup_ terbaru), sedangkan `price_after` adalah harga setelah diskon _event_ (`promo_discount` dalam persen, bernilai 0 bila tidak ada promo). `rating` dan `sold_count` merupakan _snapshot_ saat item ditambahkan.",
+                  "*Masukkan ke keranjang:* `POST /api/wishlist/to-cart`. Item _wishlist_ disalin ke keranjang dan tetap tersimpan di _wishlist_.",
+                  {
+                    "kode": "wishlist-to-cart.json",
+                    "caption": "Contoh _request_ dan respons memasukkan item _wishlist_ ke keranjang"
+                  },
+                  "*Hapus item:* `DELETE /api/wishlist/{id}` menghapus item sepenuhnya, sedangkan `?remove_from=collection` hanya mengeluarkannya dari koleksi.",
+                  {
+                    "kode": "wishlist-delete.json",
+                    "caption": "Contoh respons hapus item _wishlist_"
+                  },
+                  "*Respons _error_ yang umum:*",
+                  {
+                    "tabel": {
+                      "caption": "Respons _error_ umum pada API Wishlist",
+                      "kolom": ["Kode", "Message", "Kondisi"],
+                      "lebar": [0.6, 2.2, 2.5],
+                      "baris": [
+                        [
+                          "401",
+                          "`Unauthenticated`",
+                          "Token tidak ada atau tidak valid"
+                        ],
+                        [
+                          "404",
+                          "`Wishlist not found` / `Collection not found`",
+                          "Id tidak ditemukan atau milik pengguna lain"
+                        ],
+                        [
+                          "404",
+                          "`product not found`",
+                          "Produk tidak ditemukan di 1688"
+                        ],
+                        [
+                          "422",
+                          "`Collection name already exists`",
+                          "Nama koleksi sudah dipakai oleh pengguna yang sama"
+                        ],
+                        [
+                          "400",
+                          "`Minimum order is X`",
+                          "`qty` di bawah minimal order produk"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Relasi antartabel pada API Wishlist ditunjukkan pada @gbr-erd-wishlist.",
+                  {
+                    "gambar": "erd_wishlist.svg",
+                    "caption": "ERD API Wishlist (Yuapp)",
+                    "label": "gbr-erd-wishlist",
+                    "lebar": 100
+                  },
+                  "_Catatan:_ relasi ke `t_consumers` bersifat logis pada level model (tanpa _foreign key_ di _database_), dan `product_id` merujuk ke produk 1688.",
+                  "Rincian tabel pada API Wishlist adalah sebagai berikut.",
+                  "*Tabel `t_wishlist_collections`* (koleksi, _soft delete_):",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `t_wishlist_collections`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.5, 1.5, 3],
+                      "baris": [
+                        ["`id`", "bigint unsigned PK", ""],
+                        ["`consumer_id`", "bigint unsigned", "Pemilik koleksi"],
+                        [
+                          "`name`",
+                          "string(255)",
+                          "Nama koleksi, unik per pengguna `(consumer_id, name)`"
+                        ],
+                        ["`created_at`, `updated_at`", "timestamp", ""],
+                        [
+                          "`deleted_at`",
+                          "timestamp, null",
+                          "_Soft delete_; dipulihkan saat dibuat ulang dengan nama yang sama"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `t_wishlist_items`* (item, _soft delete_) dengan _unique key_ `(consumer_id, product_id, sku_id)`:",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `t_wishlist_items`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [1.8, 1.6, 2.6],
+                      "baris": [
+                        ["`id`", "bigint unsigned PK", ""],
+                        ["`consumer_id`", "bigint unsigned", "Pemilik item"],
+                        [
+                          "`collection_id`",
+                          "bigint unsigned, null",
+                          "Koleksi; null berarti \"Semua Wishlist\""
+                        ],
+                        ["`product_id`", "bigint", "ID produk 1688"],
+                        [
+                          "`sku_id`",
+                          "string, default `''`",
+                          "Varian; kosong berarti tanpa varian"
+                        ],
+                        [
+                          "`product_name`, `product_name_en`",
+                          "text, null",
+                          "Nama produk (Indonesia dan Inggris)"
+                        ],
+                        [
+                          "`sku_name`, `sku_name_en`",
+                          "text, null",
+                          "Nama varian"
+                        ],
+                        ["`sku_image`", "text, null", "Gambar varian"],
+                        ["`stok`", "int, default 0", "_Snapshot_ stok"],
+                        ["`min_order`", "int, default 1", "Minimal order"],
+                        [
+                          "`batch_number`",
+                          "int, default 0",
+                          "Kelipatan pembelian"
+                        ],
+                        [
+                          "`ori_price`",
+                          "decimal(15,4), null",
+                          "Harga asli (yuan)"
+                        ],
+                        [
+                          "`price`",
+                          "decimal(15,2), null",
+                          "Harga rupiah saat disimpan"
+                        ],
+                        [
+                          "`price_cn`",
+                          "decimal(15,4), null",
+                          "Harga yuan setelah _markup_"
+                        ],
+                        ["`rating`", "decimal(4,2), null", "_Snapshot_ rating"],
+                        [
+                          "`sold_count`",
+                          "string, null",
+                          "_Snapshot_ jumlah terjual"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  }
+                ]
               }
             ]
           },
           {
-            "judul": "Penilaian Karyawan pada OP Ticketing",
-            "isi": [
-              "Nilai karyawan disimpan pada tabel `penilaian_karyawans` satu baris per karyawan, dan dikaitkan dengan data pengguna, kontrak, presensi, dan gaji seperti pada @gbr-erd-penilaian.",
+            "judul": "MMB",
+            "subbab": [
               {
-                "gambar": "erd_penilaian_karyawan.svg",
-                "caption": "ERD fitur Penilaian Karyawan",
-                "label": "gbr-erd-penilaian",
-                "lebar": 90
+                "judul": "Gambaran Sistem",
+                "isi": [
+                  "MMB adalah sistem manajemen gudang (_warehouse management_) berbasis Laravel. Sistem ini terdiri atas panel web untuk admin dan API untuk aplikasi mobile petugas gudang, serta mengelola barang mulai dari dipesan ke pemasok hingga dikirim ke pelanggan. Alur utamanya adalah sebagai berikut.",
+                  {
+                    "daftar": [
+                      "*Pembelian:* pencatatan _purchase request_ dan _purchase order_ kepada pemasok.",
+                      "*Penerimaan (_receiving_):* barang diterima, diberi status mutu (OK, NC, NG), dan ditempatkan pada _box_ dan palet di _stockyard_.",
+                      "*Kendali mutu (QC):* pemeriksaan melalui _checksheet_, termasuk bukti foto.",
+                      "*Barang jadi dan stok:* pelacakan stok per kategori barang.",
+                      "*Pengiriman (_delivery order_):* barang dikemas dalam _impraboard_ atau _custom box_, lalu dikirim ke pelanggan."
+                    ]
+                  },
+                  "Sebelum fitur kategori Other dibuat, sistem hanya mendukung dua kategori barang, yaitu Compressor dan Fragrance, yang dilacak per unit. Foto yang diunggah (_checksheet_, _packing_, dan _impraboard_) dikompresi di latar belakang melalui antrean.",
+                  "Pada proyek MMB, penulis menambahkan kategori barang *Other* dengan pelacakan item berbasis kuantitas, di samping kategori Compressor dan Fragrance yang sudah ada. Compressor dan Fragrance dilacak per unit (setiap unit memiliki kode dan _box_), sedangkan Other dilacak per kuantitas. Setiap unit Other dicatat sebagai satu baris penerimaan tanpa `box_id` dan `item_code`, sementara stok untuk tiap status mutu (OK, NC, NG, _pending_) dihitung dari baris tersebut dan dicatat pada `t_other_stock_logs`.",
+                  "Pekerjaan penulis pada proyek ini mencakup hal-hal berikut.",
+                  {
+                    "daftar": [
+                      "Penambahan kategori Other (tipe Cabin Filter, Scent Stik, dan LED) beserta pelacakan stok berbasis kuantitas.",
+                      "Dukungan kategori Other pada proses _receiving_, yaitu input total, OK, NC, dan NG, dengan sisa otomatis berstatus _pending_.",
+                      "Penampilan data _impraboard_ kategori Other pada API detail _delivery order_.",
+                      "Penyeragaman struktur respons API kategori Other dengan Compressor dan Fragrance, sehingga _client_ tidak memerlukan penanganan khusus."
+                    ]
+                  }
+                ]
               },
-              "HR membuka halaman penilaian, menyaring data berdasarkan periode, karyawan, divisi, atau jabatan, lalu menyimpan nilai atau mengekspor rekap ke Excel sesuai hak akses (@gbr-flow-penilaian).",
               {
-                "gambar": "flowchart_penilaian_karyawan.svg",
-                "caption": "Flowchart pengelolaan Penilaian Karyawan",
-                "label": "gbr-flow-penilaian",
-                "lebar": 90
+                "judul": "_Flowchart Receiving_, Stok, dan _Delivery Order_",
+                "isi": [
+                  "Pada proses _receiving_, item Compressor dan Fragrance diinput per unit melalui kode _box_ atau `item_code`, lalu diperiksa melalui _checksheet_ per unit. Item Other diinput berdasarkan kuantitas total beserta qty OK, NC, dan NG, dengan syarat jumlah OK + NC + NG tidak melebihi total dan total tidak melebihi sisa PO. Sisa kuantitas otomatis berstatus _pending_. Pada tahap _delivery order_, item Other divalidasi agar kuantitasnya tidak melebihi stok OK dan sisa PO, kemudian pengguna memilih kemasan _impraboard_ atau _custom box_. Saat DO diselesaikan, perpindahan stok dari OK ke DELIVERED dicatat pada `t_other_stock_logs`. Alur lengkapnya ditunjukkan pada @gbr-flow-mmb.",
+                  {
+                    "gambar": "flowchart_other_siklus_barang.svg",
+                    "caption": "_Flowchart receiving_, stok, dan _delivery order_ kategori Other (MMB)",
+                    "label": "gbr-flow-mmb",
+                    "lebar": 90
+                  }
+                ]
+              },
+              {
+                "judul": "ERD",
+                "isi": [
+                  "Relasi antartabel pada fitur kategori Other ditunjukkan pada @gbr-erd-mmb.",
+                  {
+                    "gambar": "erd_other_stok.svg",
+                    "caption": "ERD kategori Other (MMB)",
+                    "label": "gbr-erd-mmb",
+                    "lebar": 90
+                  }
+                ]
+              },
+              {
+                "judul": "Rincian Tabel",
+                "isi": [
+                  "Penanda *[BARU]* menunjukkan tabel atau kolom yang ditambahkan untuk fitur kategori Other.",
+                  "*Tabel `m_categories`:* kolom `category_name` ditambah data *Other* (id 3). Kolom *[BARU]* `code_generation_mode` bertipe string(20) dengan nilai bawaan `auto` (`manual`/`auto`): Compressor manual, Fragrance auto, dan Other manual.",
+                  "*Tabel `m_tipe_items`:* ditambah data tipe untuk Other, yaitu Cabin Filter, Scent Stik, dan LED (`category_id` = 3).",
+                  "*Tabel `t_receiving_details`* (kolom yang relevan):",
+                  {
+                    "tabel": {
+                      "caption": "Kolom relevan pada tabel `t_receiving_details`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [2, 1.5, 2.7],
+                      "baris": [
+                        [
+                          "`id`",
+                          "bigint PK",
+                          "Untuk Other, satu baris mewakili satu unit"
+                        ],
+                        ["`receiving_id`", "bigint", "FK `t_receivings`"],
+                        ["`item_id`", "bigint", "FK `m_items`"],
+                        [
+                          "`box_id`",
+                          "bigint, null",
+                          "Bernilai null untuk Other"
+                        ],
+                        [
+                          "`item_code`",
+                          "string, null",
+                          "Bernilai null untuk Other"
+                        ],
+                        [
+                          "`status_quality_id`",
+                          "bigint, null",
+                          "1 OK, 2 NC, 3 NG, null berarti PENDING"
+                        ],
+                        [
+                          "`return_detail_id`",
+                          "bigint, null, index",
+                          "*[BARU]* Unit hasil retur DO Other"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `t_other_stock_logs` [BARU]* (buku besar stok Other):",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `t_other_stock_logs`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [2, 1.6, 2.8],
+                      "baris": [
+                        ["`id`", "bigint PK", ""],
+                        ["`item_id`", "bigint, index", "FK `m_items`"],
+                        [
+                          "`reference_no`",
+                          "string, null",
+                          "Kode _receiving_ atau nomor DO"
+                        ],
+                        [
+                          "`transaction_type`",
+                          "string",
+                          "`RECEIVING`, `STATUS_CHANGE`, `DELIVERY_ORDER`, `PINJAM`, `TANDA_TERIMA` (beserta varian `_CANCEL`)"
+                        ],
+                        ["`qty`", "int", "Jumlah"],
+                        [
+                          "`from_status` / `to_status`",
+                          "string, null",
+                          "PENDING, OK, NC, NG, DELIVERED"
+                        ],
+                        ["`notes`", "text, null", ""],
+                        ["`user_id`", "bigint, null", "Petugas"],
+                        [
+                          "`delivery_po_do_id`",
+                          "bigint, null, unique, FK",
+                          "Satu log DO untuk setiap baris item DO (idempoten)"
+                        ],
+                        [
+                          "`created_at`, `updated_at`, `deleted_at`",
+                          "timestamp",
+                          ""
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `t_other_stock_statuses` [BARU]* (status mutu terkini per unit):",
+                  {
+                    "tabel": {
+                      "caption": "Struktur tabel `t_other_stock_statuses`",
+                      "kolom": ["Kolom", "Tipe", "Keterangan"],
+                      "lebar": [2.1, 1.4, 2.7],
+                      "baris": [
+                        [
+                          "`receiving_detail_id`",
+                          "bigint PK, FK",
+                          "Unit penerimaan"
+                        ],
+                        [
+                          "`status_quality_id`",
+                          "bigint",
+                          "Status mutu terbaru; null berarti PENDING"
+                        ],
+                        [
+                          "`stock_log_id`",
+                          "bigint, FK",
+                          "Log perubahan yang menjadi penyebab"
+                        ],
+                        ["`updated_at`", "timestamp, null", ""]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*Tabel `t_delivery_po_dos`* mendapat kolom baru `packaging_type` string(20), null (`IMPRABOARD` / `CUSTOM_BOX`) dan `stock_processed_at` timestamp, null (terisi saat DO selesai dan stok terpotong).",
+                  "*Tabel `t_delivery_order_impraboards`* memuat `do_po_id`, `box_id`, `qty` (qty yang dibebankan ke _box_), dan `handled_status` (0 _pending_, 1 proses, 2 selesai; dipakai kategori Other untuk menentukan `box_status`).",
+                  "*Tabel `t_boxes`* mendapat kolom baru `generation_mode` (`manual`/`auto`).",
+                  "*Tabel `t_return_details`* mendapat kolom baru `delivery_po_do_id`, `qty_ok`, `qty_nc`, dan `qty_ng`."
+                ]
+              },
+              {
+                "judul": "Struktur Respons API Detail _Delivery Order_",
+                "isi": [
+                  "Setelah penyeragaman, item Other memakai struktur yang sama dengan Compressor dan Fragrance, dengan array `impraboards` yang terisi. Contoh pada @gbr-do-respons bersifat ilustrasi; hanya strukturnya yang berasal dari kode.",
+                  {
+                    "kode": "delivery-order.json",
+                    "caption": "Contoh respons API detail _delivery order_ setelah penyeragaman",
+                    "label": "gbr-do-respons"
+                  }
+                ]
               }
             ]
           },
           {
-            "judul": "Kategori Other pada MMB Backend",
-            "isi": [
-              "Barang kategori `Other` dicatat berdasarkan kuantitas per status kualitas. Unit yang belum diperiksa berstatus _Pending_, lalu diubah menjadi OK, NC, atau NG, dan hanya stok OK yang dapat dikirim melalui _Delivery Order_ (@gbr-flow-other).",
+            "judul": "Olimpiadeku dan Wenxin",
+            "subbab": [
               {
-                "gambar": "flowchart_other_siklus_barang.svg",
-                "caption": "Flowchart siklus barang kategori Other",
-                "label": "gbr-flow-other",
-                "lebar": 80
+                "judul": "Gambaran Sistem",
+                "isi": [
+                  "Kedua proyek ini merupakan aplikasi Laravel dengan bidang yang berbeda, tetapi pekerjaan penulis pada keduanya sama, yaitu merapikan penyimpanan _file_ dan mengamankan API.",
+                  "*Olimpiadeku (Braindicator)* adalah platform pendidikan yang menyelenggarakan olimpiade dan ujian daring, menjual produk terkait, serta menerbitkan sertifikat. Alurnya, lembaga atau penyelenggara membuat _event_, peserta mendaftar pada jenjang dan bidang studi tertentu, peserta mengerjakan soal, kemudian sistem memberikan skor beserta sertifikat dan piagam. Sistem juga mencakup pembayaran pendaftaran dan produk tambahan (misalnya pembahasan soal). Olimpiadeku terdiri atas panel admin web dan API untuk aplikasi peserta.",
+                  "*Wenxin* adalah sistem operasional jasa impor barang dari China ke Indonesia (_freight forwarding_ atau kargo). Barang dari pemasok dikumpulkan di gudang Guangzhou dan Yiwu, dikemas, dimuat ke kontainer, dikirim melalui laut, dibongkar di gudang Indonesia, lalu diantar ke pelanggan. Sistem mencatat seluruh tahap tersebut hingga invoice lunas. Wenxin melayani beberapa perusahaan sekaligus (_coload_) dengan data yang terpisah, dan terdiri atas panel admin web, halaman publik (pelacakan resi), serta API untuk aplikasi pelanggan, sopir, dan gudang.",
+                  "Pada kedua proyek ini penulis mengerjakan dua hal berikut.",
+                  {
+                    "daftar": [
+                      "*Pengaturan penyimpanan _file_.* Path penyimpanan _file_ diubah menjadi struktur `folder/Y/m/d` melalui _shared helper_ agar pencadangan (_backup_) lebih mudah dilakukan.",
+                      "*Peningkatan keamanan.* Penulis memindai _endpoint_ API yang belum terlindungi, lalu memindahkannya ke _guard_ autentikasi."
+                    ]
+                  }
+                ]
               },
-              "Struktur penyimpanan stok, log pergerakan, dan relasinya dengan _Delivery Order_ ditunjukkan pada @gbr-erd-other.",
               {
-                "gambar": "erd_other_stok.svg",
-                "caption": "ERD stok kategori Other",
-                "label": "gbr-erd-other",
-                "lebar": 90
+                "judul": "Pengaturan Penyimpanan _File_ (`folder/Y/m/d`)",
+                "isi": [
+                  "Sebelumnya, _file_ unggahan disimpan langsung dalam satu folder untuk setiap jenis _file_ (atau hanya dikelompokkan per `Y/m` pada sebagian fitur), sehingga folder terus membesar dan sulit di-_backup_. Penulis membuat _shared helper_ yang membentuk path berdasarkan tanggal unggah dan membuat foldernya bila belum ada. _Helper_ ini menggantikan penulisan path secara manual di setiap _controller_.",
+                  {
+                    "tabel": {
+                      "caption": "_Helper_ path penyimpanan _file_",
+                      "kolom": ["Proyek", "Helper", "Path yang dihasilkan"],
+                      "lebar": [1, 2, 2.5],
+                      "baris": [
+                        [
+                          "Wenxin",
+                          "`attachment_dir($folder)`",
+                          "`attachment/{folder}/Y/m/d`"
+                        ],
+                        [
+                          "Olimpiadeku",
+                          "`upload_dir($folder)`",
+                          "`{folder}/Y/m/d`"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Dengan struktur ini, _backup_ dapat dilakukan secara bertahap per tanggal, hanya untuk _file_ yang baru (misalnya hanya folder hari atau bulan tertentu), dan jumlah _file_ pada setiap folder tetap sedikit. _File_ lama tidak dipindahkan; path lengkapnya tersimpan di _database_ sehingga _file_ lama dan baru dapat diakses bersamaan.",
+                  "*Struktur direktori (contoh Wenxin, unggahan tanggal 22 Desember 2026):*",
+                  {
+                    "pohon": {
+                      "attachment/": {
+                        "banners/": {
+                          "2026/": {
+                            "12/": {
+                              "22/": {
+                                "banner_1.jpg": null
+                              }
+                            }
+                          }
+                        },
+                        "receipt_images/": {
+                          "2026/": {
+                            "12/": {
+                              "22/": {
+                                "resi_001.jpg": null
+                              },
+                              "23/": {
+                                "resi_002.jpg": null
+                              }
+                            }
+                          }
+                        },
+                        "receipt_shipper/": {
+                          "2026/12/22/": null
+                        },
+                        "user_image/": {
+                          "2026/12/22/": null
+                        },
+                        "carton_image/": null,
+                        "pengeluaran_driver_image/": null,
+                        "...": null
+                      }
+                    },
+                    "caption": "Struktur direktori penyimpanan _file_ pada Wenxin (unggahan 22 Desember 2026)"
+                  },
+                  "*Struktur direktori (contoh Olimpiadeku, unggahan tanggal 15 Desember 2026):*",
+                  {
+                    "pohon": {
+                      "attachment/": {
+                        "events/": {
+                          "poster/": {
+                            "2026/12/15/": null
+                          },
+                          "juknis/": {
+                            "2026/12/15/": null
+                          },
+                          "silabus/": null,
+                          "twibbon/": null,
+                          "piagam/": null,
+                          "sertifikat/": null
+                        },
+                        "bidang_studi/": {
+                          "2026/12/15/": null
+                        },
+                        "produk_sellings/": {
+                          "2026/12/15/": null
+                        },
+                        "popup/": {
+                          "2026/12/15/": null
+                        },
+                        "file_soal/": {
+                          "2026/12/15/": null
+                        }
+                      },
+                      "uploads/": {
+                        "foto_peserta/": {
+                          "2026/12/15/": null
+                        },
+                        "excel/import/": {
+                          "peserta/2026/12/15/": null,
+                          "daftar_event/2026/12/15/": null
+                        },
+                        "...": null
+                      }
+                    },
+                    "caption": "Struktur direktori penyimpanan _file_ pada Olimpiadeku (unggahan 15 Desember 2026)"
+                  }
+                ]
+              },
+              {
+                "judul": "Peningkatan Keamanan _Endpoint_ API",
+                "isi": [
+                  "Penulis memindai seluruh `routes/api.php` dan menemukan _endpoint_ yang dapat diakses tanpa autentikasi, termasuk _endpoint_ yang menerima identitas pengguna dari parameter permintaan (sehingga mudah dipalsukan). Perbaikannya dilakukan dengan membagi akses menjadi tiga jenis.",
+                  {
+                    "tabel": {
+                      "caption": "Pembagian jenis akses _endpoint_ API",
+                      "kolom": ["Jenis akses", "Mekanisme", "Digunakan untuk"],
+                      "lebar": [1.2, 2, 2.5],
+                      "baris": [
+                        [
+                          "Publik",
+                          "Tanpa autentikasi",
+                          "Data umum (banner, kurs, pelacakan resi, login, dan registrasi)"
+                        ],
+                        [
+                          "Pengguna aplikasi",
+                          "_Bearer token_ (`auth:api`)",
+                          "_Endpoint_ aplikasi mobile milik pengguna"
+                        ],
+                        [
+                          "Antar-_service_",
+                          "Header `X-Api-Key` dengan _scope_ (`service.key`)",
+                          "_Endpoint_ yang dipanggil oleh _backend_ lain"
+                        ]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "*a. _Bearer token_ (Wenxin, `auth:api`).* _Endpoint_ aplikasi mobile (`savecart`, `getcart`, `deletecart`, `changestatusnotification`, `getdelivery`, `getkonfirmpacking`, `savetitipbeliin`, `gettitipbeliin`, `getselfuserdata`, dan `getuserbykode`) dipindahkan dari grup publik ke grup `auth:api`. Klien wajib mengirim header `Authorization: Bearer <token>` yang diperoleh saat login. Identitas pengguna sekarang diambil dari token (`$request->user()`), bukan dari parameter `username` atau `nama` yang dikirim klien. Pada `getuserbykode`, kode member yang diminta harus sama dengan milik pemilik token; jika tidak, server mengembalikan 403. Dengan demikian, pengguna tidak dapat membaca data pengguna lain hanya dengan menebak parameter.",
+                  "*b. X-Api-Key (Wenxin, antar-_service_).* _Endpoint_ yang dipanggil oleh sistem _backend_ lain (bukan oleh pengguna), seperti sinkronisasi anggota, pembaruan kurs, dan pengiriman notifikasi, diamankan dengan _middleware_ `ServiceKey` (`service.key:<scope>`) dengan cara kerja berikut.",
+                  {
+                    "daftar": [
+                      "Setiap sistem pemanggil (_client_) didaftarkan pada `config/api_clients.php` dengan _secret_ tersendiri dari `.env` dan daftar _scope_ yang diizinkan. _Secret_ yang kosong berarti _client_ nonaktif.",
+                      "_Client_ mengirim header `X-Api-Key: <secret>` (atau _bearer_).",
+                      "_Middleware_ membandingkan _secret_ dengan `hash_equals` agar tahan terhadap serangan _timing_.",
+                      "Jika _secret_ tidak cocok, respons yang dikembalikan adalah 401. Jika cocok tetapi _scope_ tidak dimiliki _client_, respons yang dikembalikan adalah 403."
+                    ]
+                  },
+                  {
+                    "tabel": {
+                      "caption": "Daftar _client_, _scope_, dan _endpoint_ antar-_service_",
+                      "kolom": ["Client", "Scope", "Endpoint"],
+                      "lebar": [1.2, 1.5, 3.5],
+                      "baris": [
+                        [
+                          {
+                            "isi": "`evatrack`",
+                            "rowspan": 4
+                          },
+                          "`members:read`",
+                          "`evatrackmembers`, `cartevatrackmembers`, `jtgetmemberevatrackbycoload`"
+                        ],
+                        ["`kurs:write`", "`updatekurs`"],
+                        ["`resi:read`", "`getresievatrackvb`"],
+                        ["`coload:read`", "`ambiltokenevacoloadvb`"],
+                        [
+                          {
+                            "isi": "`orderimport`",
+                            "rowspan": 2
+                          },
+                          "`jastip:notify`",
+                          "`notifjastip`"
+                        ],
+                        ["`notif:send`", "`sendnotifios`"]
+                      ],
+                      "rata": "kiri"
+                    }
+                  },
+                  "Prinsip yang diterapkan adalah _least privilege_: _client_ hanya dapat mengakses _endpoint_ sesuai _scope_-nya, dan _secret_ dapat dicabut per _client_ tanpa memengaruhi _client_ lain."
+                ]
               }
             ]
           }

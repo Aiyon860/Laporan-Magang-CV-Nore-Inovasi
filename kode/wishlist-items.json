@@ -1,0 +1,27 @@
+{
+  "code": 200,
+  "message": "Success get wishlist",
+  "result": {
+    "total_elements": 5,
+    "page": 1,
+    "lastPage": false,
+    "collections": [
+      { "id": null, "name": "Semua Wishlist", "is_default": true, "items_count": 5 },
+      { "id": 2, "name": "Wishlist 1", "is_default": false, "items_count": 2 }
+    ],
+    "data": [
+      {
+        "item_id": 7,
+        "collection_id": 2,
+        "product_id": "645096618571",
+        "product_name": "Sepatu Pria NIKE Air Max Impact 4",
+        "image": "https://contoh.com/gambar.jpg",
+        "price_before": 1250000,
+        "price_after": 1199000,
+        "promo_discount": 4,
+        "rating": 4.5,
+        "sold_count": "100+"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+// Request
+{ "item_id": 7, "qty": 1 }
+
+// Response
+{ "code": 200, "message": "Success", "result": { "cart_id": 12 } }

@@ -60,9 +60,9 @@ Array bab. Urutan array = urutan bab (BAB I, II, ...).
 |---|---|---|
 | Bab | `judul`, `bagian` | `judul` otomatis huruf kapital. `bagian` = subbab level 2 (1.1, 1.2, ...) |
 | Bagian (2) | `judul` | wajib; ditulis dengan huruf besar-kecil final (`"Visi dan Misi"`) |
-| | `isi` | array elemen: string = paragraf, objek = gambar/tabel/lampiran (lihat di bawah). Tanpa `isi` -> placeholder `lorem ipsum` |
+| | `isi` | array elemen: string = paragraf, objek = daftar/poin/gambar/tabel/kode/lampiran (lihat di bawah). Tanpa `isi`, `daftar`, dan `subbab` -> placeholder `lorem ipsum` |
 | | `daftar` | array item daftar bernomor, tampil setelah isi |
-| | `subbab` | array subbab level 3 (1.1.1, ...) dengan field `judul`, `isi`, `daftar` yang sama |
+| | `subbab` | array subbab level 3 (1.1.1, ...) dengan field `judul`, `isi`, `daftar` yang sama; subbab level 3 boleh punya `subbab` lagi (level 4, 1.1.1.1) |
 
 Cara umum:
 
@@ -76,6 +76,16 @@ Cara umum:
 
 - `paragraf`: array paragraf pembuka.
 - `ucapan`: daftar bernomor ucapan terima kasih. Nama dosen/pimpinan sebaiknya memakai variabel (`{dosen_pembimbing.nama}`) agar sinkron dengan data lain.
+
+## Daftar, poin, dan paragraf tanpa indentasi
+
+Elemen ini ditulis sebagai objek di dalam array `isi`, jadi bisa disisipkan di antara paragraf:
+
+```json
+{ "daftar": ["Item bernomor 1", "Item bernomor 2"] }
+{ "poin": ["Item berpoin 1", "Item berpoin 2"] }
+{ "tanpa_indent": "Paragraf tanpa indentasi baris pertama" }
+```
 
 ## Snippet gambar, tabel, dan lampiran
 
@@ -131,6 +141,7 @@ File ditaruh di folder `kode/` (isi apa adanya, tanpa escape). Bahasa untuk synt
 ```
 
 - `lebar`: perbandingan lebar kolom, opsional (default sama rata).
+- `rata`: `"kiri"` membuat isi sel rata kiri (default kolom selain pertama rata tengah). `label` opsional untuk dirujuk dengan `@nama`.
 - Sel = string, **array string** (jadi poin-poin), atau objek `{ "isi": ..., "rowspan": n, "colspan": n }` untuk sel gabungan.
 - Sel yang hanya berisi `-` ditulis `"\\-"`, karena `-` di awal teks dibaca Typst sebagai poin daftar.
 - Tabel boleh pecah antar halaman. Teks setelah tabel tetap mengalir normal.

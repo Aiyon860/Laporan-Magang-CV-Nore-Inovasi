@@ -1,0 +1,12 @@
+{
+  "code": 200,
+  "message": "Success",
+  "data": {
+    "monthlyPoints": 85.5,
+    "idealToday": 100,
+    "todayPoints": 4,
+    "minimalDailyPoint": 5,
+    "remainingMonthTarget": 114.5,
+    "gap": 14.5
+  }
+}

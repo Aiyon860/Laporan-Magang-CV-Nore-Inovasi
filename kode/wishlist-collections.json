@@ -1,0 +1,8 @@
+{
+  "code": 200,
+  "message": "Success get wishlist collections",
+  "result": [
+    { "id": null, "name": "Semua Wishlist", "is_default": true, "items_count": 5 },
+    { "id": 2, "name": "Wishlist 1", "is_default": false, "items_count": 2 }
+  ]
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 908" width="860" height="908">
+<rect width="860" height="908" fill="#FFFFFF"/>
+<line x1="90" y1="58" x2="90" y2="898" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/><line x1="260" y1="58" x2="260" y2="898" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/><line x1="430" y1="58" x2="430" y2="898" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/><line x1="600" y1="58" x2="600" y2="898" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/><line x1="770" y1="58" x2="770" y2="898" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<rect x="20" y="14" width="140" height="44" fill="#000000"/><text x="90" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Staf</text><text x="90" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF">Marketing/Admin</text><rect x="190" y="14" width="140" height="44" fill="#000000"/><text x="260" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Halaman CRM</text><text x="260" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF">browser, modal</text><rect x="360" y="14" width="140" height="44" fill="#000000"/><text x="430" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Server</text><text x="430" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF">CrmController</text><rect x="530" y="14" width="140" height="44" fill="#000000"/><text x="600" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Database</text><text x="600" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF">MySQL</text><rect x="700" y="14" width="140" height="44" fill="#000000"/><text x="770" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">WhatsApp</text><text x="770" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF">wa.me</text>
+<line x1="90" y1="90" x2="251" y2="90" stroke="#000000" stroke-width="1.3"/>
+<polygon points="260,90 250,85.5 250,94.5" fill="#000000"/>
+<rect x="50.6" y="69" width="248.8" height="14" fill="#FFFFFF"/>
+<text x="175.0" y="80" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">1. buka /crm/leads, klik 'Hubungi WhatsApp'</text>
+<line x1="260" y1="134" x2="421" y2="134" stroke="#000000" stroke-width="1.3"/>
+<polygon points="430,134 420,129.5 420,138.5" fill="#000000"/>
+<rect x="279.4" y="113" width="131.2" height="14" fill="#FFFFFF"/>
+<text x="345.0" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">2. GET daftar template</text>
+<line x1="430" y1="178" x2="591" y2="178" stroke="#000000" stroke-width="1.3"/>
+<polygon points="600,178 590,173.5 590,182.5" fill="#000000"/>
+<rect x="407.4" y="157" width="215.2" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="168" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">3. SELECT m_wa_templates (status = 1)</text>
+<line x1="600" y1="222" x2="439" y2="222" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="430,222 440,217.5 440,226.5" fill="#000000"/>
+<rect x="443.8" y="201" width="142.4" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="212" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">4. daftar template aktif</text>
+<line x1="430" y1="266" x2="269" y2="266" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="260,266 270,261.5 270,270.5" fill="#000000"/>
+<rect x="293.4" y="245" width="103.2" height="14" fill="#FFFFFF"/>
+<text x="345.0" y="256" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">5. template aktif</text>
+<line x1="260" y1="310" x2="99" y2="310" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="90,310 100,305.5 100,314.5" fill="#000000"/>
+<rect x="95.4" y="289" width="159.2" height="14" fill="#FFFFFF"/>
+<text x="175.0" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">6. tampilkan modal template</text>
+<line x1="90" y1="354" x2="251" y2="354" stroke="#000000" stroke-width="1.3"/>
+<polygon points="260,354 250,349.5 250,358.5" fill="#000000"/>
+<rect x="70.2" y="333" width="209.6" height="14" fill="#FFFFFF"/>
+<text x="175.0" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">7. pilih template, edit pesan, kirim</text>
+<line x1="260" y1="398" x2="761" y2="398" stroke="#000000" stroke-width="1.3"/>
+<polygon points="770,398 760,393.5 760,402.5" fill="#000000"/>
+<rect x="382.2" y="377" width="265.6" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="388" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">8. buka wa.me/&lt;nomor&gt;?text=&lt;pesan&gt; di tab baru</text>
+<line x1="260" y1="442" x2="421" y2="442" stroke="#000000" stroke-width="1.3"/>
+<polygon points="430,442 420,437.5 420,446.5" fill="#000000"/>
+<rect x="254.2" y="421" width="181.6" height="14" fill="#FFFFFF"/>
+<text x="345.0" y="432" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">9. POST catat riwayat follow-up</text>
+<line x1="430" y1="486" x2="591" y2="486" stroke="#000000" stroke-width="1.3"/>
+<polygon points="600,486 590,481.5 590,490.5" fill="#000000"/>
+<rect x="379.4" y="465" width="271.2" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="476" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">10. cek kontak lead sama dalam 1 menit terakhir</text>
+<line x1="600" y1="530" x2="439" y2="530" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="430,530 440,525.5 440,534.5" fill="#000000"/>
+<rect x="452.2" y="509" width="125.6" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="520" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">11. hasil pemeriksaan</text>
+<rect x="330" y="554" width="520" height="190" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="330" y="554" width="40" height="16" fill="#000000"/><text x="350" y="566" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#FFFFFF" font-weight="bold">alt</text>
+<rect x="377" y="556" width="241.2" height="14" fill="#FFFFFF"/><text x="380" y="566" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">[belum ada kontak pada lead dalam 1 menit]</text>
+<line x1="430" y1="609" x2="591" y2="609" stroke="#000000" stroke-width="1.3"/>
+<polygon points="600,609 590,604.5 590,613.5" fill="#000000"/>
+<rect x="421.4" y="588" width="187.2" height="14" fill="#FFFFFF"/>
+<text x="515.0" y="599" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">12. INSERT t_crm_lead_follow_ups</text>
+<rect x="442" y="615" width="314.0" height="14" fill="#FFFFFF"/><text x="445" y="625" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">action = contacted, channel = whatsapp, phone, message,</text>
+<rect x="442" y="629" width="297.2" height="14" fill="#FFFFFF"/><text x="445" y="639" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">contacted_at = sekarang, next_reminder_at = +20 hari</text>
+<line x1="330" y1="659" x2="850" y2="659" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<rect x="377" y="663" width="106.8" height="14" fill="#FFFFFF"/><text x="380" y="673" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">[sudah ada kontak]</text>
+<polyline points="430,691 464,691 464,707 439,707" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="430,707 440,702.5 440,711.5" fill="#000000"/>
+<rect x="469" y="693" width="235.6" height="14" fill="#FFFFFF"/><text x="472" y="703" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">tidak membuat baris baru (cegah duplikat)</text>
+<line x1="430" y1="784" x2="269" y2="784" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="260,784 270,779.5 270,788.5" fill="#000000"/>
+<rect x="290.6" y="763" width="108.8" height="14" fill="#FFFFFF"/>
+<text x="345.0" y="774" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">13. respons sukses</text>
+<polyline points="260,820 294,820 294,836 269,836" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="260,836 270,831.5 270,840.5" fill="#000000"/>
+<rect x="299" y="822" width="179.6" height="14" fill="#FFFFFF"/><text x="302" y="832" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000">14. muat ulang daftar pengingat</text>
+<line x1="260" y1="878" x2="99" y2="878" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4"/>
+<polygon points="90,878 100,873.5 100,882.5" fill="#000000"/>
+<rect x="64.6" y="857" width="220.8" height="14" fill="#FFFFFF"/>
+<text x="175.0" y="868" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000">15. tampilkan daftar pengingat terbaru</text>
+</svg>

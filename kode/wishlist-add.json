@@ -1,0 +1,9 @@
+// Request
+{ "product_id": "645096618571", "collection_id": 2 }
+
+// Response
+{
+  "code": 200,
+  "message": "Success",
+  "result": { "wishlist_id": 7, "collection_id": 2, "collection_name": "Wishlist 1" }
+}

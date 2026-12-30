@@ -40,7 +40,7 @@
 // treet butuh list.item langsung di dalam urutan konten, bukan list() bersarang
 #let simpul(d) = d.pairs().map(((k, v)) => list.item((raw(k), ..if type(v) == dictionary { ([ ], ..simpul(v)) }).join()))
 #let figure_pohon(p) = [#figure(
-  align(center, box(align(left, text(size: 0.9em, par(first-line-indent: 0pt, tree-list(marker-font: "JetBrains Mono NL", [#simpul(p.pohon).join([ ]) ])))))),
+  align(center, box(align(left, text(size: 0.9em, par(first-line-indent: 0pt, tree-list(marker-font: "JetBrains Mono NL", simpul(p.pohon).fold([ ], (acc, x) => acc + x))))))),
   kind: image,
   supplement: [Gambar],
   caption: teks(p.caption),
@@ -90,24 +90,31 @@
   )
 } else { isi_sel(c) }
 
-// t: {caption, kolom: [..], lebar?: [..], baris: [[sel, ..], ..]}
-#let figure_tabel(t) = figure(
+// t: {caption, kolom: [..], lebar?: [..], baris: [[sel, ..], ..], label?, rata?: "kiri"}
+#let rata_kiri = (x, y) => if y == 0 { center + horizon } else { left + top }
+#let figure_tabel(t) = [#show raw: set text(size: 0.85em)
+  #figure(
   table(
+    ..if t.at("rata", default: none) == "kiri" { (align: rata_kiri) },
     columns: t.at("lebar", default: t.kolom.map(_ => 1)).map(w => w * 1fr),
     table.header(..t.kolom.map(k => strong(teks(k)))),
     ..t.baris.map(r => r.map(sel)).flatten(),
   ),
   kind: table,
   caption: teks(t.caption),
-)
+)#if "label" in t { label(t.label) }]
 
 // Daftar bernomor dari array string
 #let daftar_nomor(items, indent: 1.5em) = pad(left: indent, enum(..items.map(teks)))
 
-// Satu elemen isi: string = paragraf, objek = daftar / paragraf tanpa indentasi / gambar / tabel / lampiran
+// Satu elemen isi: string = paragraf, objek = daftar / poin / paragraf tanpa indentasi / gambar / tabel / lampiran
 #let blok(x) = {
-  if type(x) == str { par(teks(x)) }
+  if type(x) == str {
+    // Paragraf pengantar yang diakhiri ":" ditahan bersama elemen sesudahnya
+    if x.ends-with(":") or x.ends-with(":*") { block(sticky: true, par(teks(x))) } else { par(teks(x)) }
+  }
   else if "daftar" in x { daftar_nomor(x.daftar) }
+  else if "poin" in x { pad(left: 1.5em, list(..x.poin.map(teks))) }
   else if "tanpa_indent" in x { par(first-line-indent: 0pt, teks(x.tanpa_indent)) }
   else if "tabel" in x { figure_tabel(x.tabel) }
   else if "gambar" in x { figure_gambar(x) }
@@ -118,37 +125,48 @@
 }
 
 // ---------- Isi bab
+// Susun elemen secara vertikal dengan jarak antar-elemen. Tidak memakai stack karena
+// elemen setinggi halaman (gambar) di dalam stack bisa meluber dan menimpa teks.
+#let susun(spasi, ..items) = for (i, x) in items.pos().enumerate() {
+  if i > 0 { v(spasi, weak: true) }
+  x
+}
+
 // Satu kelompok (judul + isinya) yang tidak boleh terpotong antar halaman
 #let grup(..isi) = block(breakable: false, stack(spacing: 1.6em, ..isi))
 
 // Isi satu bagian: paragraf, gambar, tabel, dan lampiran dari JSON, lalu daftar opsional.
-// Judul + elemen pertama (atau semua elemen sampai tabel/kode pertama) jadi satu grup; sisanya mengalir.
+// Judul + elemen pertama jadi satu grup yang tidak terpotong; sisanya mengalir.
 // b: {judul, isi?: (string | {gambar} | {tabel} | {lampiran}), daftar?}
 #let kelompok(level, b) = {
-  let konten = b.at("isi", default: if "daftar" in b { () } else { (none,) })
+  let konten = b.at("isi", default: if "daftar" in b or "subbab" in b { () } else { (none,) })
   let item = konten.map(x => if x == none { par(lorem(30)) } else { blok(x) })
   if "daftar" in b { item.push(daftar_nomor(b.daftar)) }
 
   let judul = heading(level: level, teks(b.judul))
-  let i_tabel = konten.position(x => type(x) == dictionary and ("tabel" in x or "kode" in x))
-  // Judul hanya ditahan bersama elemen pertama (atau semua elemen sebelum tabel/kode pertama); sisanya mengalir
-  let i_pisah = if i_tabel == none { calc.min(1, item.len()) } else { i_tabel }
-  stack(spacing: 1.6em, grup(judul, ..item.slice(0, i_pisah)), ..item.slice(i_pisah))
+  // Judul ditahan bersama elemen pertama; sisanya mengalir agar subbab panjang bisa pecah halaman
+  let i_pisah = calc.min(1, item.len())
+  susun(1.6em, grup(judul, ..item.slice(0, i_pisah)), ..item.slice(i_pisah))
 }
 
-// Subbab level 2 beserta subbab level 3-nya. b: {judul, isi?, daftar?, subbab?}
-#let bagian(b) = stack(
-  spacing: 1.6em,
-  kelompok(2, b),
-  ..b.at("subbab", default: ()).map(s => kelompok(3, s)),
+// Subbab level 3 beserta subbab level 4-nya
+#let subbab(s) = susun(
+  1.6em,
+  kelompok(3, s),
+  ..s.at("subbab", default: ()).map(x => kelompok(4, x)),
 )
 
-#let bab(b) = stack(
-  dir: ttb,
-  spacing: 2.4em,
+// Subbab level 2 beserta subbab level 3-nya. b: {judul, isi?, daftar?, subbab?}
+#let bagian(b) = susun(
+  1.6em,
+  kelompok(2, b),
+  ..b.at("subbab", default: ()).map(subbab),
+)
 
+#let bab(b) = susun(
+  2.4em,
   heading(upper(b.judul)),
-  stack(spacing: 2.4em, ..b.bagian.map(bagian)),
+  susun(2.4em, ..b.bagian.map(bagian)),
 )
 
 // ---------- Halaman depan
@@ -160,7 +178,7 @@
 #let orang_ttd(o) = penandatangan(o.nama, keterangan: if "nip" in o { "NIP. " + o.nip })
 
 // mengetahui / menyetujui: (label: [..], orang: (nama:, nip?:))
-#let halaman_pengesahan(judul, mengetahui, menyetujui) = stack(
+#let halaman_pengesahan(judul, mengetahui, menyetujui, tanggal: none) = stack(
   dir: ttb,
   spacing: 2.4em,
 
@@ -186,7 +204,7 @@
     column-gutter: 3em,
     rows: (auto, 7%, auto, 6%, auto, 8%, auto),
 
-    [],[#laporan.kota, #laporan.tanggal_pengesahan \ Penyusun],
+    [],[#laporan.kota,#if tanggal != none [ #tanggal] \ Penyusun],
     [],[],
     [],[#penandatangan(laporan.nama, keterangan: "NIM " + laporan.nim)],
     [],[],
