@@ -196,7 +196,7 @@
 #set heading(numbering: none)
 
 #heading(upper("daftar pustaka"))
-#v(3.6em)
+#v(2.4em)
 #show bibliography: set par(first-line-indent: 0pt, justify: false)
 #bibliography("Laporan_Magang.bib", title: none, style: "apa")
 #pagebreak()

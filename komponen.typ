@@ -146,7 +146,10 @@
   let judul = heading(level: level, teks(b.judul))
   // Judul ditahan bersama elemen pertama; sisanya mengalir agar subbab panjang bisa pecah halaman
   let i_pisah = calc.min(1, item.len())
-  susun(1.6em, grup(judul, ..item.slice(0, i_pisah)), ..item.slice(i_pisah))
+  // Judul tanpa isi sendiri (hanya subbab) ditahan bersama subbab pertama
+  if item.len() == 0 { block(sticky: true, judul) } else {
+    susun(1.6em, grup(judul, ..item.slice(0, i_pisah)), ..item.slice(i_pisah))
+  }
 }
 
 // Subbab level 3 beserta subbab level 4-nya

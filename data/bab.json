@@ -323,10 +323,7 @@
                 [
                   ["_Onboarding_"],
                   "\\-",
-                  {
-                    "isi": "3 Agustus 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "3 Agustus 2026", "rowspan": 1 }
                 ],
                 [
                   [
@@ -334,10 +331,7 @@
                     "Perbaikan bug master data uang"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "4 -- 7 Agustus 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "4 -- 7 Agustus 2026", "rowspan": 1 }
                 ],
                 [
                   [
@@ -346,10 +340,7 @@
                     "Setup Virtual Host pada Docker"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "10 -- 14 Agustus 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "10 -- 14 Agustus 2026", "rowspan": 1 }
                 ],
                 [
                   [
@@ -357,10 +348,7 @@
                     "Menambah fitur filter di menu data proyek dan kolom divisi & jabatan di tabel menu gaji karyawan"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "17 -- 21 Agustus 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "17 -- 21 Agustus 2026", "rowspan": 1 }
                 ],
                 [
                   [
@@ -368,10 +356,7 @@
                     "Menambah fitur HPP pada cost projek"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "24 -- 28 Agustus 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "24 -- 28 Agustus 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -382,10 +367,7 @@
                 [
                   ["Memperbaiki bug UI pada halaman Patchlist dan Leads"],
                   "OP Ticketing",
-                  {
-                    "isi": "31 Agustus --\\ 4 September 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "31 Agustus --\\ 4 September 2026", "rowspan": 2 }
                 ],
                 [["Penyesuaian Product List Best Seller Otomatis"], "Yuapp"],
                 [
@@ -395,10 +377,7 @@
                     "Memperbaiki bug logic pada halaman Supplier"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "7 -- 11 September 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "7 -- 11 September 2026", "rowspan": 2 }
                 ],
                 [["Memperbaiki bug UI halaman Edit Order"], "Yuapp"],
                 [
@@ -407,10 +386,7 @@
                     "Implementasi perubahan alur fitur pengajuan cuti karyawan"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "14 -- 18 September 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "14 -- 18 September 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -421,10 +397,7 @@
                 [
                   ["Implementasi perubahan alur fitur pengajuan cuti karyawan"],
                   "OP Ticketing",
-                  {
-                    "isi": "21 -- 25 September 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "21 -- 25 September 2026", "rowspan": 2 }
                 ],
                 [["Implementasi API fitur Wishlist"], "Yuapp"],
                 [
@@ -436,18 +409,12 @@
                     "Perbaikan UI tombol Skip yang tidak merespon di halaman Antrean NDA"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "28 September --\\ 2 Oktober 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "28 September --\\ 2 Oktober 2026", "rowspan": 1 }
                 ],
                 [
                   ["Penyesuaian behavior pada sidebar"],
                   "OP Ticketing",
-                  {
-                    "isi": "5 -- 9 Oktober 2026",
-                    "rowspan": 3
-                  }
+                  { "isi": "5 -- 9 Oktober 2026", "rowspan": 3 }
                 ],
                 [
                   [
@@ -468,10 +435,7 @@
                     "Penambahan Fitur Print Voucher Penerimaan pada modul Accounting"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "12 -- 16 Oktober 2026",
-                    "rowspan": 3
-                  }
+                  { "isi": "12 -- 16 Oktober 2026", "rowspan": 3 }
                 ],
                 [
                   [
@@ -484,10 +448,7 @@
                 [
                   ["Perbaikan Bug simpan harga untuk JNT Cargo di Edit Order"],
                   "Yuapp",
-                  {
-                    "isi": "19 -- 23 Oktober 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "19 -- 23 Oktober 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -499,10 +460,7 @@
                 [
                   ["Penyesuaian fitur Presensi untuk karyawan WFH"],
                   "OP Ticketing",
-                  {
-                    "isi": "26 -- 30 Oktober 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "26 -- 30 Oktober 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -517,10 +475,7 @@
                     "Penambahan konfirmasi modal di fitur duplikat card/task"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "2 -- 6 November 2026",
-                    "rowspan": 3
-                  }
+                  { "isi": "2 -- 6 November 2026", "rowspan": 3 }
                 ],
                 [
                   [
@@ -539,10 +494,7 @@
                 [
                   ["Penambahan fitur Grafik Leads"],
                   "OP Ticketing",
-                  {
-                    "isi": "9 -- 13 November 2026",
-                    "rowspan": 3
-                  }
+                  { "isi": "9 -- 13 November 2026", "rowspan": 3 }
                 ],
                 [
                   [
@@ -565,10 +517,7 @@
                     "Implementasi fitur statistik proyek aktif per kategori layanan dari masing-masing unit bisnis"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "16 -- 20 November 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "16 -- 20 November 2026", "rowspan": 1 }
                 ],
                 [
                   [
@@ -577,10 +526,7 @@
                     "Penambahan Jenis Tagihan Langganan dan Reimburse"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "23 -- 27 November 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "23 -- 27 November 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -594,10 +540,7 @@
                     "Penyesuaian perhitungan Target Ideal s/d Hari & Status Hari Ini di Dashboard Web & PWA"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "30 November --\\ 4 Desember 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "30 November --\\ 4 Desember 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -612,10 +555,7 @@
                     "Implementasi tampilan kanban board konten plan untuk divisi NDA pada Sistem Operasional CV Nore Inovasi"
                   ],
                   "OP Ticketing",
-                  {
-                    "isi": "7 -- 11 Desember 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "7 -- 11 Desember 2026", "rowspan": 2 }
                 ],
                 [
                   [
@@ -630,36 +570,24 @@
                     "Pengamanan beberapa endpoint API ke guard auth"
                   ],
                   "Olimpiadeku",
-                  {
-                    "isi": "14 -- 18 Desember 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "14 -- 18 Desember 2026", "rowspan": 1 }
                 ],
                 [
                   [],
                   "OP Ticketing",
-                  {
-                    "isi": "21 -- 24 Desember 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "21 -- 24 Desember 2026", "rowspan": 2 }
                 ],
                 [[], "Yuapp"],
                 [
                   [],
                   "OP Ticketing",
-                  {
-                    "isi": "28 -- 30 Desember 2026",
-                    "rowspan": 2
-                  }
+                  { "isi": "28 -- 30 Desember 2026", "rowspan": 2 }
                 ],
                 [[], "Yuapp"],
                 [
                   ["_Offboarding_"],
                   "\\-",
-                  {
-                    "isi": "31 Desember 2026",
-                    "rowspan": 1
-                  }
+                  { "isi": "31 Desember 2026", "rowspan": 1 }
                 ]
               ]
             }
@@ -804,9 +732,7 @@
       {
         "judul": "Analisis Masalah",
         "subbab": [
-          {
-            "judul": "Gambaran Umum Tugas Magang"
-          },
+          { "judul": "Gambaran Umum Tugas Magang" },
           {
             "judul": "Perangkat Keras yang Digunakan",
             "isi": [
@@ -1819,31 +1745,19 @@
                       "attachment/": {
                         "banners/": {
                           "2026/": {
-                            "12/": {
-                              "22/": {
-                                "banner_1.jpg": null
-                              }
-                            }
+                            "12/": { "22/": { "banner_1.jpg": null } }
                           }
                         },
                         "receipt_images/": {
                           "2026/": {
                             "12/": {
-                              "22/": {
-                                "resi_001.jpg": null
-                              },
-                              "23/": {
-                                "resi_002.jpg": null
-                              }
+                              "22/": { "resi_001.jpg": null },
+                              "23/": { "resi_002.jpg": null }
                             }
                           }
                         },
-                        "receipt_shipper/": {
-                          "2026/12/22/": null
-                        },
-                        "user_image/": {
-                          "2026/12/22/": null
-                        },
+                        "receipt_shipper/": { "2026/12/22/": null },
+                        "user_image/": { "2026/12/22/": null },
                         "carton_image/": null,
                         "pengeluaran_driver_image/": null,
                         "...": null
@@ -1856,34 +1770,20 @@
                     "pohon": {
                       "attachment/": {
                         "events/": {
-                          "poster/": {
-                            "2026/12/15/": null
-                          },
-                          "juknis/": {
-                            "2026/12/15/": null
-                          },
+                          "poster/": { "2026/12/15/": null },
+                          "juknis/": { "2026/12/15/": null },
                           "silabus/": null,
                           "twibbon/": null,
                           "piagam/": null,
                           "sertifikat/": null
                         },
-                        "bidang_studi/": {
-                          "2026/12/15/": null
-                        },
-                        "produk_sellings/": {
-                          "2026/12/15/": null
-                        },
-                        "popup/": {
-                          "2026/12/15/": null
-                        },
-                        "file_soal/": {
-                          "2026/12/15/": null
-                        }
+                        "bidang_studi/": { "2026/12/15/": null },
+                        "produk_sellings/": { "2026/12/15/": null },
+                        "popup/": { "2026/12/15/": null },
+                        "file_soal/": { "2026/12/15/": null }
                       },
                       "uploads/": {
-                        "foto_peserta/": {
-                          "2026/12/15/": null
-                        },
+                        "foto_peserta/": { "2026/12/15/": null },
                         "excel/import/": {
                           "peserta/2026/12/15/": null,
                           "daftar_event/2026/12/15/": null
@@ -1941,10 +1841,7 @@
                       "lebar": [1.2, 1.5, 3.5],
                       "baris": [
                         [
-                          {
-                            "isi": "`evatrack`",
-                            "rowspan": 4
-                          },
+                          { "isi": "`evatrack`", "rowspan": 4 },
                           "`members:read`",
                           "`evatrackmembers`, `cartevatrackmembers`, `jtgetmemberevatrackbycoload`"
                         ],
@@ -1952,10 +1849,7 @@
                         ["`resi:read`", "`getresievatrackvb`"],
                         ["`coload:read`", "`ambiltokenevacoloadvb`"],
                         [
-                          {
-                            "isi": "`orderimport`",
-                            "rowspan": 2
-                          },
+                          { "isi": "`orderimport`", "rowspan": 2 },
                           "`jastip:notify`",
                           "`notifjastip`"
                         ],
@@ -1979,33 +1873,18 @@
       {
         "judul": "Kesimpulan",
         "isi": [
+          "Berdasarkan kegiatan magang selama 5 bulan (3 Agustus 2026 sampai 31 Desember 2026) di CV Nore Inovasi, penulis menarik kesimpulan berikut. Kesimpulan disusun menjawab rumusan masalah dan tujuan pada Bab 1.",
           {
-            "pohon": {
-              "attachment/": {
-                "banners/": {
-                  "2026/12/22/": {
-                    "banner_1.jpg": null
-                  }
-                },
-                "receipt_images/": {
-                  "2026/12/": {
-                    "22/": {
-                      "resi_001.jpg": null
-                    },
-                    "23/": {
-                      "resi_002.jpg": null
-                    }
-                  }
-                },
-                "carton_image/": null,
-                "...": null
-              }
-            },
-            "caption": "Struktur direktori attachment"
-          },
-          {
-            "kode": "delivery-order.json",
-            "caption": "Respons API detail delivery order"
+            "daftar": [
+              "*Pengembangan fitur pada OP Ticketing.* Penulis berhasil membuat halaman statistik proyek aktif per kategori layanan yang dilengkapi filter unit bisnis, status proyek, dan legenda interaktif. Alur pengajuan cuti diubah sehingga cuti tambahan memakai banyak master, cuti tahunan dapat memakai jatah tahun depan (khusus HRD, _superadmin_, dan direksi), dan jatah cuti tahunan di-_reset_ otomatis. Penulis juga menyediakan API ringkasan poin (target, capaian, dan selisih) yang melayani PWA karyawan.",
+              "*Pengembangan fitur pada Yuapp.* Penulis membangun modul CRM untuk mengelola calon pelanggan, kompresi otomatis foto dan video klaim, dan API _wishlist_. Foto dikompresi langsung saat klaim dikirim, sedangkan video diproses oleh _worker_ melalui antrean (_queue_), sehingga pelanggan dapat segera menerima respons tanpa menunggu kompresi selesai dan ukuran _file_ yang tersimpan menjadi lebih kecil.",
+              "*Pengembangan fitur pada MMB.* Kategori barang _Other_ dengan pelacakan stok berbasis kuantitas berhasil ditambahkan di samping kategori Compressor dan Fragrance yang dilacak per unit. Struktur respons API dibuat seragam untuk ketiga kategori, sehingga alur kategori yang sudah ada tidak berubah dan aplikasi mobile tidak memerlukan penanganan khusus.",
+              "*Penataan penyimpanan _file_ dan keamanan API pada Olimpiadeku dan Wenxin.* Penyimpanan _file_ ditata menjadi struktur `folder/Y/m/d` melalui _helper_ bersama, sehingga jumlah _file_ pada setiap folder tetap sedikit dan _backup_ dapat dilakukan bertahap per tanggal. Keamanan _endpoint_ API ditingkatkan dengan membagi akses menjadi publik, pengguna aplikasi (_bearer token_), dan antar-_service_ (`X-Api-Key` dengan _scope_), sehingga identitas pengguna tidak lagi diambil dari parameter yang dikirim klien.",
+              "*Penerapan ilmu perkuliahan.* Pemrograman web berbasis _framework_ Laravel, perancangan _database_ MySQL, pembuatan API, dan interoperabilitas antara aplikasi web, aplikasi mobile, dan sistem lain dapat diterapkan langsung pada sistem yang sedang berjalan. Selain itu, penulis terbiasa memakai Git dan Postman dalam pekerjaan sehari-hari.",
+              "*Sistem perlu dirawat setelah jadi.* Membangun sistem tidak berhenti pada produk jadi (_Minimum Viable Product_/MVP). Sistem tetap membutuhkan _maintenance_ berupa fitur baru, penyesuaian fitur, perbaikan _bug_, _backup_ data, peningkatan keamanan seperti migrasi versi PHP dan pengamanan _endpoint_ API, serta optimasi performa agar aplikasi tetap cepat walaupun data terus bertambah.",
+              "*Alur kerja dan keterampilan non-teknis.* Penulis memahami alur kerja nyata di industri, mulai dari menerima kebutuhan, mengerjakan, hingga menyerahkan hasil kepada pengguna. Komunikasi dengan pengguna terbukti penting agar fitur dan tampilan (UI/UX) sesuai kebutuhan. Penulis juga belajar teliti dan bertanggung jawab: setiap kode yang diserahkan harus diperiksa kembali dan dapat dipertanggungjawabkan oleh penulis.",
+              "*Manfaat kegiatan.* Magang ini memberi pengalaman kerja nyata sebagai bekal memasuki dunia kerja, mempererat hubungan antara Politeknik Negeri Semarang dan CV Nore Inovasi, serta memenuhi syarat penyusunan Tugas Akhir (TA) melalui penyusunan laporan ini."
+            ]
           }
         ]
       },
@@ -2013,13 +1892,30 @@
         "judul": "Saran",
         "subbab": [
           {
-            "judul": "Bagi Mahasiswa (Adik Tingkat)"
+            "judul": "Bagi CV Nore Inovasi",
+            "daftar": [
+              "Menambah dokumentasi teknis tiap proyek, misalnya ERD dan catatan alur fitur, agar mahasiswa magang dan karyawan baru lebih cepat memahami sistem yang sudah berjalan.",
+              "Menyiapkan jadwal _backup_ data dan _file_ yang rutin serta diuji pemulihannya (_restore_) pada seluruh proyek, termasuk memakai struktur penyimpanan `folder/Y/m/d` pada proyek lain, agar data dapat dipulihkan dengan cepat bila terjadi gangguan pada server atau penyedia layanan.",
+              "Memeriksa secara berkala versi PHP, versi _framework_, dan akses _endpoint_ API pada seluruh proyek, supaya celah keamanan dapat ditutup sebelum menjadi masalah."
+            ]
           },
           {
-            "judul": "Bagi Program Studi ({kampus})"
+            "judul": "Bagi Politeknik Negeri Semarang",
+            "daftar": [
+              "Memperkuat materi kuliah yang dipakai di industri, yaitu Laravel (termasuk antrean dan _scheduler_), perancangan _database_ untuk sistem yang terus berkembang, keamanan API, Git, dan pengujian API dengan Postman.",
+              "Menambahkan pengenalan _maintenance_ sistem dan alur kerja industri (_review_ kode, pengelolaan rilis, dan komunikasi dengan pengguna) pada mata kuliah atau kegiatan praktik.",
+              "Tetap menjalin kerja sama dengan CV Nore Inovasi dan mitra industri lain, serta menjadikan laporan magang sebagai masukan evaluasi kurikulum."
+            ]
           },
           {
-            "judul": "Bagi Mahasiswa ({tempat_magang})"
+            "judul": "Bagi Mahasiswa (Adik Tingkat)",
+            "daftar": [
+              "Mempelajari Laravel, MySQL, REST API, dan Git hingga tingkat menengah (_intermediate_) sebelum magang dimulai, misalnya relasi antar tabel, antrean (_queue_), autentikasi API, dan alur kerja Git dengan banyak _branch_, sehingga dapat langsung mengerjakan fitur nyata sejak awal magang.",
+              "Membaca kode dan alur sistem yang sudah ada sebelum mengubahnya, dan tidak ragu bertanya kepada pembimbing lapangan atau anggota tim.",
+              "Memeriksa dampak perubahan pada fitur lama (misalnya data lama atau _file_ lama), dan menguji dengan data yang mendekati kondisi nyata sebelum menyerahkan hasil.",
+              "Mengonfirmasi kebutuhan dan tampilan fitur kepada pengguna sejak awal, agar tidak terjadi pengerjaan ulang.",
+              "Mencatat pekerjaan harian sejak hari pertama agar penyusunan laporan lebih mudah."
+            ]
           }
         ]
       }
