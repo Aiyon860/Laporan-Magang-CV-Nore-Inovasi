@@ -249,7 +249,7 @@
       {
         "judul": "Lokasi Perusahaan",
         "isi": [
-          "CV Nore Inovasi berkantor di Jl. Wologito Tengah I No. 1, RT 07/RW 06, Kembangarum, Kecamatan Semarang Barat, Kota Semarang, Jawa Tengah 50183. Jam kerja kantor adalah Senin sampai Jumat, pukul 09.00 hingga 17.00 WIB. Lokasi kantor ditunjukkan pada @gbr-peta dan tampak depan kantor pada @gbr-fasad.",
+          "CV Nore Inovasi berkantor di Jl. Wologito Tengah I No. 1, RT 07/RW 06, Kembangarum, Kecamatan Semarang Barat, Kota Semarang, Jawa Tengah 50183. Jam kerja kantor adalah Senin sampai Jumat, pukul 09.00 hingga 17.00 WIB. Lokasi kantor ditunjukkan pada @gbr-peta dan gedung kantor pada @gbr-gedung.",
           {
             "gambar": "Lokasi_Gmaps_Nore.png",
             "caption": "Peta Lokasi Kantor CV Nore Inovasi",
@@ -257,10 +257,10 @@
             "label": "gbr-peta"
           },
           {
-            "gambar": "Fasad_Nore.jpeg",
-            "caption": "Fasad Kantor CV Nore Inovasi",
+            "gambar": "Gedung_Nore.jpeg",
+            "caption": "Gedung Kantor CV Nore Inovasi",
             "lebar": 100,
-            "label": "gbr-fasad"
+            "label": "gbr-gedung"
           }
         ]
       }
@@ -308,361 +308,6 @@
               "rata": "kiri",
               "label": "tbl-ringkasan-proyek"
             }
-          },
-          "Jadwal kegiatan magang selama lima bulan disajikan pada tabel berikut.",
-          {
-            "tabel": {
-              "caption": "Tabel Jadwal Magang",
-              "kolom": [
-                "Aktivitas / Task",
-                "Proyek",
-                "Rentang Tanggal Pengerjaan"
-              ],
-              "lebar": [1, 0.75, 0.75],
-              "baris": [
-                [
-                  ["_Onboarding_"],
-                  "\\-",
-                  {
-                    "isi": "3 Agustus 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [
-                    "Adaptasi codebase Laravel nya",
-                    "Perbaikan bug master data uang"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "4 -- 7 Agustus 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [
-                    "Pembuatan API untuk dashboard PWA",
-                    "Perbaikan bug perhitungan poin karyawan, statistik performa Developer, rekap presensi, mekanisme sorting pada halaman DEV Patchlist",
-                    "Setup Virtual Host pada Docker"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "10 -- 14 Agustus 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [
-                    "Perbaikan bug pada fitur Pengajuan Izin, Tambah Proyek (jumlah task negatif), Jadwal Meeting (bentrok), Statistik Penalty bug",
-                    "Menambah fitur filter di menu data proyek dan kolom divisi & jabatan di tabel menu gaji karyawan"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "17 -- 21 Agustus 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [
-                    "Memperbaiki bug UI di halaman statistik marketing dan error supplier duplikat",
-                    "Menambah fitur HPP pada cost projek"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "24 -- 28 Agustus 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Melakukan penyesuaian data master kategori dari Main Categories dan Sub Categories menjadi Main Categories, Sub Categories, dan Categories"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  ["Memperbaiki bug UI pada halaman Patchlist dan Leads"],
-                  "OP Ticketing",
-                  {
-                    "isi": "31 Agustus --\\ 4 September 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [["Penyesuaian Product List Best Seller Otomatis"], "Yuapp"],
-                [
-                  [
-                    "Memperbaiki bug UI pada halaman Gantt Chart",
-                    "Redesign Grafik pada halaman Statistik Proyek",
-                    "Memperbaiki bug logic pada halaman Supplier"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "7 -- 11 September 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [["Memperbaiki bug UI halaman Edit Order"], "Yuapp"],
-                [
-                  [
-                    "Memperbaiki bug UI pada halaman Patchlist dan Sidebar",
-                    "Implementasi perubahan alur fitur pengajuan cuti karyawan"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "14 -- 18 September 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Memperbaiki bug pada penyesuaian Product List Best Seller Otomatis"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  ["Implementasi perubahan alur fitur pengajuan cuti karyawan"],
-                  "OP Ticketing",
-                  {
-                    "isi": "21 -- 25 September 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [["Implementasi API fitur Wishlist"], "Yuapp"],
-                [
-                  [
-                    "Penyesuaian tabel kontak (menambah kolom informasi operasional yang menghubungi)",
-                    "Penyesuaian search bar pada halaman last kontak (agar bisa search langsung tanpa klik filter)",
-                    "Penyesuaian judul menu pada halaman keuangan bagian penerimaan",
-                    "Menambah Pilihan Proyek Aktif pada Transaksi Kas & Bank",
-                    "Perbaikan UI tombol Skip yang tidak merespon di halaman Antrean NDA"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "28 September --\\ 2 Oktober 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  ["Penyesuaian behavior pada sidebar"],
-                  "OP Ticketing",
-                  {
-                    "isi": "5 -- 9 Oktober 2026",
-                    "rowspan": 3
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian API Delete Wishlist",
-                    "Implementasi fitur scheduler (Cron Job) untuk menghapus data notifikasi lebih dari 3 bulan",
-                    "Implementasi fitur CRM"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Masterclass (presentasi mandiri dengan topik bebas) dengan tema pembahasan RAG (Retrieval-Augmented Generation)"
-                  ],
-                  "Marterclass RAG"
-                ],
-                [
-                  [
-                    "Penambahan Fitur Print Voucher Penerimaan pada modul Accounting"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "12 -- 16 Oktober 2026",
-                    "rowspan": 3
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian integrasi modul CRM di bagian reminder follow up",
-                    "Implementasi fitur auto-compress file video dan foto di pengajuan klaim"
-                  ],
-                  "Yuapp"
-                ],
-                [["Technical Meeting fitur kategori Other"], "MMB"],
-                [
-                  ["Perbaikan Bug simpan harga untuk JNT Cargo di Edit Order"],
-                  "Yuapp",
-                  {
-                    "isi": "19 -- 23 Oktober 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian Support Kategori Other di PO Customer & PO Supplier",
-                    "Penambahan Kategori Other pada Master Data Item Types"
-                  ],
-                  "MMB"
-                ],
-                [
-                  ["Penyesuaian fitur Presensi untuk karyawan WFH"],
-                  "OP Ticketing",
-                  {
-                    "isi": "26 -- 30 Oktober 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Perbaikan Bug Tombol Update Tidak Berfungsi di Edit Order",
-                    "Implementasi Report statistik grafik"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Penambahan Menu Kategori Layanan Client Aktif",
-                    "Penambahan konfirmasi modal di fitur duplikat card/task"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "2 -- 6 November 2026",
-                    "rowspan": 3
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian grafik revenue",
-                    "Optimisasi fitur upload gambar compress dengan background/queue",
-                    "Research scheduler queue di Windows OS"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
-                  ],
-                  "MMB"
-                ],
-                [
-                  ["Penambahan fitur Grafik Leads"],
-                  "OP Ticketing",
-                  {
-                    "isi": "9 -- 13 November 2026",
-                    "rowspan": 3
-                  }
-                ],
-                [
-                  [
-                    "Implementasi command Laravel untuk convert format video mov ke mp4",
-                    "Penyesuaian fitur compress upload video klaim auto-convert semua video jadi mp4",
-                    "Penyesuaian modul CRM",
-                    "Optimisasi fitur upload gambar compress dengan background/queue",
-                    "Research scheduler queue di Windows OS"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Perbaikan endpoint API GET /lists dan GET /list/{id} di implementasi kategori Other"
-                  ],
-                  "MMB"
-                ],
-                [
-                  [
-                    "Implementasi fitur statistik proyek aktif per kategori layanan dari masing-masing unit bisnis"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "16 -- 20 November 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [
-                    "Penambahan Pop-up Detail Proyek Aktif dan Filter Status Proyek di halaman Statistik Kategori Layanan",
-                    "Penyesuaian Perhitungan Poin di halaman Project Statistics (Operasional dan NDA) Berdasarkan Status Karyawan",
-                    "Penambahan Jenis Tagihan Langganan dan Reimburse"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "23 -- 27 November 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian modul CRM di bagian follow up dan perbaikan bug statistik lunas dan total belanja",
-                    "Penyesuaian grafik New Register Customer di Dashboard"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Penyesuaian perhitungan Target Ideal s/d Hari & Status Hari Ini di Dashboard Web & PWA"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "30 November --\\ 4 Desember 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Penyesuaian filtering data customer pada CRM berdasarkan Marketing",
-                    "Penyesuaian data grafik New Register Customer"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Implementasi fitur Penilaian Karyawan untuk divisi HR",
-                    "Implementasi tampilan kanban board konten plan untuk divisi NDA pada Sistem Operasional CV Nore Inovasi"
-                  ],
-                  "OP Ticketing",
-                  {
-                    "isi": "7 -- 11 Desember 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [
-                  [
-                    "Pembuatan seeder order untuk pengecekan sinkronisasi resi dari SiCepat"
-                  ],
-                  "Yuapp"
-                ],
-                [
-                  [
-                    "Adaptasi isi web admin",
-                    "Penyesuaian path penyimpanan file menjadi `{folder}/y/m/d`",
-                    "Pengamanan beberapa endpoint API ke guard auth"
-                  ],
-                  "Olimpiadeku",
-                  {
-                    "isi": "14 -- 18 Desember 2026",
-                    "rowspan": 1
-                  }
-                ],
-                [
-                  [],
-                  "OP Ticketing",
-                  {
-                    "isi": "21 -- 24 Desember 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [[], "Yuapp"],
-                [
-                  [],
-                  "OP Ticketing",
-                  {
-                    "isi": "28 -- 30 Desember 2026",
-                    "rowspan": 2
-                  }
-                ],
-                [[], "Yuapp"],
-                [
-                  ["_Offboarding_"],
-                  "\\-",
-                  {
-                    "isi": "31 Desember 2026",
-                    "rowspan": 1
-                  }
-                ]
-              ]
-            }
           }
         ]
       },
@@ -675,182 +320,98 @@
           {
             "judul": "PHP",
             "isi": [
-              "PHP (_PHP: Hypertext Preprocessor_) adalah bahasa skrip serbaguna berlisensi sumber terbuka yang sangat sesuai untuk pengembangan web dan dapat disisipkan di dalam HTML @php-manual. Kode PHP dieksekusi di sisi server, sehingga yang dikirim ke klien adalah keluaran berupa HTML, sedangkan kode sumbernya tidak terlihat oleh pengguna @php-manual. Pada berkas PHP, kode diapit oleh penanda `<?php` dan `?>` untuk berpindah ke \"mode PHP\" @php-manual. Logo PHP ditunjukkan pada @gbr-php.",
-              {
-                "gambar": "Logo_PHP.png",
-                "caption": "Logo PHP",
-                "lebar": 25,
-                "label": "gbr-php"
-              },
+              "PHP (_PHP: Hypertext Preprocessor_) adalah bahasa skrip serbaguna berlisensi sumber terbuka yang sangat sesuai untuk pengembangan web dan dapat disisipkan di dalam HTML @php-manual. Kode PHP dieksekusi di sisi server, sehingga yang dikirim ke klien adalah keluaran berupa HTML, sedangkan kode sumbernya tidak terlihat oleh pengguna @php-manual. Pada berkas PHP, kode diapit oleh penanda `<?php` dan `?>` untuk berpindah ke \"mode PHP\" @php-manual.",
               "Pada pelaksanaan magang, PHP merupakan bahasa pemrograman utama untuk pengembangan sisi _backend_, karena Laravel, kerangka kerja yang digunakan pada sistem internal perusahaan, dibangun di atas PHP."
             ]
           },
           {
             "judul": "Laravel",
             "isi": [
-              "Laravel adalah kerangka kerja (_framework_) PHP untuk membangun aplikasi web modern yang telah digunakan di lingkungan produksi sejak 2011 @laravel-docs. Struktur direktori bawaannya memisahkan komponen aplikasi: model berada di `app/Models` (setiap tabel basis data memiliki model yang bersesuaian), tampilan berada di `resources`, serta pengendali (_controller_), _middleware_, dan _form request_ berada di `app/Http` @laravel-structure. Kerangka kerja ini hampir tidak membatasi lokasi suatu kelas, sehingga struktur bawaan bersifat sebagai titik awal yang dapat disesuaikan @laravel-structure. Logo Laravel ditunjukkan pada @gbr-laravel.",
-              {
-                "gambar": "Logo_Laravel.png",
-                "caption": "Logo Laravel",
-                "lebar": 40,
-                "label": "gbr-laravel"
-              },
+              "Laravel adalah kerangka kerja (_framework_) PHP untuk membangun aplikasi web modern yang telah digunakan di lingkungan produksi sejak 2011 @laravel-docs. Struktur direktori bawaannya memisahkan komponen aplikasi: model berada di `app/Models` (setiap tabel basis data memiliki model yang bersesuaian), tampilan berada di `resources`, serta pengendali (_controller_), _middleware_, dan _form request_ berada di `app/Http` @laravel-structure. Kerangka kerja ini hampir tidak membatasi lokasi suatu kelas, sehingga struktur bawaan bersifat sebagai titik awal yang dapat disesuaikan @laravel-structure.",
               "Pada pelaksanaan magang, Laravel digunakan untuk mengembangkan dan memelihara fitur pada sistem internal perusahaan (misalnya modul pada sistem manajemen internal dan _ticketing_), meliputi _route_, _controller_, _model_ Eloquent, dan _view_."
             ]
           },
           {
             "judul": "MVC",
             "isi": [
-              "_Model-View-Controller_ (MVC) adalah pola arsitektur yang memisahkan aplikasi interaktif menjadi tiga bagian. Dalam rumusan klasiknya pada Smalltalk-80, _model_ menyimpan logika domain dan keadaan aplikasi serta melakukan pekerjaan inti tanpa perlu mengetahui _view_ maupun _controller_ yang terhubung dengannya; _view_ menangani seluruh aspek tampilan, mengambil data dari _model_, lalu menampilkannya; sedangkan _controller_ menangani masukan pengguna dari perangkat seperti papan ketik dan tetikus dan meneruskannya sebagai pesan ke _model_ @krasner-pope-1988. Pemisahan tanggung jawab ini menjadikan kode lebih terstruktur dan mudah dipelihara. Hubungan ketiga komponen tersebut diilustrasikan pada @gbr-mvc.",
-              {
-                "gambar": "Logo_MVC.png",
-                "caption": "Diagram pola arsitektur MVC",
-                "lebar": 80,
-                "label": "gbr-mvc"
-              },
+              "_Model-View-Controller_ (MVC) adalah pola arsitektur yang memisahkan aplikasi interaktif menjadi tiga bagian. Dalam rumusan klasiknya pada Smalltalk-80, _model_ menyimpan logika domain dan keadaan aplikasi serta melakukan pekerjaan inti tanpa perlu mengetahui _view_ maupun _controller_ yang terhubung dengannya; _view_ menangani seluruh aspek tampilan, mengambil data dari _model_, lalu menampilkannya; sedangkan _controller_ menangani masukan pengguna dari perangkat seperti papan ketik dan tetikus dan meneruskannya sebagai pesan ke _model_ @krasner-pope-1988. Pemisahan tanggung jawab ini menjadikan kode lebih terstruktur dan mudah dipelihara.",
               "Laravel menerapkan pemisahan serupa melalui struktur direktorinya, yaitu `app/Models`, `resources` (tampilan), dan `app/Http` (pengendali) @laravel-structure. Dalam pekerjaan magang, penulis menempatkan logika akses data pada _model_, logika alur permintaan pada _controller_, dan tampilan pada _view_."
             ]
           },
           {
             "judul": "Composer",
             "isi": [
-              "Composer adalah alat manajemen _dependency_ untuk PHP: pengembang mendeklarasikan pustaka yang dibutuhkan proyek, lalu Composer menentukan versi yang dapat dipasang (termasuk _dependency_ dari _dependency_), mengunduhnya, dan memperbaruinya dengan satu perintah @composer-docs. Composer bukan manajer paket sistem seperti Yum atau Apt, karena mengelola paket per proyek dan memasangnya ke direktori seperti `vendor` di dalam proyek, bukan secara global @composer-docs. Logo Composer ditunjukkan pada @gbr-composer.",
-              {
-                "gambar": "Logo_Composer.png",
-                "caption": "Logo Composer",
-                "lebar": 20,
-                "label": "gbr-composer"
-              },
+              "Composer adalah alat manajemen _dependency_ untuk PHP: pengembang mendeklarasikan pustaka yang dibutuhkan proyek, lalu Composer menentukan versi yang dapat dipasang (termasuk _dependency_ dari _dependency_), mengunduhnya, dan memperbaruinya dengan satu perintah @composer-docs. Composer bukan manajer paket sistem seperti Yum atau Apt, karena mengelola paket per proyek dan memasangnya ke direktori seperti `vendor` di dalam proyek, bukan secara global @composer-docs.",
               "Pada pekerjaan magang, Composer dipakai untuk memasang _dependency_ proyek Laravel dan pustaka tambahan (misalnya untuk ekspor Excel/PDF)."
             ]
           },
           {
             "judul": "MySQL",
             "isi": [
-              "MySQL adalah sistem manajemen basis data relasional (RDBMS) sumber terbuka. Basis data relasional menyimpan data pada tabel-tabel terpisah dengan aturan hubungan antarkolom seperti satu-ke-satu, satu-ke-banyak, unik, wajib, atau opsional @mysql-refman. Model relasional itu sendiri diperkenalkan oleh Codd @codd-1970. MySQL menggunakan SQL (_Structured Query Language_), bahasa standar yang paling umum untuk mengakses basis data, dan merupakan sistem klien/server yang terdiri dari server SQL _multithreaded_, program klien, pustaka, perangkat administrasi, dan berbagai API @mysql-refman. Logo MySQL ditunjukkan pada @gbr-mysql.",
-              {
-                "gambar": "Logo_MySQL.png",
-                "caption": "Logo MySQL",
-                "lebar": 25,
-                "label": "gbr-mysql"
-              },
+              "MySQL adalah sistem manajemen basis data relasional (RDBMS) sumber terbuka. Basis data relasional menyimpan data pada tabel-tabel terpisah dengan aturan hubungan antarkolom seperti satu-ke-satu, satu-ke-banyak, unik, wajib, atau opsional @mysql-refman. Model relasional itu sendiri diperkenalkan oleh Codd @codd-1970. MySQL menggunakan SQL (_Structured Query Language_), bahasa standar yang paling umum untuk mengakses basis data, dan merupakan sistem klien/server yang terdiri dari server SQL _multithreaded_, program klien, pustaka, perangkat administrasi, dan berbagai API @mysql-refman.",
               "Pada pelaksanaan magang, MySQL menyimpan data sistem seperti data karyawan, cuti, tiket, dan proyek, yang diakses dari Laravel melalui Eloquent dan _query builder_."
             ]
           },
           {
             "judul": "REST API",
             "isi": [
-              "_Representational State Transfer_ (REST) adalah gaya arsitektur yang dirumuskan Fielding dengan menambahkan beberapa batasan, yaitu _client-server_, _stateless_ (setiap permintaan memuat seluruh informasi yang diperlukan), _cache_, antarmuka seragam (_uniform interface_), sistem berlapis (_layered system_), dan _code-on-demand_ yang bersifat opsional @fielding-2000. API yang mengikuti prinsip ini lazim disebut REST API atau RESTful API. Pada praktiknya, REST API memakai semantik HTTP (metode seperti GET, POST, PUT, dan DELETE serta kode status) sebagaimana ditetapkan dalam spesifikasi _HTTP Semantics_ @rfc9110, dan umumnya mempertukarkan data dalam format JSON @rfc8259. Ilustrasi arsitekturnya ditunjukkan pada @gbr-rest-api.",
-              {
-                "gambar": "Logo_RESTAPI.png",
-                "caption": "Ilustrasi arsitektur REST API",
-                "lebar": 80,
-                "label": "gbr-rest-api"
-              },
+              "_Representational State Transfer_ (REST) adalah gaya arsitektur yang dirumuskan Fielding dengan menambahkan beberapa batasan, yaitu _client-server_, _stateless_ (setiap permintaan memuat seluruh informasi yang diperlukan), _cache_, antarmuka seragam (_uniform interface_), sistem berlapis (_layered system_), dan _code-on-demand_ yang bersifat opsional @fielding-2000. API yang mengikuti prinsip ini lazim disebut REST API atau RESTful API. Pada praktiknya, REST API memakai semantik HTTP (metode seperti GET, POST, PUT, dan DELETE serta kode status) sebagaimana ditetapkan dalam spesifikasi _HTTP Semantics_ @rfc9110, dan umumnya mempertukarkan data dalam format JSON @rfc8259.",
               "Pada pelaksanaan magang, fitur sistem dibangun dengan arsitektur RESTful API untuk pertukaran data antarplatform, termasuk integrasi layanan pihak ketiga seperti notifikasi."
             ]
           },
           {
             "judul": "HTML",
             "isi": [
-              "HTML (_HyperText Markup Language_) adalah bahasa _markup_ inti dari World Wide Web @whatwg-html. Spesifikasinya dipelihara sebagai _Living Standard_ oleh WHATWG, sehingga isinya terus diperbarui @whatwg-html. Penanda (_tag_) HTML yang bersarang membentuk struktur pohon dokumen yang dikenal sebagai DOM (_Document Object Model_). Logo HTML ditunjukkan pada @gbr-html.",
-              {
-                "gambar": "Logo_HTML.png",
-                "caption": "Logo HTML5",
-                "lebar": 15,
-                "label": "gbr-html"
-              },
+              "HTML (_HyperText Markup Language_) adalah bahasa _markup_ inti dari World Wide Web @whatwg-html. Spesifikasinya dipelihara sebagai _Living Standard_ oleh WHATWG, sehingga isinya terus diperbarui @whatwg-html. Penanda (_tag_) HTML yang bersarang membentuk struktur pohon dokumen yang dikenal sebagai DOM (_Document Object Model_).",
               "Pada pelaksanaan magang, HTML dipakai pada _view_ Blade untuk menyusun struktur halaman, tabel, dan formulir."
             ]
           },
           {
             "judul": "CSS",
             "isi": [
-              "_Cascading Style Sheets_ (CSS) adalah bahasa gaya yang mengatur tampilan elemen dokumen. Dalam model kotak (_box model_), setiap elemen dibentuk sebagai kotak dengan area konten, serta area _padding_, _border_, dan _margin_ opsional di sekelilingnya; ukuran tiap area ditentukan oleh properti masing-masing @w3c-css-box-3. Logo CSS ditunjukkan pada @gbr-css.",
-              {
-                "gambar": "Logo_CSS.png",
-                "caption": "Logo CSS3",
-                "lebar": 15,
-                "label": "gbr-css"
-              },
+              "_Cascading Style Sheets_ (CSS) adalah bahasa gaya yang mengatur tampilan elemen dokumen. Dalam model kotak (_box model_), setiap elemen dibentuk sebagai kotak dengan area konten, serta area _padding_, _border_, dan _margin_ opsional di sekelilingnya; ukuran tiap area ditentukan oleh properti masing-masing @w3c-css-box-3.",
               "Pada pelaksanaan magang, CSS dipakai untuk menyesuaikan tampilan halaman di luar gaya bawaan Bootstrap."
             ]
           },
           {
             "judul": "JavaScript",
             "isi": [
-              "JavaScript adalah bahasa pemrograman yang spesifikasi bakunya adalah ECMAScript (ECMA-262); spesifikasi ini berakar dari teknologi seperti JavaScript (Netscape) dan JScript (Microsoft) @ecma-262. Edisi ke-17 (ECMAScript 2026) terbit pada Juni 2026 @ecma-262. Logo JavaScript ditunjukkan pada @gbr-javascript.",
-              {
-                "gambar": "Logo_JS.png",
-                "caption": "Logo JavaScript",
-                "lebar": 15,
-                "label": "gbr-javascript"
-              },
+              "JavaScript adalah bahasa pemrograman yang spesifikasi bakunya adalah ECMAScript (ECMA-262); spesifikasi ini berakar dari teknologi seperti JavaScript (Netscape) dan JScript (Microsoft) @ecma-262. Edisi ke-17 (ECMAScript 2026) terbit pada Juni 2026 @ecma-262.",
               "Pada pelaksanaan magang, JavaScript dipakai di sisi klien untuk interaktivitas halaman, seperti penanganan _event_, validasi, dan pembaruan data tanpa memuat ulang halaman, bersama jQuery dan AJAX."
             ]
           },
           {
             "judul": "Bootstrap",
             "isi": [
-              "Bootstrap adalah _frontend toolkit_ yang kaya fitur untuk membangun antarmuka dari prototipe hingga produksi @bootstrap-docs. Bootstrap menyediakan sistem tata letak berbasis grid dan komponen siap pakai seperti tombol @bootstrap-docs @bootstrap-grid. Logo Bootstrap ditunjukkan pada @gbr-bootstrap.",
-              {
-                "gambar": "Logo_Bootstrap.png",
-                "caption": "Logo Bootstrap",
-                "lebar": 15,
-                "label": "gbr-bootstrap"
-              },
+              "Bootstrap adalah _frontend toolkit_ yang kaya fitur untuk membangun antarmuka dari prototipe hingga produksi @bootstrap-docs. Bootstrap menyediakan sistem tata letak berbasis grid dan komponen siap pakai seperti tombol @bootstrap-docs @bootstrap-grid.",
               "Pada pelaksanaan magang, Bootstrap dipakai untuk membuat tampilan antarmuka sistem yang responsif dan seragam."
             ]
           },
           {
             "judul": "jQuery",
             "isi": [
-              "jQuery adalah pustaka JavaScript yang cepat, ringkas, dan kaya fitur; pustaka ini menyederhanakan penelusuran dan manipulasi dokumen HTML, penanganan _event_, animasi, dan Ajax melalui API yang mudah digunakan dan bekerja lintas peramban @jquery-site. Logo jQuery ditunjukkan pada @gbr-jquery.",
-              {
-                "gambar": "Logo_JQuery.png",
-                "caption": "Logo jQuery",
-                "lebar": 30,
-                "label": "gbr-jquery"
-              },
+              "jQuery adalah pustaka JavaScript yang cepat, ringkas, dan kaya fitur; pustaka ini menyederhanakan penelusuran dan manipulasi dokumen HTML, penanganan _event_, animasi, dan Ajax melalui API yang mudah digunakan dan bekerja lintas peramban @jquery-site.",
               "Pada pelaksanaan magang, jQuery digunakan untuk manipulasi elemen, penanganan _event_, dan permintaan AJAX pada halaman sistem, termasuk pada pustaka tabel data."
             ]
           },
           {
             "judul": "AJAX",
             "isi": [
-              "AJAX (_Asynchronous JavaScript and XML_) merupakan istilah yang diperkenalkan Garrett pada 2005 untuk pendekatan aplikasi web yang memperbarui sebagian halaman tanpa memuat ulang seluruh halaman @garrett-2005. Secara teknis, pertukaran data dilakukan melalui API peramban. `XMLHttpRequest` adalah API untuk mentransfer data antara klien dan server @whatwg-xhr, sedangkan Fetch Standard mendefinisikan permintaan, respons, dan proses yang mengikatnya @whatwg-fetch. Meskipun namanya memuat XML, format yang umum dipakai kini adalah JSON @rfc8259. Ilustrasi alurnya ditunjukkan pada @gbr-ajax.",
-              {
-                "gambar": "Logo_AJAX.png",
-                "caption": "Ilustrasi AJAX",
-                "lebar": 40,
-                "label": "gbr-ajax"
-              },
+              "AJAX (_Asynchronous JavaScript and XML_) merupakan istilah yang diperkenalkan Garrett pada 2005 untuk pendekatan aplikasi web yang memperbarui sebagian halaman tanpa memuat ulang seluruh halaman @garrett-2005. Secara teknis, pertukaran data dilakukan melalui API peramban. `XMLHttpRequest` adalah API untuk mentransfer data antara klien dan server @whatwg-xhr, sedangkan Fetch Standard mendefinisikan permintaan, respons, dan proses yang mengikatnya @whatwg-fetch. Meskipun namanya memuat XML, format yang umum dipakai kini adalah JSON @rfc8259.",
               "Pada pelaksanaan magang, AJAX dipakai untuk memuat dan mengirim data ke API sistem (misalnya penyaringan data dan pembaruan status) tanpa _refresh_ halaman."
             ]
           },
           {
             "judul": "Nginx",
             "isi": [
-              "Nginx adalah server web yang dapat melayani berkas statis, berperan sebagai _proxy_, dan meneruskan permintaan ke aplikasi FastCGI, seperti PHP @nginx-docs. Nginx memiliki satu proses _master_ yang membaca konfigurasi dan mengelola beberapa proses _worker_ yang memproses permintaan secara berbasis _event_ @nginx-docs. Artikel teknis Reese juga menempatkan Nginx sebagai alternatif Apache dengan konfigurasi yang lebih sederhana dan kinerja baik, terutama untuk konten statis @reese-2008. Logo Nginx ditunjukkan pada @gbr-nginx.",
-              {
-                "gambar": "Logo_NGINX.png",
-                "caption": "Logo Nginx",
-                "lebar": 35,
-                "label": "gbr-nginx"
-              },
+              "Nginx adalah server web yang dapat melayani berkas statis, berperan sebagai _proxy_, dan meneruskan permintaan ke aplikasi FastCGI, seperti PHP @nginx-docs. Nginx memiliki satu proses _master_ yang membaca konfigurasi dan mengelola beberapa proses _worker_ yang memproses permintaan secara berbasis _event_ @nginx-docs. Artikel teknis Reese juga menempatkan Nginx sebagai alternatif Apache dengan konfigurasi yang lebih sederhana dan kinerja baik, terutama untuk konten statis @reese-2008.",
               "Pada pelaksanaan magang, Nginx berperan sebagai server web pada lingkungan pengembangan lokal yang dikelola Lerd, yang meneruskan permintaan ke PHP-FPM."
             ]
           },
           {
             "judul": "Lerd",
             "isi": [
-              "Lerd adalah lingkungan pengembangan PHP lokal sumber terbuka (lisensi MIT) untuk Linux, macOS, dan Windows melalui WSL2. Seluruh komponennya, termasuk Nginx dan PHP-FPM, berjalan sebagai kontainer Podman _rootless_ tanpa Docker @lerd-site @lerd-repo. Setiap proyek memperoleh domain `.test` dengan HTTPS, versi PHP dan Node per proyek, serta layanan pendukung seperti MySQL dan Redis @lerd-site. Lerd mengenali Laravel dan tidak memerlukan perubahan pada proyek Laravel @lerd-site. Logo Lerd ditunjukkan pada @gbr-lerd.",
-              {
-                "gambar": "Logo_Lerd.png",
-                "caption": "Logo Lerd",
-                "lebar": 15,
-                "label": "gbr-lerd"
-              },
+              "Lerd adalah lingkungan pengembangan PHP lokal sumber terbuka (lisensi MIT) untuk Linux, macOS, dan Windows melalui WSL2. Seluruh komponennya, termasuk Nginx dan PHP-FPM, berjalan sebagai kontainer Podman _rootless_ tanpa Docker @lerd-site @lerd-repo. Setiap proyek memperoleh domain `.test` dengan HTTPS, versi PHP dan Node per proyek, serta layanan pendukung seperti MySQL dan Redis @lerd-site. Lerd mengenali Laravel dan tidak memerlukan perubahan pada proyek Laravel @lerd-site.",
               "Karena Lerd adalah proyek komunitas yang relatif baru dan belum memiliki rujukan ilmiah, bagian ini bersumber dari situs resmi dan repositori (sumber non-akademik).",
               "Pada pelaksanaan magang, Lerd dipakai sebagai lingkungan pengembangan lokal untuk menjalankan proyek Laravel beserta Nginx, PHP, dan MySQL."
             ]
@@ -858,52 +419,28 @@
           {
             "judul": "GitHub",
             "isi": [
-              "GitHub adalah platform berbasis cloud yang dibangun di atas Git: Git adalah sistem kontrol versi yang melacak perubahan berkas, sedangkan GitHub menyimpan proyek Git (_repository_) di cloud dan menambahkan alat perencanaan serta kolaborasi, termasuk _pull request_ untuk mengusulkan dan meninjau perubahan @github-docs. Git sendiri dibahas lengkap pada buku Pro Git @chacon-straub-2014. Logo GitHub ditunjukkan pada @gbr-github.",
-              {
-                "gambar": "Logo_GitHub.png",
-                "caption": "Logo GitHub",
-                "lebar": 30,
-                "label": "gbr-github"
-              },
+              "GitHub adalah platform berbasis cloud yang dibangun di atas Git: Git adalah sistem kontrol versi yang melacak perubahan berkas, sedangkan GitHub menyimpan proyek Git (_repository_) di cloud dan menambahkan alat perencanaan serta kolaborasi, termasuk _pull request_ untuk mengusulkan dan meninjau perubahan @github-docs. Git sendiri dibahas lengkap pada buku Pro Git @chacon-straub-2014.",
               "Pada pelaksanaan magang, GitHub dipakai sebagai repositori kode dan sarana kolaborasi tim, mencakup _branch_, _commit_, dan _pull request_."
             ]
           },
           {
             "judul": "Postman",
             "isi": [
-              "Postman adalah platform API yang dapat dipakai lewat aplikasi desktop, aplikasi web, atau CLI untuk mengirim permintaan API, mengelompokkannya dalam _collection_, dan menulis skrip untuk pengujian API @postman-docs. Permintaan dapat dikirim melalui HTTP maupun protokol lain seperti GraphQL, gRPC, dan WebSocket, dengan parameter, isi _body_, dan _header_ yang dapat diatur @postman-requests. Logo Postman ditunjukkan pada @gbr-postman.",
-              {
-                "gambar": "Logo_Postman.png",
-                "caption": "Logo Postman",
-                "lebar": 30,
-                "label": "gbr-postman"
-              },
+              "Postman adalah platform API yang dapat dipakai lewat aplikasi desktop, aplikasi web, atau CLI untuk mengirim permintaan API, mengelompokkannya dalam _collection_, dan menulis skrip untuk pengujian API @postman-docs. Permintaan dapat dikirim melalui HTTP maupun protokol lain seperti GraphQL, gRPC, dan WebSocket, dengan parameter, isi _body_, dan _header_ yang dapat diatur @postman-requests.",
               "Pada pelaksanaan magang, Postman dipakai untuk menguji _endpoint_ REST API yang dikembangkan, memeriksa kode status dan isi respons JSON."
             ]
           },
           {
             "judul": "Zed",
             "isi": [
-              "Zed adalah editor kode sumber terbuka dengan fitur kolaborasi dan alat AI terintegrasi @zed-site. Antarmukanya dibangun dengan GPUI, kerangka UI untuk Rust yang dipercepat GPU @zed-site. Dukungan PHP disediakan oleh ekstensi PHP yang memakai Tree-sitter untuk _parsing_ dan server bahasa LSP, dengan Phpactor sebagai bawaan @zed-docs-php. Logo Zed ditunjukkan pada @gbr-zed.",
-              {
-                "gambar": "Logo_Zed.png",
-                "caption": "Logo Zed",
-                "lebar": 25,
-                "label": "gbr-zed"
-              },
+              "Zed adalah editor kode sumber terbuka dengan fitur kolaborasi dan alat AI terintegrasi @zed-site. Antarmukanya dibangun dengan GPUI, kerangka UI untuk Rust yang dipercepat GPU @zed-site. Dukungan PHP disediakan oleh ekstensi PHP yang memakai Tree-sitter untuk _parsing_ dan server bahasa LSP, dengan Phpactor sebagai bawaan @zed-docs-php.",
               "Pada pelaksanaan magang, Zed dipakai sebagai editor kode untuk menulis dan menyunting proyek Laravel."
             ]
           },
           {
             "judul": "Zen Browser",
             "isi": [
-              "Zen Browser adalah peramban berbasis Firefox yang kodenya berlisensi Mozilla Public License 2.0 @zen-repo. Situs resminya menggambarkannya berfokus pada privasi dan kaya fitur, dengan tampilan terbagi (_split view_), _workspace_, dan _Zen Mods_ untuk kustomisasi @zen-site. Logo Zen Browser ditunjukkan pada @gbr-zen-browser.",
-              {
-                "gambar": "Logo_ZenBrowser.png",
-                "caption": "Logo Zen Browser",
-                "lebar": 15,
-                "label": "gbr-zen-browser"
-              },
+              "Zen Browser adalah peramban berbasis Firefox yang kodenya berlisensi Mozilla Public License 2.0 @zen-repo. Situs resminya menggambarkannya berfokus pada privasi dan kaya fitur, dengan tampilan terbagi (_split view_), _workspace_, dan _Zen Mods_ untuk kustomisasi @zen-site.",
               "Peramban ini dipakai pada pelaksanaan magang untuk menjalankan dan menguji tampilan serta fungsi sistem selama pengembangan, termasuk membuka alat pengembang (_developer tools_). Bagian ini bersumber dari situs resmi dan repositori (sumber non-akademik)."
             ]
           }
