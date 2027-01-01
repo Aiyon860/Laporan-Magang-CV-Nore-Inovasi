@@ -174,14 +174,14 @@
 
 // ---------- Halaman depan
 #let penandatangan(nama, keterangan: none) = [
-  #underline(text(nama, weight: "bold"))#if keterangan != none [ \ #keterangan]
+  #underline(text(nama.replace(" ", "\u{a0}"), weight: "bold"))#if keterangan != none [ \ #keterangan]
 ]
 
 // Orang di blok tanda tangan; NIP hanya muncul kalau ada
 #let orang_ttd(o) = penandatangan(o.nama, keterangan: if "nip" in o { "NIP. " + o.nip })
 
 // mengetahui / menyetujui: (label: [..], orang: (nama:, nip?:))
-#let halaman_pengesahan(judul, mengetahui, menyetujui, tanggal: none) = stack(
+#let halaman_pengesahan(judul, mengetahui, menyetujui, tanggal: none, kolom: (1fr, 1fr)) = stack(
   dir: ttb,
   spacing: 2.4em,
 
@@ -202,7 +202,7 @@
   6.5em,
 
   grid(
-    columns: (1fr, 1fr),
+    columns: kolom,
     row-gutter: 0.8em,
     column-gutter: 3em,
     rows: (auto, 7%, auto, 6%, auto, 8%, auto),

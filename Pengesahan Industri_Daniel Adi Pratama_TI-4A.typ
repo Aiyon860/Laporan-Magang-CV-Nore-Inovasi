@@ -19,4 +19,5 @@
   ),
   (label: [Menyetujui, \ Pembimbing Industri], orang: laporan.pembimbing_industri),
   tanggal: laporan.tanggal_pengesahan_industri,
+  kolom: (auto, auto),
 )
