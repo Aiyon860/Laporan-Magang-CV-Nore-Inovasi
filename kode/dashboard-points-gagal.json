@@ -1,5 +1,0 @@
-// 401
-{ "code": 401, "message": "Unauthorized" }
-
-// 500
-{ "code": 500, "message": "Server Error", "error": "pesan error" }

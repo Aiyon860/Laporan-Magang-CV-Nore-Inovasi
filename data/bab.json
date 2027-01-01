@@ -10,7 +10,7 @@
           "Selama kegiatan magang di {tempat_magang}, penulis berperan sebagai _backend developer_ yang juga terlibat dalam pengembangan _frontend_ (_fullstack_) pada lima proyek, yaitu OP Ticketing, Yuapp, MMB, Olimpiadeku, dan Wenxin. Kelima proyek berbeda bidang, tetapi seluruhnya dibangun dengan Laravel. Gambaran singkat setiap proyek dan pekerjaan penulis sebagai berikut.",
           {
             "daftar": [
-              "*OP Ticketing* adalah sistem internal perusahaan untuk mengelola proyek, kepegawaian, keuangan, dan pemasaran dalam satu aplikasi web, dengan API untuk aplikasi PWA karyawan. Penulis mengubah alur pengajuan cuti karyawan (cuti tambahan berbasis banyak master, kuota cuti tahun depan, dan reset kuota tahunan otomatis), serta membuat API ringkasan poin kinerja untuk PWA.",
+              "*OP Ticketing* adalah sistem internal perusahaan untuk mengelola proyek, kepegawaian, keuangan, dan pemasaran dalam satu aplikasi web. Penulis mengubah alur pengajuan cuti karyawan (cuti tambahan berbasis banyak master, kuota cuti tahun depan, dan reset kuota tahunan otomatis).",
               "*Yuapp* adalah platform _e-commerce_ untuk membeli barang dari marketplace China dan mengirimkannya ke Indonesia, terdiri atas API aplikasi mobile pelanggan dan panel admin web. Penulis membangun modul _Customer Relationship Management_ (CRM) untuk mengelola calon pelanggan serta API _wishlist_.",
               "*MMB* adalah sistem manajemen gudang (_warehouse management_) dengan panel web dan API untuk aplikasi mobile petugas gudang. Penulis menambahkan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas, di samping kategori Compressor dan Fragrance yang sebelumnya dilacak per unit.",
               "*Olimpiadeku* adalah platform penyelenggaraan olimpiade dan ujian daring, sedangkan *Wenxin* adalah sistem operasional jasa impor barang dari China ke Indonesia. Pada kedua proyek ini penulis menata penyimpanan berkas menjadi struktur `folder/Y/m/d` dan meningkatkan keamanan _endpoint_ API melalui autentikasi _bearer token_ dan kunci API antar-_service_."
@@ -26,9 +26,9 @@
         ],
         "daftar": [
           "Pekerjaan dibatasi pada lima proyek di {tempat_magang}: OP Ticketing, Yuapp, MMB, Olimpiadeku, dan Wenxin.",
-          "Fitur yang dibahas adalah fitur yang dikerjakan langsung oleh penulis, yaitu pada OP Ticketing (alur pengajuan cuti dan API poin dashboard), Yuapp (CRM dan API _wishlist_), MMB (kategori barang _Other_), serta Olimpiadeku dan Wenxin (penataan penyimpanan berkas dan keamanan API).",
+          "Fitur yang dibahas adalah fitur yang dikerjakan langsung oleh penulis, yaitu pada OP Ticketing (alur pengajuan cuti), Yuapp (CRM dan API _wishlist_), MMB (kategori barang _Other_), serta Olimpiadeku dan Wenxin (penataan penyimpanan berkas dan keamanan API).",
           "Teknologi yang digunakan adalah PHP dan Laravel, basis data MySQL, API berbasis REST, serta HTML, CSS, JavaScript, Bootstrap, jQuery, dan AJAX pada sisi klien.",
-          "Fitur pada aplikasi mobile atau PWA (sisi klien aplikasi) tidak dibahas; laporan hanya membahas API yang melayaninya."
+          "Fitur pada aplikasi mobile (sisi klien aplikasi) tidak dibahas; laporan hanya membahas API yang melayaninya."
         ]
       },
       {
@@ -37,7 +37,7 @@
           "Berdasarkan latar belakang yang telah diuraikan, rumusan masalah dalam penyusunan laporan magang ini adalah sebagai berikut."
         ],
         "daftar": [
-          "Bagaimana mengembangkan fitur pada sistem internal OP Ticketing, yaitu alur pengajuan cuti dengan kuota cuti yang terpisah, dan API poin dashboard untuk PWA?",
+          "Bagaimana mengembangkan fitur pada sistem internal OP Ticketing, yaitu alur pengajuan cuti dengan kuota cuti yang terpisah?",
           "Bagaimana membangun modul CRM dan API _wishlist_ pada platform _e-commerce_ Yuapp?",
           "Bagaimana menambahkan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas pada sistem manajemen gudang MMB tanpa mengubah alur kategori yang sudah ada?",
           "Bagaimana menata penyimpanan berkas dan meningkatkan keamanan _endpoint_ API pada proyek Olimpiadeku dan Wenxin?"
@@ -272,43 +272,7 @@
       {
         "judul": "Deskripsi Pelaksanaan Magang",
         "isi": [
-          "Selama magang di {tempat_magang}, penulis bertugas sebagai _backend developer_ yang turut mengerjakan sisi _frontend_ (_fullstack_) pada lima proyek. Kelima proyek tersebut bergerak di bidang yang berbeda, tetapi semuanya dibangun dengan _framework_ Laravel. Ringkasan proyek dan pekerjaan penulis pada tiap proyek disajikan pada @tbl-ringkasan-proyek.",
-          {
-            "tabel": {
-              "caption": "Ringkasan proyek dan pekerjaan penulis",
-              "kolom": ["Proyek", "Gambaran Sistem", "Pekerjaan Penulis"],
-              "lebar": [1, 2, 2.8],
-              "baris": [
-                [
-                  "OP Ticketing",
-                  "Sistem internal berbasis web untuk mengelola proyek, kepegawaian, dan pemasaran.",
-                  "Perubahan alur pengajuan cuti dan API poin dashboard untuk PWA."
-                ],
-                [
-                  "Yuapp",
-                  "Platform _e-commerce_ untuk membeli barang dari marketplace China dan mengirimkannya ke Indonesia.",
-                  "Modul _Customer Relationship Management_ (CRM) serta API _wishlist_."
-                ],
-                [
-                  "MMB",
-                  "Sistem manajemen gudang (_warehouse management_) dengan panel web dan API untuk aplikasi mobile petugas gudang.",
-                  "Penambahan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas."
-                ],
-                [
-                  "Olimpiadeku",
-                  "Platform penyelenggaraan olimpiade dan ujian daring, termasuk penjualan produk dan penerbitan sertifikat.",
-                  "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
-                ],
-                [
-                  "Wenxin",
-                  "Sistem operasional jasa impor barang dari China ke Indonesia (_freight forwarding_).",
-                  "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
-                ]
-              ],
-              "rata": "kiri",
-              "label": "tbl-ringkasan-proyek"
-            }
-          }
+          "Selama magang di {tempat_magang}, penulis berperan sebagai _backend developer_ yang juga terlibat dalam pengembangan sisi _frontend_. Pekerjaan dilakukan pada beberapa sistem lintas bidang yang dibangun dengan _framework_ Laravel, mulai dari aplikasi internal perusahaan hingga platform layanan bagi pelanggan."
         ]
       },
       {
@@ -320,14 +284,26 @@
           {
             "judul": "PHP",
             "isi": [
-              "PHP (_PHP: Hypertext Preprocessor_) adalah bahasa skrip serbaguna berlisensi sumber terbuka yang sangat sesuai untuk pengembangan web dan dapat disisipkan di dalam HTML @php-manual. Kode PHP dieksekusi di sisi server, sehingga yang dikirim ke klien adalah keluaran berupa HTML, sedangkan kode sumbernya tidak terlihat oleh pengguna @php-manual. Pada berkas PHP, kode diapit oleh penanda `<?php` dan `?>` untuk berpindah ke \"mode PHP\" @php-manual.",
+              "PHP (_PHP: Hypertext Preprocessor_) adalah bahasa skrip serbaguna berlisensi sumber terbuka yang sangat sesuai untuk pengembangan web dan dapat disisipkan di dalam HTML @php-manual. Kode PHP dieksekusi di sisi server, sehingga yang dikirim ke klien adalah keluaran berupa HTML, sedangkan kode sumbernya tidak terlihat oleh pengguna @php-manual. Pada berkas PHP, kode diapit oleh penanda `<?php` dan `?>` untuk berpindah ke \"mode PHP\" @php-manual. Logo PHP ditunjukkan pada @gbr-php.",
+              {
+                "gambar": "Logo_PHP.png",
+                "caption": "Logo PHP",
+                "lebar": 25,
+                "label": "gbr-php"
+              },
               "Pada pelaksanaan magang, PHP merupakan bahasa pemrograman utama untuk pengembangan sisi _backend_, karena Laravel, kerangka kerja yang digunakan pada sistem internal perusahaan, dibangun di atas PHP."
             ]
           },
           {
             "judul": "Laravel",
             "isi": [
-              "Laravel adalah kerangka kerja (_framework_) PHP untuk membangun aplikasi web modern yang telah digunakan di lingkungan produksi sejak 2011 @laravel-docs. Struktur direktori bawaannya memisahkan komponen aplikasi: model berada di `app/Models` (setiap tabel basis data memiliki model yang bersesuaian), tampilan berada di `resources`, serta pengendali (_controller_), _middleware_, dan _form request_ berada di `app/Http` @laravel-structure. Kerangka kerja ini hampir tidak membatasi lokasi suatu kelas, sehingga struktur bawaan bersifat sebagai titik awal yang dapat disesuaikan @laravel-structure.",
+              "Laravel adalah kerangka kerja (_framework_) PHP untuk membangun aplikasi web modern yang telah digunakan di lingkungan produksi sejak 2011 @laravel-docs. Struktur direktori bawaannya memisahkan komponen aplikasi: model berada di `app/Models` (setiap tabel basis data memiliki model yang bersesuaian), tampilan berada di `resources`, serta pengendali (_controller_), _middleware_, dan _form request_ berada di `app/Http` @laravel-structure. Kerangka kerja ini hampir tidak membatasi lokasi suatu kelas, sehingga struktur bawaan bersifat sebagai titik awal yang dapat disesuaikan @laravel-structure. Logo Laravel ditunjukkan pada @gbr-laravel.",
+              {
+                "gambar": "Logo_Laravel.png",
+                "caption": "Logo Laravel",
+                "lebar": 40,
+                "label": "gbr-laravel"
+              },
               "Pada pelaksanaan magang, Laravel digunakan untuk mengembangkan dan memelihara fitur pada sistem internal perusahaan (misalnya modul pada sistem manajemen internal dan _ticketing_), meliputi _route_, _controller_, _model_ Eloquent, dan _view_."
             ]
           },
@@ -341,14 +317,26 @@
           {
             "judul": "Composer",
             "isi": [
-              "Composer adalah alat manajemen _dependency_ untuk PHP: pengembang mendeklarasikan pustaka yang dibutuhkan proyek, lalu Composer menentukan versi yang dapat dipasang (termasuk _dependency_ dari _dependency_), mengunduhnya, dan memperbaruinya dengan satu perintah @composer-docs. Composer bukan manajer paket sistem seperti Yum atau Apt, karena mengelola paket per proyek dan memasangnya ke direktori seperti `vendor` di dalam proyek, bukan secara global @composer-docs.",
+              "Composer adalah alat manajemen _dependency_ untuk PHP: pengembang mendeklarasikan pustaka yang dibutuhkan proyek, lalu Composer menentukan versi yang dapat dipasang (termasuk _dependency_ dari _dependency_), mengunduhnya, dan memperbaruinya dengan satu perintah @composer-docs. Composer bukan manajer paket sistem seperti Yum atau Apt, karena mengelola paket per proyek dan memasangnya ke direktori seperti `vendor` di dalam proyek, bukan secara global @composer-docs. Logo Composer ditunjukkan pada @gbr-composer.",
+              {
+                "gambar": "Logo_Composer.png",
+                "caption": "Logo Composer",
+                "lebar": 20,
+                "label": "gbr-composer"
+              },
               "Pada pekerjaan magang, Composer dipakai untuk memasang _dependency_ proyek Laravel dan pustaka tambahan (misalnya untuk ekspor Excel/PDF)."
             ]
           },
           {
             "judul": "MySQL",
             "isi": [
-              "MySQL adalah sistem manajemen basis data relasional (RDBMS) sumber terbuka. Basis data relasional menyimpan data pada tabel-tabel terpisah dengan aturan hubungan antarkolom seperti satu-ke-satu, satu-ke-banyak, unik, wajib, atau opsional @mysql-refman. Model relasional itu sendiri diperkenalkan oleh Codd @codd-1970. MySQL menggunakan SQL (_Structured Query Language_), bahasa standar yang paling umum untuk mengakses basis data, dan merupakan sistem klien/server yang terdiri dari server SQL _multithreaded_, program klien, pustaka, perangkat administrasi, dan berbagai API @mysql-refman.",
+              "MySQL adalah sistem manajemen basis data relasional (RDBMS) sumber terbuka. Basis data relasional menyimpan data pada tabel-tabel terpisah dengan aturan hubungan antarkolom seperti satu-ke-satu, satu-ke-banyak, unik, wajib, atau opsional @mysql-refman. Model relasional itu sendiri diperkenalkan oleh Codd @codd-1970. MySQL menggunakan SQL (_Structured Query Language_), bahasa standar yang paling umum untuk mengakses basis data, dan merupakan sistem klien/server yang terdiri dari server SQL _multithreaded_, program klien, pustaka, perangkat administrasi, dan berbagai API @mysql-refman. Logo MySQL ditunjukkan pada @gbr-mysql.",
+              {
+                "gambar": "Logo_MySQL.png",
+                "caption": "Logo MySQL",
+                "lebar": 25,
+                "label": "gbr-mysql"
+              },
               "Pada pelaksanaan magang, MySQL menyimpan data sistem seperti data karyawan, cuti, tiket, dan proyek, yang diakses dari Laravel melalui Eloquent dan _query builder_."
             ]
           },
@@ -362,35 +350,65 @@
           {
             "judul": "HTML",
             "isi": [
-              "HTML (_HyperText Markup Language_) adalah bahasa _markup_ inti dari World Wide Web @whatwg-html. Spesifikasinya dipelihara sebagai _Living Standard_ oleh WHATWG, sehingga isinya terus diperbarui @whatwg-html. Penanda (_tag_) HTML yang bersarang membentuk struktur pohon dokumen yang dikenal sebagai DOM (_Document Object Model_).",
+              "HTML (_HyperText Markup Language_) adalah bahasa _markup_ inti dari World Wide Web @whatwg-html. Spesifikasinya dipelihara sebagai _Living Standard_ oleh WHATWG, sehingga isinya terus diperbarui @whatwg-html. Penanda (_tag_) HTML yang bersarang membentuk struktur pohon dokumen yang dikenal sebagai DOM (_Document Object Model_). Logo HTML ditunjukkan pada @gbr-html.",
+              {
+                "gambar": "Logo_HTML.png",
+                "caption": "Logo HTML5",
+                "lebar": 15,
+                "label": "gbr-html"
+              },
               "Pada pelaksanaan magang, HTML dipakai pada _view_ Blade untuk menyusun struktur halaman, tabel, dan formulir."
             ]
           },
           {
             "judul": "CSS",
             "isi": [
-              "_Cascading Style Sheets_ (CSS) adalah bahasa gaya yang mengatur tampilan elemen dokumen. Dalam model kotak (_box model_), setiap elemen dibentuk sebagai kotak dengan area konten, serta area _padding_, _border_, dan _margin_ opsional di sekelilingnya; ukuran tiap area ditentukan oleh properti masing-masing @w3c-css-box-3.",
+              "_Cascading Style Sheets_ (CSS) adalah bahasa gaya yang mengatur tampilan elemen dokumen. Dalam model kotak (_box model_), setiap elemen dibentuk sebagai kotak dengan area konten, serta area _padding_, _border_, dan _margin_ opsional di sekelilingnya; ukuran tiap area ditentukan oleh properti masing-masing @w3c-css-box-3. Logo CSS ditunjukkan pada @gbr-css.",
+              {
+                "gambar": "Logo_CSS.png",
+                "caption": "Logo CSS3",
+                "lebar": 15,
+                "label": "gbr-css"
+              },
               "Pada pelaksanaan magang, CSS dipakai untuk menyesuaikan tampilan halaman di luar gaya bawaan Bootstrap."
             ]
           },
           {
             "judul": "JavaScript",
             "isi": [
-              "JavaScript adalah bahasa pemrograman yang spesifikasi bakunya adalah ECMAScript (ECMA-262); spesifikasi ini berakar dari teknologi seperti JavaScript (Netscape) dan JScript (Microsoft) @ecma-262. Edisi ke-17 (ECMAScript 2026) terbit pada Juni 2026 @ecma-262.",
+              "JavaScript adalah bahasa pemrograman yang spesifikasi bakunya adalah ECMAScript (ECMA-262); spesifikasi ini berakar dari teknologi seperti JavaScript (Netscape) dan JScript (Microsoft) @ecma-262. Edisi ke-17 (ECMAScript 2026) terbit pada Juni 2026 @ecma-262. Logo JavaScript ditunjukkan pada @gbr-javascript.",
+              {
+                "gambar": "Logo_JS.png",
+                "caption": "Logo JavaScript",
+                "lebar": 15,
+                "label": "gbr-javascript"
+              },
               "Pada pelaksanaan magang, JavaScript dipakai di sisi klien untuk interaktivitas halaman, seperti penanganan _event_, validasi, dan pembaruan data tanpa memuat ulang halaman, bersama jQuery dan AJAX."
             ]
           },
           {
             "judul": "Bootstrap",
             "isi": [
-              "Bootstrap adalah _frontend toolkit_ yang kaya fitur untuk membangun antarmuka dari prototipe hingga produksi @bootstrap-docs. Bootstrap menyediakan sistem tata letak berbasis grid dan komponen siap pakai seperti tombol @bootstrap-docs @bootstrap-grid.",
+              "Bootstrap adalah _frontend toolkit_ yang kaya fitur untuk membangun antarmuka dari prototipe hingga produksi @bootstrap-docs. Bootstrap menyediakan sistem tata letak berbasis grid dan komponen siap pakai seperti tombol @bootstrap-docs @bootstrap-grid. Logo Bootstrap ditunjukkan pada @gbr-bootstrap.",
+              {
+                "gambar": "Logo_Bootstrap.png",
+                "caption": "Logo Bootstrap",
+                "lebar": 15,
+                "label": "gbr-bootstrap"
+              },
               "Pada pelaksanaan magang, Bootstrap dipakai untuk membuat tampilan antarmuka sistem yang responsif dan seragam."
             ]
           },
           {
             "judul": "jQuery",
             "isi": [
-              "jQuery adalah pustaka JavaScript yang cepat, ringkas, dan kaya fitur; pustaka ini menyederhanakan penelusuran dan manipulasi dokumen HTML, penanganan _event_, animasi, dan Ajax melalui API yang mudah digunakan dan bekerja lintas peramban @jquery-site.",
+              "jQuery adalah pustaka JavaScript yang cepat, ringkas, dan kaya fitur; pustaka ini menyederhanakan penelusuran dan manipulasi dokumen HTML, penanganan _event_, animasi, dan Ajax melalui API yang mudah digunakan dan bekerja lintas peramban @jquery-site. Logo jQuery ditunjukkan pada @gbr-jquery.",
+              {
+                "gambar": "Logo_JQuery.png",
+                "caption": "Logo jQuery",
+                "lebar": 30,
+                "label": "gbr-jquery"
+              },
               "Pada pelaksanaan magang, jQuery digunakan untuk manipulasi elemen, penanganan _event_, dan permintaan AJAX pada halaman sistem, termasuk pada pustaka tabel data."
             ]
           },
@@ -404,14 +422,26 @@
           {
             "judul": "Nginx",
             "isi": [
-              "Nginx adalah server web yang dapat melayani berkas statis, berperan sebagai _proxy_, dan meneruskan permintaan ke aplikasi FastCGI, seperti PHP @nginx-docs. Nginx memiliki satu proses _master_ yang membaca konfigurasi dan mengelola beberapa proses _worker_ yang memproses permintaan secara berbasis _event_ @nginx-docs. Artikel teknis Reese juga menempatkan Nginx sebagai alternatif Apache dengan konfigurasi yang lebih sederhana dan kinerja baik, terutama untuk konten statis @reese-2008.",
+              "Nginx adalah server web yang dapat melayani berkas statis, berperan sebagai _proxy_, dan meneruskan permintaan ke aplikasi FastCGI, seperti PHP @nginx-docs. Nginx memiliki satu proses _master_ yang membaca konfigurasi dan mengelola beberapa proses _worker_ yang memproses permintaan secara berbasis _event_ @nginx-docs. Artikel teknis Reese juga menempatkan Nginx sebagai alternatif Apache dengan konfigurasi yang lebih sederhana dan kinerja baik, terutama untuk konten statis @reese-2008. Logo Nginx ditunjukkan pada @gbr-nginx.",
+              {
+                "gambar": "Logo_NGINX.png",
+                "caption": "Logo Nginx",
+                "lebar": 35,
+                "label": "gbr-nginx"
+              },
               "Pada pelaksanaan magang, Nginx berperan sebagai server web pada lingkungan pengembangan lokal yang dikelola Lerd, yang meneruskan permintaan ke PHP-FPM."
             ]
           },
           {
             "judul": "Lerd",
             "isi": [
-              "Lerd adalah lingkungan pengembangan PHP lokal sumber terbuka (lisensi MIT) untuk Linux, macOS, dan Windows melalui WSL2. Seluruh komponennya, termasuk Nginx dan PHP-FPM, berjalan sebagai kontainer Podman _rootless_ tanpa Docker @lerd-site @lerd-repo. Setiap proyek memperoleh domain `.test` dengan HTTPS, versi PHP dan Node per proyek, serta layanan pendukung seperti MySQL dan Redis @lerd-site. Lerd mengenali Laravel dan tidak memerlukan perubahan pada proyek Laravel @lerd-site.",
+              "Lerd adalah lingkungan pengembangan PHP lokal sumber terbuka (lisensi MIT) untuk Linux, macOS, dan Windows melalui WSL2. Seluruh komponennya, termasuk Nginx dan PHP-FPM, berjalan sebagai kontainer Podman _rootless_ tanpa Docker @lerd-site @lerd-repo. Setiap proyek memperoleh domain `.test` dengan HTTPS, versi PHP dan Node per proyek, serta layanan pendukung seperti MySQL dan Redis @lerd-site. Lerd mengenali Laravel dan tidak memerlukan perubahan pada proyek Laravel @lerd-site. Logo Lerd ditunjukkan pada @gbr-lerd.",
+              {
+                "gambar": "Logo_Lerd.png",
+                "caption": "Logo Lerd",
+                "lebar": 15,
+                "label": "gbr-lerd"
+              },
               "Karena Lerd adalah proyek komunitas yang relatif baru dan belum memiliki rujukan ilmiah, bagian ini bersumber dari situs resmi dan repositori (sumber non-akademik).",
               "Pada pelaksanaan magang, Lerd dipakai sebagai lingkungan pengembangan lokal untuk menjalankan proyek Laravel beserta Nginx, PHP, dan MySQL."
             ]
@@ -419,28 +449,52 @@
           {
             "judul": "GitHub",
             "isi": [
-              "GitHub adalah platform berbasis cloud yang dibangun di atas Git: Git adalah sistem kontrol versi yang melacak perubahan berkas, sedangkan GitHub menyimpan proyek Git (_repository_) di cloud dan menambahkan alat perencanaan serta kolaborasi, termasuk _pull request_ untuk mengusulkan dan meninjau perubahan @github-docs. Git sendiri dibahas lengkap pada buku Pro Git @chacon-straub-2014.",
+              "GitHub adalah platform berbasis cloud yang dibangun di atas Git: Git adalah sistem kontrol versi yang melacak perubahan berkas, sedangkan GitHub menyimpan proyek Git (_repository_) di cloud dan menambahkan alat perencanaan serta kolaborasi, termasuk _pull request_ untuk mengusulkan dan meninjau perubahan @github-docs. Git sendiri dibahas lengkap pada buku Pro Git @chacon-straub-2014. Logo GitHub ditunjukkan pada @gbr-github.",
+              {
+                "gambar": "Logo_GitHub.png",
+                "caption": "Logo GitHub",
+                "lebar": 30,
+                "label": "gbr-github"
+              },
               "Pada pelaksanaan magang, GitHub dipakai sebagai repositori kode dan sarana kolaborasi tim, mencakup _branch_, _commit_, dan _pull request_."
             ]
           },
           {
             "judul": "Postman",
             "isi": [
-              "Postman adalah platform API yang dapat dipakai lewat aplikasi desktop, aplikasi web, atau CLI untuk mengirim permintaan API, mengelompokkannya dalam _collection_, dan menulis skrip untuk pengujian API @postman-docs. Permintaan dapat dikirim melalui HTTP maupun protokol lain seperti GraphQL, gRPC, dan WebSocket, dengan parameter, isi _body_, dan _header_ yang dapat diatur @postman-requests.",
+              "Postman adalah platform API yang dapat dipakai lewat aplikasi desktop, aplikasi web, atau CLI untuk mengirim permintaan API, mengelompokkannya dalam _collection_, dan menulis skrip untuk pengujian API @postman-docs. Permintaan dapat dikirim melalui HTTP maupun protokol lain seperti GraphQL, gRPC, dan WebSocket, dengan parameter, isi _body_, dan _header_ yang dapat diatur @postman-requests. Logo Postman ditunjukkan pada @gbr-postman.",
+              {
+                "gambar": "Logo_Postman.png",
+                "caption": "Logo Postman",
+                "lebar": 30,
+                "label": "gbr-postman"
+              },
               "Pada pelaksanaan magang, Postman dipakai untuk menguji _endpoint_ REST API yang dikembangkan, memeriksa kode status dan isi respons JSON."
             ]
           },
           {
             "judul": "Zed",
             "isi": [
-              "Zed adalah editor kode sumber terbuka dengan fitur kolaborasi dan alat AI terintegrasi @zed-site. Antarmukanya dibangun dengan GPUI, kerangka UI untuk Rust yang dipercepat GPU @zed-site. Dukungan PHP disediakan oleh ekstensi PHP yang memakai Tree-sitter untuk _parsing_ dan server bahasa LSP, dengan Phpactor sebagai bawaan @zed-docs-php.",
+              "Zed adalah editor kode sumber terbuka dengan fitur kolaborasi dan alat AI terintegrasi @zed-site. Antarmukanya dibangun dengan GPUI, kerangka UI untuk Rust yang dipercepat GPU @zed-site. Dukungan PHP disediakan oleh ekstensi PHP yang memakai Tree-sitter untuk _parsing_ dan server bahasa LSP, dengan Phpactor sebagai bawaan @zed-docs-php. Logo Zed ditunjukkan pada @gbr-zed.",
+              {
+                "gambar": "Logo_Zed.png",
+                "caption": "Logo Zed",
+                "lebar": 25,
+                "label": "gbr-zed"
+              },
               "Pada pelaksanaan magang, Zed dipakai sebagai editor kode untuk menulis dan menyunting proyek Laravel."
             ]
           },
           {
             "judul": "Zen Browser",
             "isi": [
-              "Zen Browser adalah peramban berbasis Firefox yang kodenya berlisensi Mozilla Public License 2.0 @zen-repo. Situs resminya menggambarkannya berfokus pada privasi dan kaya fitur, dengan tampilan terbagi (_split view_), _workspace_, dan _Zen Mods_ untuk kustomisasi @zen-site.",
+              "Zen Browser adalah peramban berbasis Firefox yang kodenya berlisensi Mozilla Public License 2.0 @zen-repo. Situs resminya menggambarkannya berfokus pada privasi dan kaya fitur, dengan tampilan terbagi (_split view_), _workspace_, dan _Zen Mods_ untuk kustomisasi @zen-site. Logo Zen Browser ditunjukkan pada @gbr-zen-browser.",
+              {
+                "gambar": "Logo_ZenBrowser.png",
+                "caption": "Logo Zen Browser",
+                "lebar": 15,
+                "label": "gbr-zen-browser"
+              },
               "Peramban ini dipakai pada pelaksanaan magang untuk menjalankan dan menguji tampilan serta fungsi sistem selama pengembangan, termasuk membuka alat pengembang (_developer tools_). Bagian ini bersumber dari situs resmi dan repositori (sumber non-akademik)."
             ]
           }
@@ -448,9 +502,51 @@
       },
       {
         "judul": "Analisis Masalah",
+        "isi": [
+          "Sub-bab ini menguraikan tugas magang yang dikerjakan penulis beserta analisis masalah dan solusi pada setiap proyek. Uraian diawali dengan gambaran umum tugas magang, kemudian dilanjutkan dengan pembahasan per proyek, yaitu OP Ticketing, Yuapp, MMB, serta Olimpiadeku dan Wenxin. Pada tiap proyek dijelaskan gambaran sistem, rincian fitur yang dikerjakan, diagram perancangan, serta struktur _database_ atau API yang dihasilkan."
+        ],
         "subbab": [
           {
-            "judul": "Gambaran Umum Tugas Magang"
+            "judul": "Gambaran Umum Tugas Magang",
+            "isi": [
+              "Selama magang di CV Nore Inovasi, penulis bertugas sebagai _backend developer_ yang turut mengerjakan sisi _frontend_ (_fullstack_) pada lima proyek. Kelima proyek tersebut bergerak di bidang yang berbeda, tetapi semuanya dibangun dengan _framework_ Laravel. Ringkasan proyek dan pekerjaan penulis pada tiap proyek disajikan pada @tbl-ringkasan-proyek.",
+              {
+                "tabel": {
+                  "caption": "Ringkasan proyek dan pekerjaan penulis",
+                  "kolom": ["Proyek", "Gambaran Sistem", "Pekerjaan Penulis"],
+                  "lebar": [1.3, 2, 2.5],
+                  "baris": [
+                    [
+                      "OP Ticketing",
+                      "Sistem internal berbasis web untuk mengelola proyek, kepegawaian, dan pemasaran.",
+                      "Perubahan alur pengajuan cuti."
+                    ],
+                    [
+                      "Yuapp",
+                      "Platform _e-commerce_ untuk membeli barang dari marketplace China dan mengirimkannya ke Indonesia.",
+                      "Modul _Customer Relationship Management_ (CRM) serta API _wishlist_."
+                    ],
+                    [
+                      "MMB",
+                      "Sistem manajemen gudang (_warehouse management_) dengan panel web dan API untuk aplikasi mobile petugas gudang.",
+                      "Penambahan kategori barang _Other_ dengan pelacakan stok berbasis kuantitas."
+                    ],
+                    [
+                      "Olimpiadeku",
+                      "Platform penyelenggaraan olimpiade dan ujian daring, termasuk penjualan produk dan penerbitan sertifikat.",
+                      "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
+                    ],
+                    [
+                      "Wenxin",
+                      "Sistem operasional jasa impor barang dari China ke Indonesia (_freight forwarding_).",
+                      "Penataan penyimpanan _file_ dan peningkatan keamanan _endpoint_ API."
+                    ]
+                  ],
+                  "rata": "kiri",
+                  "label": "tbl-ringkasan-proyek"
+                }
+              }
+            ]
           },
           {
             "judul": "Perangkat Keras yang Digunakan",
@@ -523,12 +619,11 @@
                       "rata": "kiri"
                     }
                   },
-                  "Sistem ini dipakai oleh banyak peran, di antaranya karyawan, HRD, direksi, dan _superadmin_, dengan hak akses menu yang berbeda-beda. Selain aplikasi web, sistem juga menyediakan API untuk aplikasi PWA karyawan.",
+                  "Sistem ini dipakai oleh banyak peran, di antaranya karyawan, HRD, direksi, dan _superadmin_, dengan hak akses menu yang berbeda-beda.",
                   "Pekerjaan penulis pada proyek ini adalah sebagai berikut.",
                   {
                     "daftar": [
-                      "*Perubahan alur pengajuan cuti karyawan.* Cuti tambahan yang sebelumnya hanya berupa satu isian pada tabel pengguna diubah sehingga jenisnya dapat dipilih dari beberapa jenis cuti pada master cuti, dan data jatah cuti tambahan yang lama tidak dipakai lagi (disimpan sebagai arsip). Penulis juga menambahkan perintah yang mengatur ulang jatah cuti secara otomatis setiap tahun, serta fitur cuti tahunan yang memakai jatah cuti tahun depan dan hanya dapat diajukan oleh peran HRD, _superadmin_, dan direksi.",
-                      "*API poin dashboard untuk PWA.* Penulis membuat _endpoint_ ringkasan poin yang memuat target, capaian, dan selisih (_gap_). Perhitungan target diselaraskan dengan pengaturan target global, dengan aturan yang berbeda bagi karyawan senior."
+                      "*Perubahan alur pengajuan cuti karyawan.* Cuti tambahan yang sebelumnya hanya berupa satu isian pada tabel pengguna diubah sehingga jenisnya dapat dipilih dari beberapa jenis cuti pada master cuti, dan data jatah cuti tambahan yang lama tidak dipakai lagi (disimpan sebagai arsip). Penulis juga menambahkan perintah yang mengatur ulang jatah cuti secara otomatis setiap tahun, serta fitur cuti tahunan yang memakai jatah cuti tahun depan dan hanya dapat diajukan oleh peran HRD, _superadmin_, dan direksi."
                     ]
                   }
                 ]
@@ -558,6 +653,38 @@
                     "lebar": 100
                   },
                   "ERD ini terdiri atas empat entitas. Satu karyawan (`users`) dapat memiliki banyak pengajuan `cuti`, baik sebagai pemohon (`user_id`), verifikator 1 dan 2 (`verifikator_1_id`, `verifikator_2_id`), maupun pembuat pengajuan (`created_by`). Satu jenis cuti pada `m_cutis` dapat dipakai oleh banyak pengajuan lewat `master_cuti_id`, dan bernilai null untuk cuti tahunan. Selain itu, `users` dan `m_cutis` sama-sama terhubung ke `user_cuti_tambahan_entitlements`, sehingga satu karyawan dapat memiliki banyak jatah cuti tambahan, satu untuk setiap jenis cuti.",
+                  "Antarmuka fitur cuti menunjukkan bagaimana alur pada _flowchart_ dan struktur tabel pada ERD dijalankan oleh pengguna. Langkah pertama adalah pengisian formulir pengajuan, seperti pada @gbr-ui-cuti-form.",
+                  {
+                    "gambar": "screenshot/cuti_01_form_pengajuan.png",
+                    "caption": "Formulir pengajuan cuti (OP Ticketing)",
+                    "label": "gbr-ui-cuti-form",
+                    "lebar": 80
+                  },
+                  "Pada formulir ini, karyawan memilih nama, dan NIP terisi sesuai data karyawan tersebut. Kolom Tipe Cuti berisi jenis cuti dari master cuti (`m_cutis`), sehingga pilihan cuti tambahan mengikuti konsep multi-master, misalnya Cuti Keluarga Meninggal pada contoh gambar. Setelah tanggal mulai (18 Januari 2027) dan tanggal berakhir (20 Januari 2027) diisi, kolom Alasan terisi otomatis dengan kalimat permohonan yang memuat jumlah hari kerja (3 hari kerja) dan rentang tanggal, sehingga pemohon hanya melengkapi alasan cutinya. Ini sesuai dengan tahap validasi tanggal dan penghitungan hari kerja pada @gbr-flow-cuti. Kolom Verifikator 1 dan Verifikator 2 menentukan pihak yang akan memverifikasi pengajuan. Surat cuti wajib diunggah dengan format JPG, JPEG, PNG, atau PDF berukuran maksimal 5 MB. Di bagian bawah, informasi Sisa Cuti Tambahan menampilkan sisa hak cuti untuk jenis yang dipilih (pada contoh, 0 hari untuk Cuti Keluarga Meninggal), yang bersumber dari jatah cuti tambahan per jenis cuti pada tabel `user_cuti_tambahan_entitlements`. Tombol Simpan mengirim pengajuan, sedangkan tombol Kembali membatalkan pengisian.",
+                  "Setelah disimpan, pengajuan muncul pada daftar pengajuan cuti di @gbr-ui-cuti-daftar.",
+                  {
+                    "gambar": "screenshot/cuti_02_daftar_pengajuan.png",
+                    "caption": "Daftar pengajuan cuti beserta status verifikator (OP Ticketing)",
+                    "label": "gbr-ui-cuti-daftar",
+                    "lebar": 100
+                  },
+                  "Daftar ini memuat nomor pengajuan, nama pemohon, divisi, tanggal mulai dan tanggal akhir, serta verifikator 1 dan verifikator 2 dengan status masing-masing, yaitu _Diajukan_ (menunggu verifikasi) atau _Diterima_. Pemisahan status per verifikator mencerminkan tahap persetujuan pada @gbr-flow-cuti: pengajuan baru dianggap disetujui setelah semua verifikator menyetujui. Sebagai contoh, pengajuan nomor 5 dan 6 sudah diterima oleh verifikator 2 tetapi masih berstatus _Diajukan_ pada verifikator 1, sedangkan pengajuan nomor 1 sampai 4 sudah diterima oleh kedua verifikator. Tombol Ajukan di bagian atas membuka formulir pada @gbr-ui-cuti-form, dan kolom _filter_ memudahkan pencarian pengajuan.",
+                  "Jenis cuti yang dapat dipilih pada formulir dikelola melalui halaman Master Cuti pada @gbr-ui-cuti-master.",
+                  {
+                    "gambar": "screenshot/cuti_03_master_cuti.png",
+                    "caption": "Halaman Master Cuti (OP Ticketing)",
+                    "label": "gbr-ui-cuti-master",
+                    "lebar": 85
+                  },
+                  "Setiap baris master cuti memuat keterangan, jumlah cuti (dalam hari), Target Gender, dan Periode Hak. Kolom-kolom ini berkaitan langsung dengan tabel `m_cutis`: Jumlah Cuti menjadi `jml_cuti` yang disalin sebagai `jatah_hari` pada entitlement karyawan, sedangkan Target Gender dan Periode Hak adalah dua kolom baru `target_gender` dan `periode_hak`. Target Gender membatasi jenis cuti menurut gender pemohon. Contohnya, Cuti Istri Melahirkan/Keguguran ditandai Laki-Laki, sedangkan jenis lain ditandai Semua. Periode Hak membedakan hak yang diperbarui setiap tahun (Tahunan) dari hak yang hanya dapat diambil satu kali, seperti Cuti Menikah yang ditandai Sekali Seumur Hidup. Kedua atribut ini menjadi dasar pemeriksaan gender dan pemeriksaan cuti sekali seumur hidup pada @gbr-flow-cuti, serta menentukan jenis cuti yang diatur ulang oleh perintah `cuti:reset-tahunan-entitlement` setiap 1 Januari. Formulir Tambah Master Cuti di sisi kanan berisi keterangan, jumlah cuti, target gender, dan periode hak. Tombol Reset mengosongkan isian dan tombol Simpan menyimpan master baru.",
+                  "Terakhir, halaman Summary Cuti pada @gbr-ui-cuti-rekap merangkum pemakaian dan saldo cuti seluruh karyawan.",
+                  {
+                    "gambar": "screenshot/cuti_04_rekap_kuota_cuti.png",
+                    "caption": "Rekap kuota dan saldo cuti karyawan (OP Ticketing)",
+                    "label": "gbr-ui-cuti-rekap",
+                    "lebar": 100
+                  },
+                  "Halaman ini memiliki _filter_ periode (tanggal awal dan tanggal akhir) dan pada contoh menampilkan periode 1 Januari 2027 sampai 31 Desember 2027. Setiap karyawan ditampilkan dengan jatah tahunan dan saldo tahunan saat ini, jumlah cuti tahunan dan cuti tambahan yang sudah diterima, cuti yang masih pending, serta total WFH dan izin. Pemisahan kolom cuti tahunan dan cuti tambahan sejalan dengan dua jenis cuti pada @gbr-flow-cuti, yang sisa jatahnya dikelola secara terpisah. Dengan demikian, HRD dapat memantau sisa jatah cuti setiap karyawan, termasuk setelah proses reset tahunan, tanpa menghitung secara manual. Tombol Rekap Bulanan di pojok kanan atas menyediakan rekap per bulan.",
                   "Rincian tabel pada modul cuti adalah sebagai berikut.",
                   "*Tabel `user_cuti_tambahan_entitlements`* (tabel baru) menyimpan jatah cuti tambahan setiap karyawan untuk setiap jenis cuti dan menggantikan kolom lama pada tabel `users`. Tabel ini memiliki _unique key_ `(user_id, master_cuti_id)` dan mendukung _soft delete_.",
                   {
@@ -681,46 +808,6 @@
                     }
                   }
                 ]
-              },
-              {
-                "judul": "API Poin Dashboard untuk PWA",
-                "isi": [
-                  "_Endpoint_ `GET /me/dashboard-points` (`routes/pwa.php`, _middleware_ `auth:api`) memakai logika yang sama dengan dashboard web (`buildDashboardPointSummary`), sehingga angka di web dan PWA selalu konsisten.",
-                  {
-                    "tabel": {
-                      "caption": "Field respons API poin dashboard",
-                      "kolom": ["Field respons", "Keterangan"],
-                      "lebar": [1.8, 3],
-                      "baris": [
-                        [
-                          "`monthlyPoints`",
-                          "Total poin karyawan pada bulan berjalan"
-                        ],
-                        ["`idealToday`", "Target ideal hingga hari ini"],
-                        ["`todayPoints`", "Poin hari ini"],
-                        ["`minimalDailyPoint`", "Target poin harian minimal"],
-                        ["`remainingMonthTarget`", "Sisa target bulan ini"],
-                        [
-                          "`gap`",
-                          "Selisih `idealToday` dan `monthlyPoints`, dibulatkan 2 desimal dengan nilai minimum 0"
-                        ]
-                      ],
-                      "rata": "kiri"
-                    }
-                  },
-                  "Contoh respons sukses (200), dengan angka ilustrasi, ditunjukkan pada @gbr-dash-sukses.",
-                  {
-                    "kode": "dashboard-points-sukses.json",
-                    "caption": "Contoh respons sukses API poin dashboard",
-                    "label": "gbr-dash-sukses"
-                  },
-                  "Contoh respons gagal ditunjukkan pada @gbr-dash-gagal.",
-                  {
-                    "kode": "dashboard-points-gagal.json",
-                    "caption": "Contoh respons gagal API poin dashboard",
-                    "label": "gbr-dash-gagal"
-                  }
-                ]
               }
             ]
           },
@@ -805,6 +892,38 @@
                     "label": "gbr-seq-wa",
                     "lebar": 100
                   },
+                  "Antarmuka modul CRM menunjukkan bagaimana aturan pada @gbr-flow-crm dan @gbr-seq-wa dipakai oleh staf. Halaman utamanya adalah Dashboard Customer pada @gbr-ui-crm-dashboard.",
+                  {
+                    "gambar": "screenshot/crm_01_dashboard_leads.png",
+                    "caption": "Dashboard Customer pada modul CRM (Yuapp)",
+                    "label": "gbr-ui-crm-dashboard",
+                    "lebar": 100
+                  },
+                  "Bagian paling atas adalah panel pengingat _follow-up_, yang berisi lead _warm_ yang terdaftar dalam 2 bulan terakhir dan sudah waktunya dihubungi kembali. Setiap kartu menampilkan nama customer, tanggal dan jam kontak terakhir (_Last Contact_), serta tombol WhatsApp untuk langsung melakukan _follow-up_. Ini adalah implementasi aturan pengingat pada daftar fitur CRM. Di bawahnya terdapat kolom pencarian, _filter_ Source dan Status Lead, serta tombol Export Excel. Daftar customer dibagi menjadi tabel Hot Leads (customer dengan banyak transaksi) dan Warm Leads (customer dengan 1 transaksi), masing-masing dengan jumlah data, _filter_, dan pilihan jumlah baris. Pembagian ini sesuai dengan aturan jenis lead yang ditentukan dari jumlah transaksi. Pada contoh, kata kunci \"Dummy\" menyaring data uji sehingga Hot Leads kosong dan Warm Leads berisi tiga customer. Kolom Aksi pada setiap baris memuat tombol untuk membuka WhatsApp, melihat statistik customer, membuka _wishlist_, mengubah data, dan menandai customer.",
+                  "Tombol statistik membuka modal yang merangkum data customer pada @gbr-ui-crm-statistik.",
+                  {
+                    "gambar": "screenshot/crm_02_statistik_customer.png",
+                    "caption": "Modal Data dan Statistik Customer (Yuapp)",
+                    "label": "gbr-ui-crm-statistik",
+                    "lebar": 100
+                  },
+                  "Bagian atas modal menampilkan nama customer, kota, dan PIC marketing. Empat kartu ringkasan menampilkan jumlah invoice (beserta rincian lunas dan _pending_), total belanja, poin _referral_ beserta kodenya yang dapat disalin, dan jalur utama pengiriman, yaitu _Sea Freight_ atau _Air_ lengkap dengan persentasenya. Tiga tab di bawahnya berisi daftar riwayat invoice (nomor, tanggal, status, nominal, dan tombol detail), analisis pengiriman Sea dan Air, serta profil dan kontak customer. Data ini berasal dari tabel transaksi yang dibaca CRM (`t_carts`, `t_invoice_evas`, dan `t_invoice_eva_jalurs`), bukan dari tabel CRM sendiri. Dari modal ini, staf dapat langsung membuka _wishlist_, mengubah data customer, atau menghubungi customer lewat WhatsApp, sehingga konteks transaksi dapat dilihat sebelum _follow-up_ dilakukan.",
+                  "Tombol WhatsApp membuka modal pengiriman pesan pada @gbr-ui-crm-wa.",
+                  {
+                    "gambar": "screenshot/crm_03_kirim_whatsapp.png",
+                    "caption": "Modal Kirim Katalog dan _Reminder_ WhatsApp (Yuapp)",
+                    "label": "gbr-ui-crm-wa",
+                    "lebar": 75
+                  },
+                  "Modal ini mewakili langkah awal pada @gbr-seq-wa. Bagian atas menampilkan tujuan, yaitu nama dan nomor customer. Staf memilih salah satu template aktif, lalu isi template masuk ke kolom Pesan WhatsApp yang masih dapat disunting, dan tersedia tombol Salin Teks. Tag `{nama}` dan `{tanggal}` pada template otomatis diganti dengan nama customer dan tanggal hari ini, misalnya \"Halo bang Dummy FollowUp 1 1 Januari 2027\". Hasilnya ditampilkan pada pratinjau tampilan chat WhatsApp sebelum dikirim. Tombol Buka WhatsApp membuka `wa.me` dengan pesan tersebut, dan riwayat _follow-up_ kemudian dicatat seperti pada @gbr-seq-wa.",
+                  "Template pesan yang dipakai pada modal tersebut dikelola pada halaman khusus di @gbr-ui-crm-template.",
+                  {
+                    "gambar": "screenshot/crm_04_template_whatsapp.png",
+                    "caption": "Halaman Template Pesan WhatsApp pada CRM (Yuapp)",
+                    "label": "gbr-ui-crm-template",
+                    "lebar": 100
+                  },
+                  "Bagian atas halaman menampilkan tiga ringkasan, yaitu jumlah total template, template aktif, dan template nonaktif. Staf dapat mencari isi template atau menyaring berdasarkan status. Setiap template disajikan sebagai kartu yang memuat isi pesan dan _toggle_ aktif/nonaktif, serta tombol Preview WA, Salin, Edit, dan Hapus. Hanya template berstatus aktif yang muncul sebagai pilihan pada modal pengiriman, sesuai kolom `status` pada tabel `m_wa_templates`. Panel Live Simulator WhatsApp di sisi kanan memperlihatkan hasil template pada tampilan chat dengan penerima contoh, sedangkan panel Tag Variabel Dinamis mencantumkan tag yang dapat dipakai pada isi pesan (misalnya `{nama}`), yang akan diganti otomatis dengan data terkait saat pesan dikirim. Tombol Buat Template Baru di pojok kanan atas digunakan untuk menambah template.",
                   "Relasi antartabel pada modul CRM ditunjukkan pada @gbr-erd-crm.",
                   {
                     "gambar": "erd_crm.svg",
@@ -1408,85 +1527,43 @@
                     }
                   },
                   "Dengan struktur ini, _backup_ dapat dilakukan secara bertahap per tanggal, hanya untuk _file_ yang baru (misalnya hanya folder hari atau bulan tertentu), dan jumlah _file_ pada setiap folder tetap sedikit. _File_ lama tidak dipindahkan; path lengkapnya tersimpan di _database_ sehingga _file_ lama dan baru dapat diakses bersamaan.",
-                  "*Struktur direktori (contoh Wenxin, unggahan tanggal 22 Desember 2026):*",
+                  "*Struktur direktori (contoh Wenxin, unggahan 22 Desember 2026):*",
                   {
                     "pohon": {
                       "attachment/": {
-                        "banners/": {
-                          "2026/": {
-                            "12/": {
-                              "22/": {
-                                "banner_1.jpg": null
-                              }
-                            }
-                          }
-                        },
+                        "banners/2026/12/22/": null,
                         "receipt_images/": {
-                          "2026/": {
-                            "12/": {
-                              "22/": {
-                                "resi_001.jpg": null
-                              },
-                              "23/": {
-                                "resi_002.jpg": null
-                              }
-                            }
-                          }
+                          "2026/12/22/": null,
+                          "2026/12/23/": null
                         },
-                        "receipt_shipper/": {
-                          "2026/12/22/": null
-                        },
-                        "user_image/": {
-                          "2026/12/22/": null
-                        },
+                        "receipt_shipper/2026/12/22/": null,
+                        "user_image/2026/12/22/": null,
                         "carton_image/": null,
-                        "pengeluaran_driver_image/": null,
                         "...": null
                       }
                     },
-                    "caption": "Struktur direktori penyimpanan _file_ pada Wenxin (unggahan 22 Desember 2026)"
+                    "caption": "Struktur direktori _file_ Wenxin (unggahan 22 Desember 2026)"
                   },
-                  "*Struktur direktori (contoh Olimpiadeku, unggahan tanggal 15 Desember 2026):*",
+                  "*Struktur direktori (contoh Olimpiadeku, unggahan 15 Desember 2026):*",
                   {
                     "pohon": {
                       "attachment/": {
                         "events/": {
-                          "poster/": {
-                            "2026/12/15/": null
-                          },
-                          "juknis/": {
-                            "2026/12/15/": null
-                          },
-                          "silabus/": null,
-                          "twibbon/": null,
-                          "piagam/": null,
-                          "sertifikat/": null
+                          "poster/2026/12/15/": null,
+                          "juknis/2026/12/15/": null,
+                          "...": null
                         },
-                        "bidang_studi/": {
-                          "2026/12/15/": null
-                        },
-                        "produk_sellings/": {
-                          "2026/12/15/": null
-                        },
-                        "popup/": {
-                          "2026/12/15/": null
-                        },
-                        "file_soal/": {
-                          "2026/12/15/": null
-                        }
+                        "bidang_studi/2026/12/15/": null,
+                        "produk_sellings/2026/12/15/": null,
+                        "...": null
                       },
                       "uploads/": {
-                        "foto_peserta/": {
-                          "2026/12/15/": null
-                        },
-                        "excel/import/": {
-                          "peserta/2026/12/15/": null,
-                          "daftar_event/2026/12/15/": null
-                        },
+                        "foto_peserta/2026/12/15/": null,
+                        "excel/import/peserta/2026/12/15/": null,
                         "...": null
                       }
                     },
-                    "caption": "Struktur direktori penyimpanan _file_ pada Olimpiadeku (unggahan 15 Desember 2026)"
+                    "caption": "Struktur direktori _file_ Olimpiadeku (unggahan 15 Desember 2026)"
                   }
                 ]
               },
@@ -1577,7 +1654,7 @@
           "Berdasarkan kegiatan magang selama 5 bulan (3 Agustus 2026 sampai 31 Desember 2026) di CV Nore Inovasi, penulis menarik kesimpulan berikut. Kesimpulan disusun menjawab rumusan masalah dan tujuan pada Bab 1.",
           {
             "daftar": [
-              "*Pengembangan fitur pada OP Ticketing.* Penulis berhasil mengubah alur pengajuan cuti sehingga cuti tambahan memakai banyak master, cuti tahunan dapat memakai jatah tahun depan (khusus HRD, _superadmin_, dan direksi), dan jatah cuti tahunan di-_reset_ otomatis. Penulis juga menyediakan API ringkasan poin (target, capaian, dan selisih) yang melayani PWA karyawan.",
+              "*Pengembangan fitur pada OP Ticketing.* Penulis berhasil mengubah alur pengajuan cuti sehingga cuti tambahan memakai banyak master, cuti tahunan dapat memakai jatah tahun depan (khusus HRD, _superadmin_, dan direksi), dan jatah cuti tahunan di-_reset_ otomatis.",
               "*Pengembangan fitur pada Yuapp.* Penulis membangun modul CRM untuk mengelola calon pelanggan dan API _wishlist_ yang mendukung koleksi serta terhubung dengan keranjang belanja.",
               "*Pengembangan fitur pada MMB.* Kategori barang _Other_ dengan pelacakan stok berbasis kuantitas berhasil ditambahkan di samping kategori Compressor dan Fragrance yang dilacak per unit. Struktur respons API dibuat seragam untuk ketiga kategori, sehingga alur kategori yang sudah ada tidak berubah dan aplikasi mobile tidak memerlukan penanganan khusus.",
               "*Penataan penyimpanan _file_ dan keamanan API pada Olimpiadeku dan Wenxin.* Penyimpanan _file_ ditata menjadi struktur `folder/Y/m/d` melalui _helper_ bersama, sehingga jumlah _file_ pada setiap folder tetap sedikit dan _backup_ dapat dilakukan bertahap per tanggal. Keamanan _endpoint_ API ditingkatkan dengan membagi akses menjadi publik, pengguna aplikasi (_bearer token_), dan antar-_service_ (`X-Api-Key` dengan _scope_), sehingga identitas pengguna tidak lagi diambil dari parameter yang dikirim klien.",
