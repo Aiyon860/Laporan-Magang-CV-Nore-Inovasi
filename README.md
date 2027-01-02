@@ -12,7 +12,7 @@ data/
   kata_pengantar.json     paragraf dan daftar ucapan terima kasih
   bab.json                isi Bab 1-4
   lampiran.json           daftar lampiran (nama file + caption)
-gambar/                   semua gambar dan file lampiran
+gambar/                   semua gambar, dikelompokkan: logo/, perusahaan/, diagram/, screenshot/, lampiran/
 ```
 
 ## Kompilasi
@@ -89,7 +89,7 @@ Elemen ini ditulis sebagai objek di dalam array `isi`, jadi bisa disisipkan di a
 
 ## Snippet gambar, tabel, dan lampiran
 
-Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara paragraf) pada `bab.json`. Gambar dan lampiran cukup merujuk **nama file** di folder `gambar/`.
+Tiga jenis elemen ini ditulis sebagai objek di dalam array `isi` (di antara paragraf) pada `bab.json`. Gambar dan lampiran cukup merujuk **path file** relatif terhadap folder `gambar/` (mis. `logo/Logo_PHP.png`); lampiran boleh berupa array file untuk beberapa foto dalam satu halaman.
 
 **Gambar** (masuk Daftar Gambar):
 

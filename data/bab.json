@@ -146,7 +146,7 @@
           "CV Nore Inovasi adalah perusahaan yang bergerak di bidang pengembangan teknologi informasi. Perusahaan ini dirintis pada Oktober 2019 oleh Noer Prajitno, S.T., M.Sc. sebagai pendiri (_founder_) bersama Daniel Ismanto, S.T. sebagai pendiri bersama (_co-founder_). Pada awalnya, Nore hanya menyediakan jasa pembuatan _website_. Seiring berjalannya waktu, layanan perusahaan berkembang ke pembuatan aplikasi _mobile_, sistem informasi, dan _digital marketing_.",
           "Nama \"Nore\" merupakan akronim dari \"no repot\". Nama ini menggambarkan komitmen perusahaan untuk menghadirkan solusi teknologi informasi yang praktis, mudah, dan terjangkau bagi berbagai kalangan, yang tercermin dalam motto _\"No Repot, No Rempong\"_ dan _\"Simply Better Future\"_. Identitas visual yang merepresentasikan semangat kemudahan layanan tersebut tertuang dalam logo perusahaan, yang ditunjukkan pada @gbr-logo. Pada tahun 2023, perusahaan memisahkan unit usahanya menjadi Nore Digital Agency (NDA) untuk layanan _website_ dan pemasaran digital, serta Nore Innovation (NI) untuk pengembangan sistem informasi dan aplikasi _mobile_.",
           {
-            "gambar": "Logo_Nore.png",
+            "gambar": "logo/Logo_Nore.png",
             "caption": "Logo CV Nore Inovasi",
             "lebar": 60,
             "label": "gbr-logo"
@@ -184,7 +184,7 @@
         "isi": [
           "Struktur organisasi yang jelas membantu setiap anggota memahami peran, tanggung jawab, dan alur koordinasi, sehingga pekerjaan berjalan lebih efektif dan tidak tumpang tindih. Struktur CV Nore Inovasi ditunjukkan pada @gbr-struktur.",
           {
-            "gambar": "Struktur_Organisasi_Nore.png",
+            "gambar": "perusahaan/Struktur_Organisasi_Nore.png",
             "caption": "Struktur Organisasi CV Nore Inovasi",
             "lebar": 100,
             "label": "gbr-struktur"
@@ -203,7 +203,7 @@
             "isi": [
               "Nore Digital Agency telah mengembangkan _website_ untuk berbagai bidang usaha. Contohnya ditunjukkan pada @gbr-web.",
               {
-                "gambar": "NDA_Website_Nore.png",
+                "gambar": "perusahaan/NDA_Website_Nore.png",
                 "caption": "Contoh Proyek _Website_",
                 "lebar": 100,
                 "label": "gbr-web"
@@ -216,14 +216,14 @@
             "isi": [
               "Di bidang _digital marketing_, Nore Digital Agency mengerjakan pembuatan konten media sosial dan pengelolaan iklan berbayar. Contoh konten ditunjukkan pada @gbr-konten, dan contoh iklan pada @gbr-ads.",
               {
-                "gambar": "NDA_Digital Marketing_Nore.png",
+                "gambar": "perusahaan/NDA_Digital Marketing_Nore.png",
                 "caption": "Contoh Proyek _Digital Marketing_ (_Content_)",
                 "lebar": 100,
                 "label": "gbr-konten"
               },
               "Pada @gbr-konten, konten media sosial dibuat untuk klien seperti Delaval, Dapra, Gammaactive, Alsensindoneisa, Eropa Motor, dan Greennuri Residence.",
               {
-                "gambar": "NDA_Digital Marketing 2_Nore.png",
+                "gambar": "perusahaan/NDA_Digital Marketing 2_Nore.png",
                 "caption": "Contoh Proyek _Digital Marketing_ (_Meta Ads_ dan _Google Ads_)",
                 "lebar": 100,
                 "label": "gbr-ads"
@@ -236,7 +236,7 @@
             "isi": [
               "Nore Innovation mengembangkan sistem informasi dan aplikasi _mobile_ untuk kebutuhan operasional bisnis. Contohnya ditunjukkan pada @gbr-ni.",
               {
-                "gambar": "NI_Sistem Informasi_Mobile_App_Nore.png",
+                "gambar": "perusahaan/NI_Sistem Informasi_Mobile_App_Nore.png",
                 "caption": "Contoh Proyek Sistem Informasi dan _Mobile App_",
                 "lebar": 100,
                 "label": "gbr-ni"
@@ -251,13 +251,13 @@
         "isi": [
           "CV Nore Inovasi berkantor di Jl. Wologito Tengah I No. 1, RT 07/RW 06, Kembangarum, Kecamatan Semarang Barat, Kota Semarang, Jawa Tengah 50183. Jam kerja kantor adalah Senin sampai Jumat, pukul 09.00 hingga 17.00 WIB. Lokasi kantor ditunjukkan pada @gbr-peta dan gedung kantor pada @gbr-gedung.",
           {
-            "gambar": "Lokasi_Gmaps_Nore.png",
+            "gambar": "perusahaan/Lokasi_Gmaps_Nore.png",
             "caption": "Peta Lokasi Kantor CV Nore Inovasi",
             "lebar": 100,
             "label": "gbr-peta"
           },
           {
-            "gambar": "Gedung_Nore.jpeg",
+            "gambar": "perusahaan/Gedung_Nore.jpeg",
             "caption": "Gedung Kantor CV Nore Inovasi",
             "lebar": 100,
             "label": "gbr-gedung"
@@ -286,7 +286,7 @@
             "isi": [
               "PHP (_PHP: Hypertext Preprocessor_) adalah bahasa skrip serbaguna berlisensi sumber terbuka yang sangat sesuai untuk pengembangan web dan dapat disisipkan di dalam HTML @php-manual. Kode PHP dieksekusi di sisi server, sehingga yang dikirim ke klien adalah keluaran berupa HTML, sedangkan kode sumbernya tidak terlihat oleh pengguna @php-manual. Pada berkas PHP, kode diapit oleh penanda `<?php` dan `?>` untuk berpindah ke \"mode PHP\" @php-manual. Logo PHP ditunjukkan pada @gbr-php.",
               {
-                "gambar": "Logo_PHP.png",
+                "gambar": "logo/Logo_PHP.png",
                 "caption": "Logo PHP",
                 "lebar": 25,
                 "label": "gbr-php"
@@ -299,7 +299,7 @@
             "isi": [
               "Laravel adalah kerangka kerja (_framework_) PHP untuk membangun aplikasi web modern yang telah digunakan di lingkungan produksi sejak 2011 @laravel-docs. Struktur direktori bawaannya memisahkan komponen aplikasi: model berada di `app/Models` (setiap tabel basis data memiliki model yang bersesuaian), tampilan berada di `resources`, serta pengendali (_controller_), _middleware_, dan _form request_ berada di `app/Http` @laravel-structure. Kerangka kerja ini hampir tidak membatasi lokasi suatu kelas, sehingga struktur bawaan bersifat sebagai titik awal yang dapat disesuaikan @laravel-structure. Logo Laravel ditunjukkan pada @gbr-laravel.",
               {
-                "gambar": "Logo_Laravel.png",
+                "gambar": "logo/Logo_Laravel.png",
                 "caption": "Logo Laravel",
                 "lebar": 40,
                 "label": "gbr-laravel"
@@ -319,7 +319,7 @@
             "isi": [
               "Composer adalah alat manajemen _dependency_ untuk PHP: pengembang mendeklarasikan pustaka yang dibutuhkan proyek, lalu Composer menentukan versi yang dapat dipasang (termasuk _dependency_ dari _dependency_), mengunduhnya, dan memperbaruinya dengan satu perintah @composer-docs. Composer bukan manajer paket sistem seperti Yum atau Apt, karena mengelola paket per proyek dan memasangnya ke direktori seperti `vendor` di dalam proyek, bukan secara global @composer-docs. Logo Composer ditunjukkan pada @gbr-composer.",
               {
-                "gambar": "Logo_Composer.png",
+                "gambar": "logo/Logo_Composer.png",
                 "caption": "Logo Composer",
                 "lebar": 20,
                 "label": "gbr-composer"
@@ -332,7 +332,7 @@
             "isi": [
               "MySQL adalah sistem manajemen basis data relasional (RDBMS) sumber terbuka. Basis data relasional menyimpan data pada tabel-tabel terpisah dengan aturan hubungan antarkolom seperti satu-ke-satu, satu-ke-banyak, unik, wajib, atau opsional @mysql-refman. Model relasional itu sendiri diperkenalkan oleh Codd @codd-1970. MySQL menggunakan SQL (_Structured Query Language_), bahasa standar yang paling umum untuk mengakses basis data, dan merupakan sistem klien/server yang terdiri dari server SQL _multithreaded_, program klien, pustaka, perangkat administrasi, dan berbagai API @mysql-refman. Logo MySQL ditunjukkan pada @gbr-mysql.",
               {
-                "gambar": "Logo_MySQL.png",
+                "gambar": "logo/Logo_MySQL.png",
                 "caption": "Logo MySQL",
                 "lebar": 25,
                 "label": "gbr-mysql"
@@ -352,7 +352,7 @@
             "isi": [
               "HTML (_HyperText Markup Language_) adalah bahasa _markup_ inti dari World Wide Web @whatwg-html. Spesifikasinya dipelihara sebagai _Living Standard_ oleh WHATWG, sehingga isinya terus diperbarui @whatwg-html. Penanda (_tag_) HTML yang bersarang membentuk struktur pohon dokumen yang dikenal sebagai DOM (_Document Object Model_). Logo HTML ditunjukkan pada @gbr-html.",
               {
-                "gambar": "Logo_HTML.png",
+                "gambar": "logo/Logo_HTML.png",
                 "caption": "Logo HTML5",
                 "lebar": 15,
                 "label": "gbr-html"
@@ -365,7 +365,7 @@
             "isi": [
               "_Cascading Style Sheets_ (CSS) adalah bahasa gaya yang mengatur tampilan elemen dokumen. Dalam model kotak (_box model_), setiap elemen dibentuk sebagai kotak dengan area konten, serta area _padding_, _border_, dan _margin_ opsional di sekelilingnya; ukuran tiap area ditentukan oleh properti masing-masing @w3c-css-box-3. Logo CSS ditunjukkan pada @gbr-css.",
               {
-                "gambar": "Logo_CSS.png",
+                "gambar": "logo/Logo_CSS.png",
                 "caption": "Logo CSS3",
                 "lebar": 15,
                 "label": "gbr-css"
@@ -378,7 +378,7 @@
             "isi": [
               "JavaScript adalah bahasa pemrograman yang spesifikasi bakunya adalah ECMAScript (ECMA-262); spesifikasi ini berakar dari teknologi seperti JavaScript (Netscape) dan JScript (Microsoft) @ecma-262. Edisi ke-17 (ECMAScript 2026) terbit pada Juni 2026 @ecma-262. Logo JavaScript ditunjukkan pada @gbr-javascript.",
               {
-                "gambar": "Logo_JS.png",
+                "gambar": "logo/Logo_JS.png",
                 "caption": "Logo JavaScript",
                 "lebar": 15,
                 "label": "gbr-javascript"
@@ -391,7 +391,7 @@
             "isi": [
               "Bootstrap adalah _frontend toolkit_ yang kaya fitur untuk membangun antarmuka dari prototipe hingga produksi @bootstrap-docs. Bootstrap menyediakan sistem tata letak berbasis grid dan komponen siap pakai seperti tombol @bootstrap-docs @bootstrap-grid. Logo Bootstrap ditunjukkan pada @gbr-bootstrap.",
               {
-                "gambar": "Logo_Bootstrap.png",
+                "gambar": "logo/Logo_Bootstrap.png",
                 "caption": "Logo Bootstrap",
                 "lebar": 15,
                 "label": "gbr-bootstrap"
@@ -404,7 +404,7 @@
             "isi": [
               "jQuery adalah pustaka JavaScript yang cepat, ringkas, dan kaya fitur; pustaka ini menyederhanakan penelusuran dan manipulasi dokumen HTML, penanganan _event_, animasi, dan Ajax melalui API yang mudah digunakan dan bekerja lintas peramban @jquery-site. Logo jQuery ditunjukkan pada @gbr-jquery.",
               {
-                "gambar": "Logo_JQuery.png",
+                "gambar": "logo/Logo_JQuery.png",
                 "caption": "Logo jQuery",
                 "lebar": 30,
                 "label": "gbr-jquery"
@@ -424,7 +424,7 @@
             "isi": [
               "Nginx adalah server web yang dapat melayani berkas statis, berperan sebagai _proxy_, dan meneruskan permintaan ke aplikasi FastCGI, seperti PHP @nginx-docs. Nginx memiliki satu proses _master_ yang membaca konfigurasi dan mengelola beberapa proses _worker_ yang memproses permintaan secara berbasis _event_ @nginx-docs. Artikel teknis Reese juga menempatkan Nginx sebagai alternatif Apache dengan konfigurasi yang lebih sederhana dan kinerja baik, terutama untuk konten statis @reese-2008. Logo Nginx ditunjukkan pada @gbr-nginx.",
               {
-                "gambar": "Logo_NGINX.png",
+                "gambar": "logo/Logo_NGINX.png",
                 "caption": "Logo Nginx",
                 "lebar": 35,
                 "label": "gbr-nginx"
@@ -437,7 +437,7 @@
             "isi": [
               "Lerd adalah lingkungan pengembangan PHP lokal sumber terbuka (lisensi MIT) untuk Linux, macOS, dan Windows melalui WSL2. Seluruh komponennya, termasuk Nginx dan PHP-FPM, berjalan sebagai kontainer Podman _rootless_ tanpa Docker @lerd-site @lerd-repo. Setiap proyek memperoleh domain `.test` dengan HTTPS, versi PHP dan Node per proyek, serta layanan pendukung seperti MySQL dan Redis @lerd-site. Lerd mengenali Laravel dan tidak memerlukan perubahan pada proyek Laravel @lerd-site. Logo Lerd ditunjukkan pada @gbr-lerd.",
               {
-                "gambar": "Logo_Lerd.png",
+                "gambar": "logo/Logo_Lerd.png",
                 "caption": "Logo Lerd",
                 "lebar": 15,
                 "label": "gbr-lerd"
@@ -451,7 +451,7 @@
             "isi": [
               "GitHub adalah platform berbasis cloud yang dibangun di atas Git: Git adalah sistem kontrol versi yang melacak perubahan berkas, sedangkan GitHub menyimpan proyek Git (_repository_) di cloud dan menambahkan alat perencanaan serta kolaborasi, termasuk _pull request_ untuk mengusulkan dan meninjau perubahan @github-docs. Git sendiri dibahas lengkap pada buku Pro Git @chacon-straub-2014. Logo GitHub ditunjukkan pada @gbr-github.",
               {
-                "gambar": "Logo_GitHub.png",
+                "gambar": "logo/Logo_GitHub.png",
                 "caption": "Logo GitHub",
                 "lebar": 30,
                 "label": "gbr-github"
@@ -464,7 +464,7 @@
             "isi": [
               "Postman adalah platform API yang dapat dipakai lewat aplikasi desktop, aplikasi web, atau CLI untuk mengirim permintaan API, mengelompokkannya dalam _collection_, dan menulis skrip untuk pengujian API @postman-docs. Permintaan dapat dikirim melalui HTTP maupun protokol lain seperti GraphQL, gRPC, dan WebSocket, dengan parameter, isi _body_, dan _header_ yang dapat diatur @postman-requests. Logo Postman ditunjukkan pada @gbr-postman.",
               {
-                "gambar": "Logo_Postman.png",
+                "gambar": "logo/Logo_Postman.png",
                 "caption": "Logo Postman",
                 "lebar": 30,
                 "label": "gbr-postman"
@@ -477,7 +477,7 @@
             "isi": [
               "Zed adalah editor kode sumber terbuka dengan fitur kolaborasi dan alat AI terintegrasi @zed-site. Antarmukanya dibangun dengan GPUI, kerangka UI untuk Rust yang dipercepat GPU @zed-site. Dukungan PHP disediakan oleh ekstensi PHP yang memakai Tree-sitter untuk _parsing_ dan server bahasa LSP, dengan Phpactor sebagai bawaan @zed-docs-php. Logo Zed ditunjukkan pada @gbr-zed.",
               {
-                "gambar": "Logo_Zed.png",
+                "gambar": "logo/Logo_Zed.png",
                 "caption": "Logo Zed",
                 "lebar": 25,
                 "label": "gbr-zed"
@@ -490,7 +490,7 @@
             "isi": [
               "Zen Browser adalah peramban berbasis Firefox yang kodenya berlisensi Mozilla Public License 2.0 @zen-repo. Situs resminya menggambarkannya berfokus pada privasi dan kaya fitur, dengan tampilan terbagi (_split view_), _workspace_, dan _Zen Mods_ untuk kustomisasi @zen-site. Logo Zen Browser ditunjukkan pada @gbr-zen-browser.",
               {
-                "gambar": "Logo_ZenBrowser.png",
+                "gambar": "logo/Logo_ZenBrowser.png",
                 "caption": "Logo Zen Browser",
                 "lebar": 15,
                 "label": "gbr-zen-browser"
@@ -633,21 +633,21 @@
                 "isi": [
                   "Alur pengajuan cuti dimulai dari pengisian formulir, yang diikuti sinkronisasi hak cuti dari master cuti dan riwayat cuti, seperti pada @gbr-flow-cuti. Selanjutnya sistem memeriksa jenis cuti. Untuk cuti tahunan, sistem memeriksa sisa cuti, dan pengajuan cuti tahun depan hanya diterima bila sisa cuti masih ada atau pemohon berperan sebagai HRD, _superadmin_, atau direksi. Untuk cuti tambahan, sistem memeriksa kesesuaian gender pemohon dengan `target_gender` dan menolak pengajuan jenis cuti sekali seumur hidup yang sudah pernah diambil. Pengajuan yang lolos pemeriksaan divalidasi (tanggal, bentrok cuti, dan hari libur), kemudian jumlah hari kerjanya dihitung dan verifikator ditetapkan. Setelah semua verifikator menyetujui, sisa jatah cuti diperbarui sesuai jenis cuti dan poin cuti dibuat untuk setiap hari kerja.",
                   {
-                    "gambar": "flowchart_cuti.svg",
+                    "gambar": "diagram/flowchart_cuti.svg",
                     "caption": "_Flowchart_ pengajuan cuti karyawan (OP Ticketing)",
                     "label": "gbr-flow-cuti",
                     "lebar": 100
                   },
                   "Pada setiap tanggal 1 Januari, _scheduler_ menjalankan dua perintah yang bekerja pada jenis cuti yang berbeda, seperti pada @gbr-flow-reset-cuti. Perintah `cuti:reset-tahunan-entitlement` (`ResetCutiTambahanEntitlementTahunan.php`) mengatur ulang jatah cuti tambahan atau cuti khusus yang bersumber dari master cuti dan tersimpan pada tabel `user_cuti_tambahan_entitlements`. Perintah ini memproses semua baris yang `tahun_hak`-nya tidak null (jenis sekali seumur hidup dilewati), mengganti `tahun_hak` dengan tahun berjalan, mengosongkan `terpakai_hari`, dan menyamakan `sisa_hari` dengan `jatah_hari`. Bila ditemukan lebih dari satu baris untuk pasangan karyawan dan master cuti yang sama, hanya satu baris yang dipakai dan sisanya dihapus permanen (_forceDelete_). Sementara itu, perintah `cuti:reset-sisa-cuti` (`ResetSisaCutiTahunan.php`) mengatur ulang cuti tahunan reguler pada tabel `users` untuk karyawan aktif dengan `jatah_cuti` lebih dari 0, yaitu `sisa_cuti` dihitung ulang sebagai `jatah_cuti - cuti_tahun_depan` (minimal 0) dan `cuti_tahun_depan` dikembalikan ke 0.",
                   {
-                    "gambar": "flowchart_reset_cuti.svg",
+                    "gambar": "diagram/flowchart_reset_cuti.svg",
                     "caption": "_Flowchart_ reset kuota cuti tahunan oleh _scheduler_ (OP Ticketing)",
                     "label": "gbr-flow-reset-cuti",
                     "lebar": 100
                   },
                   "Relasi antartabel pada modul cuti ditunjukkan pada @gbr-erd-cuti.",
                   {
-                    "gambar": "erd_cuti.svg",
+                    "gambar": "diagram/erd_cuti.svg",
                     "caption": "ERD modul cuti (OP Ticketing)",
                     "label": "gbr-erd-cuti",
                     "lebar": 100
@@ -880,14 +880,14 @@
                   },
                   "Alur umum _follow-up_ pada modul CRM ditunjukkan pada @gbr-flow-crm.",
                   {
-                    "gambar": "flowchart_crm_followup.svg",
+                    "gambar": "diagram/flowchart_crm_followup.svg",
                     "caption": "_Flowchart_ alur CRM (Yuapp)",
                     "label": "gbr-flow-crm",
                     "lebar": 90
                   },
                   "Proses _follow-up_ melalui WhatsApp digambarkan pada _sequence diagram_ di @gbr-seq-wa. Staf memilih template pesan pada modal, lalu pesan dikirim dengan membuka `wa.me`. Setelah itu, riwayat _follow-up_ dicatat bila belum ada kontak pada lead yang sama dalam 1 menit terakhir.",
                   {
-                    "gambar": "sequence_whatsapp_crm.svg",
+                    "gambar": "diagram/sequence_whatsapp_crm.svg",
                     "caption": "_Sequence diagram follow-up_ WhatsApp pada CRM (Yuapp)",
                     "label": "gbr-seq-wa",
                     "lebar": 100
@@ -926,7 +926,7 @@
                   "Bagian atas halaman menampilkan tiga ringkasan, yaitu jumlah total template, template aktif, dan template nonaktif. Staf dapat mencari isi template atau menyaring berdasarkan status. Setiap template disajikan sebagai kartu yang memuat isi pesan dan _toggle_ aktif/nonaktif, serta tombol Preview WA, Salin, Edit, dan Hapus. Hanya template berstatus aktif yang muncul sebagai pilihan pada modal pengiriman, sesuai kolom `status` pada tabel `m_wa_templates`. Panel Live Simulator WhatsApp di sisi kanan memperlihatkan hasil template pada tampilan chat dengan penerima contoh, sedangkan panel Tag Variabel Dinamis mencantumkan tag yang dapat dipakai pada isi pesan (misalnya `{nama}`), yang akan diganti otomatis dengan data terkait saat pesan dikirim. Tombol Buat Template Baru di pojok kanan atas digunakan untuk menambah template.",
                   "Relasi antartabel pada modul CRM ditunjukkan pada @gbr-erd-crm.",
                   {
-                    "gambar": "erd_crm.svg",
+                    "gambar": "diagram/erd_crm.svg",
                     "caption": "ERD modul CRM (Yuapp)",
                     "label": "gbr-erd-crm",
                     "lebar": 90
@@ -1195,7 +1195,7 @@
                   },
                   "Relasi antartabel pada API Wishlist ditunjukkan pada @gbr-erd-wishlist.",
                   {
-                    "gambar": "erd_wishlist.svg",
+                    "gambar": "diagram/erd_wishlist.svg",
                     "caption": "ERD API Wishlist (Yuapp)",
                     "label": "gbr-erd-wishlist",
                     "lebar": 100
@@ -1333,7 +1333,7 @@
                 "isi": [
                   "Pada proses _receiving_, item Compressor dan Fragrance diinput per unit melalui kode _box_ atau `item_code`, lalu diperiksa melalui _checksheet_ per unit. Item Other diinput berdasarkan kuantitas total beserta qty OK, NC, dan NG, dengan syarat jumlah OK + NC + NG tidak melebihi total dan total tidak melebihi sisa PO. Sisa kuantitas otomatis berstatus _pending_. Pada tahap _delivery order_, item Other divalidasi agar kuantitasnya tidak melebihi stok OK dan sisa PO, kemudian pengguna memilih kemasan _impraboard_ atau _custom box_. Saat DO diselesaikan, perpindahan stok dari OK ke DELIVERED dicatat pada `t_other_stock_logs`. Alur lengkapnya ditunjukkan pada @gbr-flow-mmb.",
                   {
-                    "gambar": "flowchart_other_siklus_barang.svg",
+                    "gambar": "diagram/flowchart_other_siklus_barang.svg",
                     "caption": "_Flowchart receiving_, stok, dan _delivery order_ kategori Other (MMB)",
                     "label": "gbr-flow-mmb",
                     "lebar": 90
@@ -1345,7 +1345,7 @@
                 "isi": [
                   "Relasi antartabel pada fitur kategori Other ditunjukkan pada @gbr-erd-mmb.",
                   {
-                    "gambar": "erd_other_stok.svg",
+                    "gambar": "diagram/erd_other_stok.svg",
                     "caption": "ERD kategori Other (MMB)",
                     "label": "gbr-erd-mmb",
                     "lebar": 90
@@ -1527,7 +1527,7 @@
                     }
                   },
                   "Dengan struktur ini, _backup_ dapat dilakukan secara bertahap per tanggal, hanya untuk _file_ yang baru (misalnya hanya folder hari atau bulan tertentu), dan jumlah _file_ pada setiap folder tetap sedikit. _File_ lama tidak dipindahkan; path lengkapnya tersimpan di _database_ sehingga _file_ lama dan baru dapat diakses bersamaan.",
-                  "*Struktur direktori (contoh Wenxin, unggahan 22 Desember 2026):*",
+                  "*Struktur direktori (contoh Wenxin):*",
                   {
                     "pohon": {
                       "attachment/": {
@@ -1542,9 +1542,9 @@
                         "...": null
                       }
                     },
-                    "caption": "Struktur direktori _file_ Wenxin (unggahan 22 Desember 2026)"
+                    "caption": "Struktur direktori _file_ Wenxin"
                   },
-                  "*Struktur direktori (contoh Olimpiadeku, unggahan 15 Desember 2026):*",
+                  "*Struktur direktori (contoh Olimpiadeku):*",
                   {
                     "pohon": {
                       "attachment/": {
@@ -1563,7 +1563,7 @@
                         "...": null
                       }
                     },
-                    "caption": "Struktur direktori _file_ Olimpiadeku (unggahan 15 Desember 2026)"
+                    "caption": "Struktur direktori _file_ Olimpiadeku"
                   }
                 ]
               },

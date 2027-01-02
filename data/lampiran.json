@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "lampiran": "lampiran/Surat_Keterangan_Magang_Scanned.jpg",
+    "caption": "Surat Keterangan Magang"
+  },
+  {
+    "lampiran": "lampiran/Sertifikat_Magang_Scanned.jpg",
+    "caption": "Sertifikat Magang"
+  },
+  {
+    "lampiran": "lampiran/Form_Penilaian_Magang_Scanned.jpg",
+    "caption": "Form Penilaian Magang"
+  },
+  {
+    "lampiran": [
+      "lampiran/Dokumentasi_Magang_1.jpeg",
+      "lampiran/Dokumentasi_Magang_2.png",
+      "lampiran/Dokumentasi_Magang_3.jpeg"
+    ],
+    "caption": "Dokumentasi Magang"
+  }
+]

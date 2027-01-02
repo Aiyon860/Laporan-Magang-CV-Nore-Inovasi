@@ -63,7 +63,7 @@
     spacing: 5em,
 
     title("LAPORAN MAGANG\n\n" + laporan.judul),
-    image("gambar/Logo_Polines.png", scaling: "smooth", height: 25%),
+    image("gambar/logo/Logo_Polines.png", scaling: "smooth", height: 25%),
 
     block[
       Disusun oleh: \
@@ -205,4 +205,4 @@
 //---------- Lampiran (di luar bab: nomor urut biasa)
 #set figure(numbering: "1")
 #heading(upper("lampiran"))
-#for l in json("data/lampiran.json") { blok(l) }
+#for (i, l) in json("data/lampiran.json").enumerate() { if i > 0 { pagebreak() }; blok(l) }

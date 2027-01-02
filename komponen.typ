@@ -70,10 +70,13 @@
     caption: teks(k.caption),
   )#if "label" in k { label(k.label) }]
 
-// Lampiran: file di folder gambar/. l: {lampiran: "nama.png", caption}
+// Lampiran: file di folder gambar/. l: {lampiran: "nama.png" | ["a.png", "b.png", ..], caption}
+// Array file disusun ke bawah dalam satu halaman, tiap foto dimuat utuh di kotak setinggi sepertiga halaman
 // Daftar lampiran membaca kind: "lampiran"
 #let figure_lampiran(l) = figure(
-  image("gambar/" + l.lampiran, width: 100%),
+  if type(l.lampiran) == array {
+    stack(spacing: 0.8em, ..l.lampiran.map(f => box(width: 100%, height: 6.3cm, image("gambar/" + f, width: 100%, height: 100%, fit: "contain"))))
+  } else { image("gambar/" + l.lampiran, width: 100%) },
   kind: "lampiran",
   supplement: [Lampiran],
   caption: teks(l.caption),
