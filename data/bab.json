@@ -1322,8 +1322,7 @@
                     "daftar": [
                       "Penambahan kategori Other (tipe Cabin Filter, Scent Stik, dan LED) beserta pelacakan stok berbasis kuantitas.",
                       "Dukungan kategori Other pada proses _receiving_, yaitu input total, OK, NC, dan NG, dengan sisa otomatis berstatus _pending_.",
-                      "Penampilan data _impraboard_ kategori Other pada API detail _delivery order_.",
-                      "Penyeragaman struktur respons API kategori Other dengan Compressor dan Fragrance, sehingga _client_ tidak memerlukan penanganan khusus."
+                      "Penampilan data _impraboard_ kategori Other pada API detail _delivery order_ dengan struktur respons yang sama seperti Compressor dan Fragrance, sehingga _client_ tidak memerlukan penanganan khusus."
                     ]
                   }
                 ]
