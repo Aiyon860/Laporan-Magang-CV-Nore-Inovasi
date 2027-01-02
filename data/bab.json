@@ -1337,7 +1337,38 @@
                     "caption": "_Flowchart receiving_, stok, dan _delivery order_ kategori Other (MMB)",
                     "label": "gbr-flow-mmb",
                     "lebar": 90
-                  }
+                  },
+                  "Antarmuka panel web menunjukkan bagaimana aturan pada @gbr-flow-mmb dijalankan staf gudang. Langkah pertama adalah penerimaan barang pada @gbr-ui-mmb-receiving.",
+                  {
+                    "gambar": "screenshot/mmb_01_receiving_alokasi_other.png",
+                    "caption": "Alokasi status kategori Other pada form _receiving_ (MMB)",
+                    "label": "gbr-ui-mmb-receiving",
+                    "lebar": 100
+                  },
+                  "Blok ini muncul pada form _receiving_ setelah item kategori Other dicentang dan jumlah yang diterima diisi. Berbeda dari Compressor dan Fragrance, barang Other dicatat berdasarkan kuantitas tanpa _box_ atau _slot_ individual. Kolom Total Diterima terisi sesuai jumlah yang diinput, sedangkan staf mengisi Qty OK (siap DO), Qty NC, dan Qty NG. Qty _Pending_ dihitung otomatis dari sisa kuantitas dan ditampilkan juga pada penanda _Pending_. Pada contoh, dari total 3 unit, 1 unit berstatus OK, 1 unit NC, dan 0 unit NG, sehingga 1 unit otomatis berstatus _pending_. Isian OK, NC, dan NG dibatasi agar tidak melebihi sisa kuantitas, sesuai syarat pada _flowchart_.",
+                  "Pada tahap pengiriman, item Other dipilih melalui modal pada @gbr-ui-mmb-do-item.",
+                  {
+                    "gambar": "screenshot/mmb_02_do_pilih_item_other.png",
+                    "caption": "Modal pemilihan item pada form _delivery order_ (MMB)",
+                    "label": "gbr-ui-mmb-do-item",
+                    "lebar": 90
+                  },
+                  "Modal ini menampilkan kode dan nama item, sisa PO (pada contoh, 3 dari 3), sisa stok sebagai informasi (7 unit), serta kolom Delivery Qty yang terisi sesuai sisa PO. Item yang dipilih lalu masuk ke daftar _delivery items_, dan kemasannya diatur melalui tombol Add Boxes pada @gbr-ui-mmb-do-kemasan.",
+                  {
+                    "gambar": "screenshot/mmb_03_do_pilih_kemasan.png",
+                    "caption": "Modal pemilihan kemasan _impraboard_ pada _delivery order_ (MMB)",
+                    "label": "gbr-ui-mmb-do-kemasan",
+                    "lebar": 90
+                  },
+                  "Modal ini memiliki tiga tab. Tab Auto Select Impraboard memilih _box_ impraboard yang tersedia secara otomatis sesuai kuantitas pengiriman dan kapasitas maksimalnya. Tab Manual Selection memungkinkan staf memilih _box_ sendiri. Tab Custom Box membuat _custom box_ khusus untuk item tersebut bila pengiriman tidak memakai persediaan impraboard, dan pilihan ini dapat dibatalkan melalui tombol Reset Boxes pada daftar item. Pilihan ini tersimpan sebagai `packaging_type` (`IMPRABOARD` atau `CUSTOM_BOX`) pada `t_delivery_po_dos`.",
+                  "Hasil dari kedua proses tersebut dipantau pada halaman Inventory Other di @gbr-ui-mmb-stok.",
+                  {
+                    "gambar": "screenshot/mmb_04_stok_inventory_other.png",
+                    "caption": "Halaman Inventory Other untuk pemantauan stok kategori Other (MMB)",
+                    "label": "gbr-ui-mmb-stok",
+                    "lebar": 100
+                  },
+                  "Empat kartu di bagian atas merangkum total stok, stok OK (siap DO), stok _pending_ (perlu QC), dan stok NC serta NG. Tabel Daftar Stok Barang menampilkan stok setiap item menurut status mutunya, misalnya LED-001 dengan 7 unit berstatus OK dan Cabin Filter CF-001 dengan 2 unit berstatus _pending_. Tombol Change Status memindahkan kuantitas dari satu status ke status lain, misalnya dari _pending_ ke OK setelah QC, sedangkan tombol riwayat dan tab Riwayat Pergerakan Stok menampilkan catatan perubahan tersebut, yang bersumber dari tabel `t_other_stock_logs`."
                 ]
               },
               {
