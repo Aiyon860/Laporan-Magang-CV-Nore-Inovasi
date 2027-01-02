@@ -71,16 +71,17 @@
   )#if "label" in k { label(k.label) }]
 
 // Lampiran: file di folder gambar/. l: {lampiran: "nama.png" | ["a.png", "b.png", ..], caption}
-// Array file disusun ke bawah dalam satu halaman, tiap foto dimuat utuh di kotak setinggi sepertiga halaman
+// Array file disusun ke bawah selebar teks dengan tinggi mengikuti rasio foto; figure boleh berlanjut ke halaman berikutnya
 // Daftar lampiran membaca kind: "lampiran"
-#let figure_lampiran(l) = figure(
+#let figure_lampiran(l) = [#show figure: set block(breakable: true)
+#figure(
   if type(l.lampiran) == array {
-    stack(spacing: 0.8em, ..l.lampiran.map(f => box(width: 100%, height: 6.3cm, image("gambar/" + f, width: 100%, height: 100%, fit: "contain"))))
+    stack(spacing: 0.8em, ..l.lampiran.map(f => image("gambar/" + f, width: 100%)))
   } else { image("gambar/" + l.lampiran, width: 100%) },
   kind: "lampiran",
   supplement: [Lampiran],
   caption: teks(l.caption),
-)
+)]
 
 // Sel tabel: "teks" | ["poin", "poin"] (jadi daftar poin) | {isi, rowspan?, colspan?}
 #let isi_sel(c) = if type(c) == array { list(..c.map(teks)) } else { teks(c) }
